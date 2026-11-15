@@ -3,14 +3,15 @@ name: Fragrance World Scandant by Night Eau de Parfum 100ml
 slug: fragrance-world-scandant-by-night-edp-100ml
 price: "19.90"
 rrp: ""
+brand: Fragrance World
 gender: Women
 size: 100ml
 concentration: Eau de Parfum (EDP)
 badge: Curated
 custom_badge: ""
-stock_status: sold_out
-stock_quantity: 0
-expected_date: ""
+stock_status: on_order
+stock_quantity: 12
+expected_date: November 2026
 featured: false
 published: true
 date_added: 2026-08-07
@@ -22,15 +23,18 @@ season:
 blind_buy_rating: Know Your Notes
 blind_buy_note: Thick honey and tuberose, unapologetically rich. Made for people
   who already love heavy sweet florals.
+char_sweet: 4
 char_fresh: 2
 char_masculine: 1
 char_unique: 3
 char_versatile: 3
 top_notes: Honey, Bitter Orange, Citruses
+heart_notes: Cherry, Tuberose, Orange Blossom, Pear, Himalayan Nard (Jatamansi)
 base_notes: Tonka Bean, Vanilla, Patchouli, Sandalwood, Amberwood, White Musk
 accords_text: honey, fruity, floral, sweet, tuberose, amber, musk
 longevity: 6-8 hours
 projection: Strong
+origin: UAE
 vegan: false
 image_main: /images/uploads/fragrance-world-scandant-by-night-edp-100ml-main.jpg
 gallery:
@@ -38,16 +42,6 @@ gallery:
 description_short: A seductive, honeyed fruity-floral opening with bitter orange
   and citrus, a cherry-tuberose heart, and a warm tonka-vanilla- patchouli base.
   Bold, strong-projecting evening wear.
-description_full: >-
-  <p>Scandant by Night opens with a distinctive honey and bitter orange accord,
-  lifted by citrus: sweet and a little tart at once. The heart is where it gets
-  interesting: cherry, tuberose, orange blossom and pear build a lush,
-  fruity-floral bouquet, given an unusual green-earthy edge by Himalayan nard.
-  It closes on a warm, sensual base of tonka bean, vanilla, patchouli,
-  sandalwood, amberwood and white musk.</p>
-
-
-  <p>This is a strong, confident fragrance built for evening wear. Think date nights and cooler-season special occasions rather than everyday daytime use.</p>
 ysp_thoughts: >-
   The name is a pretty direct nod to Jean Paul Gaultier's Scandal by Night, and
   the honeyed-tuberose gourmand character backs that up — it sits in the same
@@ -55,12 +49,8 @@ ysp_thoughts: >-
 
 
   This is a bold, "wear it and get noticed" fragrance rather than a subtle daily option, and it fills a gap in our range for exactly that occasion.
-amazon_url: ""
-inspired_by_name: Jean Paul Gaultier Scandal by Night
 inspired_by_note: Same honeyed, tuberose-laced gourmand character as JPG's
   Scandal by Night flanker.
-gtin: "6291108322178"
-exclude_from_feed: true
 pt:
   blind_buy_note_pt: Mel espesso e tuberosa, ricos sem pedir desculpa. Feito para
     quem já adora florais doces e pesados.
@@ -88,10 +78,20 @@ pt:
 
     É um perfume ousado, do tipo que se usa para dar nas vistas, em vez de uma opção diária discreta, e preenche uma lacuna na nossa gama exatamente para essa ocasião.
 ebay_url: ""
-brand: Fragrance World
-char_sweet: 4
-heart_notes: Cherry, Tuberose, Orange Blossom, Pear, Himalayan Nard (Jatamansi)
-origin: UAE
+description_full: >-
+  <p>Scandant by Night opens with a distinctive honey and bitter orange accord,
+  lifted by citrus: sweet and a little tart at once. The heart is where it gets
+  interesting: cherry, tuberose, orange blossom and pear build a lush,
+  fruity-floral bouquet, given an unusual green-earthy edge by Himalayan nard.
+  It closes on a warm, sensual base of tonka bean, vanilla, patchouli,
+  sandalwood, amberwood and white musk.</p>
+
+
+  <p>This is a strong, confident fragrance built for evening wear. Think date nights and cooler-season special occasions rather than everyday daytime use.</p>
+amazon_url: ""
+inspired_by_name: Jean Paul Gaultier Scandal by Night
+gtin: "6291108322178"
+exclude_from_feed: true
 es:
   blind_buy_note_es: Miel espesa y nardo, ricos sin pedir perdón. Hecho para quien
     ya adora los florales dulces y pesados.
