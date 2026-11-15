@@ -6,12 +6,12 @@ brand: Fragrance World
 gender: Women
 size: 100ml
 concentration: Eau de Parfum (EDP)
-badge: ""
+badge: Popular
 stock_status: on_order
 stock_quantity: 12
 expected_date: November 2026
 featured: false
-published: false
+published: true
 date_added: 2026-11-11
 fragrance_family: Sweet Floral Gourmand
 best_for: Evening, Date night, Autumn/Winter | Hot days
@@ -32,7 +32,7 @@ base_notes: Beeswax, Caramel, Patchouli, Licorice
 accords_text: honey, sweet, white floral, citrus, caramel, amber
 origin: UAE
 vegan: false
-image_main: /images/uploads/fragrance-world-scandant-belle-celine-edp-100ml-main.jpg
+image_main: /images/uploads/scandant-belle-celine.webp
 description_short: A warm, honeyed white floral. Blood orange and mandarin open
   it, gardenia and peach fill the heart, and caramel, beeswax and patchouli
   finish it.
