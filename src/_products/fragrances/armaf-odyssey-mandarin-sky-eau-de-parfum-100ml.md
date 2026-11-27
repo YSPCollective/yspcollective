@@ -7,10 +7,10 @@ gender: Men
 size: 100ml
 concentration: Eau de Parfum (EDP)
 badge: Popular
-stock_status: in_stock
+stock_status: sold_out
 stock_quantity: 2
 expected_date: ""
-featured: true
+featured: false
 published: true
 date_added: 2026-05-28
 fragrance_family: Amber Citrus Woody
