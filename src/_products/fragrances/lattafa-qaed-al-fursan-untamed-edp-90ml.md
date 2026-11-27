@@ -9,7 +9,7 @@ size: 90ml
 concentration: Eau de Parfum (EDP)
 badge: Popular
 custom_badge: ""
-stock_status: on_order
+stock_status: in_stock
 stock_quantity: 10
 expected_date: November 2026
 featured: false
@@ -42,14 +42,21 @@ gallery:
   - /images/uploads/qaed-al-fursan-untamed-perfume-90ml-edp-lattafa-2.webp
 description_short: A warm, aromatic spicy scent with nutmeg, cardamom and
   mandarin, a lavender and caramel heart, and a woody, resinous amber base.
-description_full: |-
-  <p>Qaed Al Fursan Untamed opens with warm nutmeg, cardamom and cinnamon, with a lift of mandarin on top.</p>
+description_full: >-
+  <p>Qaed Al Fursan Untamed opens with warm nutmeg, cardamom and cinnamon, with
+  a lift of mandarin on top.</p>
+
 
   <p>Lavender, geranium and clary sage give an aromatic heart with a hint of caramel, and cedarwood, olibanum, vetiver, labdanum and amber close it out.</p>
 
+
   <p>It sits alongside the original Qaed Al Fursan as a spicier, warmer take on the line.</p>
-ysp_thoughts: |-
-  <p>Not to be confused with the original Qaed Al Fursan, which is fruity and fresh. This Untamed version is warmer and spicier, with cinnamon, nutmeg and cardamom over lavender and amber, and it holds around 4.3 out of 5 from more than 1,000 people on Fragrantica.</p>
+ysp_thoughts: >-
+  <p>Not to be confused with the original Qaed Al Fursan, which is fruity and
+  fresh. This Untamed version is warmer and spicier, with cinnamon, nutmeg and
+  cardamom over lavender and amber, and it holds around 4.3 out of 5 from more
+  than 1,000 people on Fragrantica.</p>
+
 
   <p>We see it as a more mature, polished take on the sweet-spicy "Eros style" scent, and a lot of people rate it for the price. Longevity varies a lot from person to person, from four or five hours up to much longer, so think of it as a good cool-weather option rather than a beast.</p>
 amazon_url: ""
