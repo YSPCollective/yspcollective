@@ -9,7 +9,7 @@ size: 100ml
 concentration: Eau de Parfum (EDP)
 badge: Premium
 custom_badge: ""
-stock_status: on_order
+stock_status: in_stock
 stock_quantity: 5
 expected_date: November 2026
 featured: false
@@ -42,14 +42,19 @@ gallery:
   - /images/uploads/musamam_1.webp
 description_short: A smooth, woody-aromatic unisex scent with saffron, lavender
   and mandarin over cedar, amberwood and frankincense.
-description_full: |-
-  <p>Musamam opens with saffron, lavender and bright Italian mandarin, fresh with a touch of luxury.</p>
+description_full: >-
+  <p>Musamam opens with saffron, lavender and bright Italian mandarin, fresh
+  with a touch of luxury.</p>
+
 
   <p>The heart is dry and woody, built on Virginia cedar, amberwood and geranium. Frankincense, akigalawood and cistus then bring a resinous, slightly ambery finish.</p>
 
+
   <p>A clean, polished scent that reads as smart rather than sweet, and works from the office to the evening.</p>
-ysp_thoughts: |-
-  <p>Not to be confused with Musamam White Intense, which we already stock. This is the original, and it's a drier, more woody take.</p>
+ysp_thoughts: >-
+  <p>Not to be confused with Musamam White Intense, which we already stock. This
+  is the original, and it's a drier, more woody take.</p>
+
 
   <p>It's a good pick if you want something refined that's easy to wear in cooler weather.</p>
 amazon_url: ""
