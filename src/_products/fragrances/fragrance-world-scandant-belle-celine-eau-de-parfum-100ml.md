@@ -7,7 +7,7 @@ gender: Women
 size: 100ml
 concentration: Eau de Parfum (EDP)
 badge: Popular
-stock_status: on_order
+stock_status: in_stock
 stock_quantity: 12
 expected_date: November 2026
 featured: false
