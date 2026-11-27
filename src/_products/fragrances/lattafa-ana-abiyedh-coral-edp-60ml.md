@@ -7,7 +7,7 @@ gender: Unisex
 size: 60ml
 concentration: Eau de Parfum (EDP)
 badge: Bestseller
-stock_status: on_order
+stock_status: in_stock
 stock_quantity: 15
 expected_date: October 2026
 featured: false
