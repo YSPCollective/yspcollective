@@ -7,9 +7,9 @@ brand: Lattafa
 gender: Unisex
 size: 100ml
 concentration: Eau de Parfum (EDP)
-badge: ""
+badge: Popular
 custom_badge: ""
-stock_status: on_order
+stock_status: in_stock
 stock_quantity: 8
 expected_date: November 2026
 featured: false
