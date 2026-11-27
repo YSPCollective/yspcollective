@@ -9,7 +9,7 @@ size: 100ml
 concentration: Eau de Parfum (EDP)
 badge: Viral
 custom_badge: ""
-stock_status: on_order
+stock_status: in_stock
 stock_quantity: 6
 expected_date: November 2026
 featured: false
@@ -41,14 +41,20 @@ gallery:
   - /images/uploads/khamrah-qahwa-2.webp
 description_short: A warm, sweet gourmand with cardamom, ginger and cinnamon, a
   praline heart, and a rich base of coffee, tonka bean, benzoin and vanilla.
-description_full: |-
-  <p>Khamrah Qahwa opens with warm cardamom, ginger and cinnamon, spicy and inviting straight away.</p>
+description_full: >-
+  <p>Khamrah Qahwa opens with warm cardamom, ginger and cinnamon, spicy and
+  inviting straight away.</p>
+
 
   <p>The heart is sweet and nutty, with praline, white flowers and candied fruits. Coffee, tonka bean, benzoin, vanilla and musk then create a long, rich, cosy dry-down.</p>
 
+
   <p>This is the coffee-led sibling of Khamrah, and it's made for cold weather and evenings.</p>
-ysp_thoughts: |-
-  <p>With around 4.3 out of 5 from almost 17,000 people on Fragrantica, this is one of the most popular Lattafa fragrances there is, and it's easy to see why. It's a big, warm gourmand with a loyal following.</p>
+ysp_thoughts: >-
+  <p>With around 4.3 out of 5 from almost 17,000 people on Fragrantica, this is
+  one of the most popular Lattafa fragrances there is, and it's easy to see why.
+  It's a big, warm gourmand with a loyal following.</p>
+
 
   <p>A quick tip from us: it's very sweet and it projects well, so a couple of sprays is plenty. Best in autumn and winter.</p>
 amazon_url: ""
