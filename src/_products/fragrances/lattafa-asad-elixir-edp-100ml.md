@@ -7,9 +7,9 @@ brand: Lattafa
 gender: Men
 size: 100ml
 concentration: Eau de Parfum (EDP)
-badge: Popular
+badge: Viral
 custom_badge: ""
-stock_status: on_order
+stock_status: in_stock
 stock_quantity: 6
 expected_date: November 2026
 featured: false
@@ -41,14 +41,20 @@ gallery: []
 description_short: A warm, spicy-woody scent with pink pepper, saffron and
   grapefruit, a tobacco and vanilla heart, and a base of patchouli, olibanum and
   amber.
-description_full: |-
-  <p>Asad Elixir opens with pink pepper, saffron and grapefruit: a spicy citrus start with some real bite to it.</p>
+description_full: >-
+  <p>Asad Elixir opens with pink pepper, saffron and grapefruit: a spicy citrus
+  start with some real bite to it.</p>
+
 
   <p>The heart turns smoky and creamy, with tobacco, cedarwood and vanilla. Then patchouli, olibanum, cashmeran and amber add depth and warmth underneath.</p>
 
+
   <p>It's a bold, masculine scent for cooler evenings, with noticeably more richness than the original Asad.</p>
-ysp_thoughts: |-
-  <p>The Elixir is the smoother, warmer side of the Asad line, so don't expect the same profile as the original. It has a clear following too, at around 4.4 out of 5 from more than 2,800 people on Fragrantica.</p>
+ysp_thoughts: >-
+  <p>The Elixir is the smoother, warmer side of the Asad line, so don't expect
+  the same profile as the original. It has a clear following too, at around 4.4
+  out of 5 from more than 2,800 people on Fragrantica.</p>
+
 
   <p>We'd point it at anyone who likes tobacco and spice with a bit of cosy sweetness. It's the one we'd reach for on a cold night out.</p>
 amazon_url: ""
