@@ -8,8 +8,8 @@ size: 100ml
 concentration: Eau de Parfum (EDP)
 badge: Trending
 custom_badge: ""
-stock_status: sold_out
-stock_quantity: 0
+stock_status: in_stock
+stock_quantity: 12
 expected_date: ""
 featured: false
 published: true
