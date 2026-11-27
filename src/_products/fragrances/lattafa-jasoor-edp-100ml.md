@@ -7,9 +7,9 @@ brand: Lattafa
 gender: Unisex
 size: 100ml
 concentration: Eau de Parfum (EDP)
-badge: ""
+badge: Curated
 custom_badge: ""
-stock_status: on_order
+stock_status: in_stock
 stock_quantity: 8
 expected_date: November 2026
 featured: false
@@ -42,14 +42,22 @@ gallery:
   - /images/uploads/jasoor.webp
 description_short: An aromatic spicy unisex fragrance with bergamot, cardamom
   and lavender over a dry base of tobacco, leather, vetiver and tonka.
-description_full: |-
-  <p>Jasoor opens with bergamot, cardamom and a touch of apple, then moves quickly into an aromatic heart of lavender, geranium and tobacco.</p>
+description_full: >-
+  <p>Jasoor opens with bergamot, cardamom and a touch of apple, then moves
+  quickly into an aromatic heart of lavender, geranium and tobacco.</p>
+
 
   <p>The base is dry and slightly smoky: patchouli, leather, vetiver and tonka bean.</p>
 
+
   <p>It reads as confident and smart, a good fit for cooler days and evenings.</p>
-ysp_thoughts: |-
-  <p>Tobacco and leather over lavender is a distinctive combination, and it suits people who like their fragrances dry and aromatic rather than sweet. It sits at around 4.4 out of 5 from more than 1,800 people on Fragrantica. It gets mentioned in the same breath as Xerjoff Erba Pura, but it's a very different, more aromatic style, so don't expect a copy.</p>
+ysp_thoughts: >-
+  <p>Tobacco and leather over lavender is a distinctive combination, and it
+  suits people who like their fragrances dry and aromatic rather than sweet. It
+  sits at around 4.4 out of 5 from more than 1,800 people on Fragrantica. It
+  gets mentioned in the same breath as Xerjoff Erba Pura, but it's a very
+  different, more aromatic style, so don't expect a copy.</p>
+
 
   <p>Honest heads up: the dry tobacco and lavender style isn't for everyone. If it is for you, it's a real step away from the usual sweet stuff.</p>
 amazon_url: ""
