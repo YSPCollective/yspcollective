@@ -7,9 +7,9 @@ brand: Lattafa
 gender: Unisex
 size: 100ml
 concentration: Eau de Parfum (EDP)
-badge: ""
+badge: Curated
 custom_badge: ""
-stock_status: on_order
+stock_status: in_stock
 stock_quantity: 11
 expected_date: November 2026
 featured: false
@@ -43,14 +43,22 @@ gallery:
 description_short: A sweet, fruity-floral unisex scent with blackcurrant,
   pineapple and apricot, a soft white floral heart, and a smooth caramel-vanilla
   base.
-description_full: |-
-  <p>Nasmaat opens with juicy blackcurrant, pineapple and apricot, sweet and bright rather than sharp.</p>
+description_full: >-
+  <p>Nasmaat opens with juicy blackcurrant, pineapple and apricot, sweet and
+  bright rather than sharp.</p>
+
 
   <p>Magnolia, orange blossom, rose and jasmine soften the middle, then caramel, vanilla, sandalwood and cashmeran bring a creamy, warm finish.</p>
 
+
   <p>A friendly, approachable fragrance that suits everyday wear, particularly in milder weather.</p>
-ysp_thoughts: |-
-  <p>We'll be upfront: this one divides opinion. The opening is the star, with juicy blackcurrant, apricot and pineapple that is bright and properly fruity, and plenty of people find it lasts well. A few find the floral dry-down a touch synthetic, so it suits anyone who likes a sweet, modern fruity-floral rather than a natural one.</p>
+ysp_thoughts: >-
+  <p>We'll be upfront: this one divides opinion. The opening is the star, with
+  juicy blackcurrant, apricot and pineapple that is bright and properly fruity,
+  and plenty of people find it lasts well. A few find the floral dry-down a
+  touch synthetic, so it suits anyone who likes a sweet, modern fruity-floral
+  rather than a natural one.</p>
+
 
   <p>It's a fun, easy everyday spray, and a good pick if you like Lattafa's sweeter side.</p>
 amazon_url: ""
