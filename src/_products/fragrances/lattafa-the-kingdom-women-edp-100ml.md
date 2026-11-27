@@ -9,7 +9,7 @@ size: 100ml
 concentration: Eau de Parfum (EDP)
 badge: Curated
 custom_badge: ""
-stock_status: on_order
+stock_status: in_stock
 stock_quantity: 11
 expected_date: November 2026
 featured: false
