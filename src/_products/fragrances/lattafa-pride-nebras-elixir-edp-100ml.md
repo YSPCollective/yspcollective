@@ -9,7 +9,7 @@ size: 100ml
 concentration: Eau de Parfum (EDP)
 badge: Curated
 custom_badge: ""
-stock_status: on_order
+stock_status: in_stock
 stock_quantity: 6
 expected_date: November 2026
 featured: false
@@ -42,14 +42,21 @@ gallery:
   - /images/uploads/nebras-elixir___250918.webp
 description_short: A very sweet, creamy gourmand with milk candy and whipped
   cream, a sugar cane and heliotrope heart, and a soft vanilla and musk base.
-description_full: |-
-  <p>Nebras Elixir opens with milk candy and whipped cream, sweet and playful from the first spray.</p>
+description_full: >-
+  <p>Nebras Elixir opens with milk candy and whipped cream, sweet and playful
+  from the first spray.</p>
+
 
   <p>Sugar cane and powdery heliotrope sit at the heart, then vanilla, musk and ambroxan give it a smooth, soft dry-down.</p>
 
+
   <p>A dessert-style scent with a clean finish, best suited to cooler days and evenings.</p>
-ysp_thoughts: |-
-  <p>This is a true sugar-lover's scent, with milk candy and whipped cream leading into a soft vanilla base. Think of it as a more refined, grown-up version of Lattafa's Eclaire. It sits at around 4.1 out of 5 from more than 1,100 people on Fragrantica.</p>
+ysp_thoughts: >-
+  <p>This is a true sugar-lover's scent, with milk candy and whipped cream
+  leading into a soft vanilla base. Think of it as a more refined, grown-up
+  version of Lattafa's Eclaire. It sits at around 4.1 out of 5 from more than
+  1,100 people on Fragrantica.</p>
+
 
   <p>We'll be upfront: projection is modest for some, and a couple of people mention a sharp opening that settles after a few days. If you prefer fresh or woody fragrances it won't be for you, but if you love a creamy gourmand it's a comforting, wearable pick.</p>
 amazon_url: ""
