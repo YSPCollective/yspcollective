@@ -32,7 +32,7 @@ base_notes: Beeswax, Caramel, Patchouli, Licorice
 accords_text: honey, sweet, white floral, citrus, caramel, amber
 origin: UAE
 vegan: false
-image_main: /images/uploads/scandant-belle-celine.webp
+image_main: /images/uploads/screenshot-2026-11-28-132846.jpg
 description_short: A warm, honeyed white floral. Blood orange and mandarin open
   it, gardenia and peach fill the heart, and caramel, beeswax and patchouli
   finish it.
