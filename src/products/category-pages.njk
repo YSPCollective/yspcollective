@@ -275,8 +275,17 @@ eleventyComputed:
   {% if cat.filter_type === "gender" %}
     {% set filteredProducts = collections.allProducts | selectattr("gender") %}
     {% set catProducts = [] %}
+    {# Men/Women pages also include Unisex scents that lean that way, using the
+       existing char_masculine score (1 = very feminine, 5 = very masculine).
+       Men: unisex with score >= 3. Women: unisex with score <= 3. Score 3 or
+       missing = balanced, shown on both. The Unisex page is unchanged. #}
     {% for p in collections.allProducts %}
+      {% set lean = p.char_masculine if p.char_masculine else 3 %}
       {% if p.gender === cat.filter_value %}
+        {% set catProducts = (catProducts.push(p), catProducts) %}
+      {% elif p.gender === "Unisex" and cat.filter_value === "Men" and lean >= 3 %}
+        {% set catProducts = (catProducts.push(p), catProducts) %}
+      {% elif p.gender === "Unisex" and cat.filter_value === "Women" and lean <= 3 %}
         {% set catProducts = (catProducts.push(p), catProducts) %}
       {% endif %}
     {% endfor %}
@@ -344,7 +353,7 @@ eleventyComputed:
           {% elif p.stock_status === 'last_one' %}<span class="cat-stock-flag flag-last">Last One</span>
           {% elif p.stock_status === 'on_order' %}<span class="cat-stock-flag flag-arriving">{{ 'Arriving ' + p.expected_date if p.expected_date else 'Arriving soon' }}</span>{% endif %}
         </div>
-        <div class="cat-product-meta">{{ p.brand }} · {{ p.concentration or p.category }}</div>
+        <div class="cat-product-meta">{{ p.brand }} · {{ p.concentration or p.category }}{% if p.gender === "Unisex" and cat.filter_type === "gender" and cat.filter_value !== "Unisex" %} · Unisex{% endif %}</div>
         <div class="cat-product-name">{{ p.name }}</div>
         <div class="cat-product-price">€{{ p.price }}</div>
         {% if p.avg_rating %}<div class="cat-product-rating"><span class="rating-stars">★ {{ p.avg_rating }}</span><span class="rating-count">({{ p.review_count }})</span></div>{% endif %}
