@@ -443,7 +443,10 @@ eleventyComputed:
           meta.includes(query) ||
           scentFamily.includes(query);
 
-        var matchesFamily = !activeScentFamily || scentFamily.includes(activeScentFamily);
+        var accords = (card.dataset.accords || '').toLowerCase().split(',');
+        var matchesFamily = !activeScentFamily ||
+          scentFamily.includes(activeScentFamily) ||
+          accords.some(function(a) { return a.includes(activeScentFamily); });
 
         var matchesStock = !(hideSoldEl && hideSoldEl.checked && card.dataset.stock === 'sold_out');
 
@@ -469,7 +472,7 @@ eleventyComputed:
 
     document.querySelectorAll('.cat-accord-chip').forEach(function(chip) {
       chip.addEventListener('click', function() {
-        var scent = chip.dataset.scent;
+        var scent = chip.dataset.accord;
         if (activeScentFamily === scent) {
           activeScentFamily = null;
           chip.classList.remove('active');
