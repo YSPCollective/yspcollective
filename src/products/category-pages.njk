@@ -209,6 +209,19 @@ eleventyComputed:
   }
   .cat-accord-chip:hover { border-color: var(--accent); color: var(--accent); }
   .cat-accord-chip.active { background: var(--accent); border-color: var(--accent); color: var(--white); }
+  .cat-hide-sold {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--grey);
+    cursor: pointer;
+    user-select: none;
+  }
+  .cat-hide-sold input { accent-color: var(--accent); width: 1rem; height: 1rem; cursor: pointer; margin: 0; }
   .cat-no-results { grid-column: 1 / -1; text-align: center; padding: 3rem; color: var(--grey); font-size: 0.9rem; }
 
   .cat-product-badge.badge-bestseller { background: #c09a8a; }
@@ -308,6 +321,7 @@ eleventyComputed:
   <!-- SEARCH & FILTERS -->
   <div class="cat-search-wrap">
     <input type="text" id="cat-search-input" class="cat-search-input" placeholder="Search by name or brand…" autocomplete="off">
+    <div><label class="cat-hide-sold"><input type="checkbox" id="cat-hide-sold"> Hide sold out</label></div>
     {% if cat.section === 'fragrances' %}
     <div class="cat-accord-chips">
       <button class="cat-accord-chip" data-accord="oud">Oud</button>
@@ -410,6 +424,7 @@ eleventyComputed:
     var noResults = document.getElementById('cat-no-results');
     var cards = Array.from(document.querySelectorAll('.cat-product-card'));
     var activeScentFamily = null;
+    var hideSoldEl = document.getElementById('cat-hide-sold');
 
     function filterCards() {
       var query = searchInput ? searchInput.value.toLowerCase().trim() : '';
@@ -430,7 +445,9 @@ eleventyComputed:
 
         var matchesFamily = !activeScentFamily || scentFamily.includes(activeScentFamily);
 
-        var visible = matchesQuery && matchesFamily;
+        var matchesStock = !(hideSoldEl && hideSoldEl.checked && card.dataset.stock === 'sold_out');
+
+        var visible = matchesQuery && matchesFamily && matchesStock;
         card.style.display = visible ? '' : 'none';
         if (visible) shown++;
       });
@@ -445,6 +462,9 @@ eleventyComputed:
 
     if (searchInput) {
       searchInput.addEventListener('input', filterCards);
+    }
+    if (hideSoldEl) {
+      hideSoldEl.addEventListener('change', filterCards);
     }
 
     document.querySelectorAll('.cat-accord-chip').forEach(function(chip) {
