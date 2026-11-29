@@ -10,7 +10,7 @@ concentration: Eau de Parfum (EDP)
 badge: ""
 custom_badge: ""
 stock_status: in_stock
-stock_quantity: 9
+stock_quantity: 6
 expected_date: October 2026
 featured: false
 published: true
@@ -64,5 +64,5 @@ inspired_by_note: Same rich vanilla, lavender and cacao gourmand character at a
 ebay_url: ""
 origin: UAE
 gtin: "6290360598338"
-exclude_from_feed: true
+exclude_from_feed: false
 ---
