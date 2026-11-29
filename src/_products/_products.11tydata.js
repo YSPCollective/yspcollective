@@ -8,6 +8,6 @@
 // while leaving the source file (and its published flag) untouched for later.
 module.exports = {
   eleventyComputed: {
-    permalink: (data) => (data.published === false ? false : data.permalink),
+    permalink: () => false,
   },
 };

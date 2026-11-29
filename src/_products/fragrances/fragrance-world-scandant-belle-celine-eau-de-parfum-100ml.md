@@ -1,5 +1,5 @@
 ---
-name: Fragrance World Scandant Belle Celine Eau de Parfum 100ml
+name: Fragrance World Scandant Woman Eau de Parfum 100ml
 slug: fragrance-world-scandant-belle-celine-edp-100ml
 price: "19.90"
 brand: Fragrance World
@@ -26,19 +26,23 @@ char_fresh: 2
 char_masculine: 1
 char_unique: 2
 char_versatile: 3
-top_notes: Blood Orange, Mandarin Orange
+top_notes: Mandarin, Red Orange
 heart_notes: Honey, Gardenia, Orange Blossom, Jasmine, Peach
 base_notes: Beeswax, Caramel, Patchouli, Licorice
 accords_text: honey, sweet, white floral, citrus, caramel, amber
 origin: UAE
 vegan: false
+<<<<<<< HEAD
 image_main: /images/uploads/screenshot-2026-11-28-132846.jpg
 description_short: A warm, honeyed white floral. Blood orange and mandarin open
   it, gardenia and peach fill the heart, and caramel, beeswax and patchouli
+=======
+image_main: /images/uploads/scandant-belle-celine.webp
+description_short: A warm, honeyed white floral. Mandarin and red orange open it, gardenia and peach fill the heart, and caramel, beeswax and patchouli
+>>>>>>> 82e268b (Rename Scandant Belle Celine to Scandant Woman, fix notes)
   finish it.
 description_full: >-
-  <p>Scandant Belle Celine opens bright, with blood orange and mandarin giving
-  way almost at once to a honeyed heart of gardenia, orange blossom, jasmine and
+  <p>Scandant Woman opens bright, with mandarin and red orange giving way almost at once to a honeyed heart of gardenia, orange blossom, jasmine and
   peach.</p>
 
 
@@ -58,18 +62,16 @@ inspired_by_note: Follows the same honey, gardenia and caramel line as Gaultier'
 gtin: "6291108322161"
 exclude_from_feed: true
 pt:
-  name_pt: Fragrance World Scandant Belle Celine Eau de Parfum 100ml
+  name_pt: Fragrance World Scandant Woman Eau de Parfum 100ml
   blind_buy_note_pt: Mel, caramelo e florais brancos. Compre com confiança se
     gosta de gourmands doces; experimente primeiro se prefere perfumes frescos
     ou secos.
   best_for_pt: Noite, Encontros, Outono/Inverno | Dias de calor
   inspired_by_note_pt: Segue a mesma linha de mel, gardénia e caramelo do Scandal da Gaultier.
-  description_short_pt: Um floral branco quente e amelado. Laranja sanguínea e
-    tangerina abrem, gardénia e pêssego preenchem o coração, e caramelo, cera de
+  description_short_pt: Um floral branco quente e amelado. Tangerina e laranja vermelha abrem, gardénia e pêssego preenchem o coração, e caramelo, cera de
     abelha e patchouli fecham.
   description_full_pt: >-
-    <p>O Scandant Belle Celine abre luminoso, com laranja sanguínea e tangerina
-    que dão lugar quase de imediato a um coração amelado de gardénia, flor de
+    <p>O Scandant Woman abre luminoso, com tangerina e laranja vermelha que dão lugar quase de imediato a um coração amelado de gardénia, flor de
     laranjeira, jasmim e pêssego.</p>
 
 
@@ -85,18 +87,16 @@ pt:
 
     <p>É doce e nota-se, por isso é para quem gosta de perfumes quentes e com tendência gourmand. Se costuma usar perfumes frescos ou secos, experimente primeiro uma amostra.</p>
 es:
-  name_es: Fragrance World Scandant Belle Celine Eau de Parfum 100ml
+  name_es: Fragrance World Scandant Woman Eau de Parfum 100ml
   blind_buy_note_es: Miel, caramelo y florales blancos. Cómpralo con confianza si
     te gustan los gourmand dulces; prueba una muestra antes si prefieres
     perfumes frescos o secos.
   best_for_es: Noche, Citas, Otoño/Invierno | Días de calor
   inspired_by_note_es: Sigue la misma línea de miel, gardenia y caramelo del Scandal de Gaultier.
-  description_short_es: Un floral blanco cálido y amielado. Naranja sanguina y
-    mandarina abren, gardenia y melocotón llenan el corazón, y caramelo, cera de
+  description_short_es: Un floral blanco cálido y amielado. Mandarina y naranja roja abren, gardenia y melocotón llenan el corazón, y caramelo, cera de
     abejas y pachulí cierran.
   description_full_es: >-
-    <p>Scandant Belle Celine abre luminoso, con naranja sanguina y mandarina que
-    dan paso casi enseguida a un corazón amielado de gardenia, azahar, jazmín y
+    <p>Scandant Woman abre luminoso, con mandarina y naranja roja que dan paso casi enseguida a un corazón amielado de gardenia, azahar, jazmín y
     melocotón.</p>
 
 
