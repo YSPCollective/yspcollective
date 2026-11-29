@@ -10,7 +10,7 @@ concentration: Eau de Parfum (EDP)
 badge: Popular
 custom_badge: ""
 stock_status: in_stock
-stock_quantity: 8
+stock_quantity: 7
 expected_date: November 2026
 featured: false
 published: true
@@ -66,5 +66,5 @@ inspired_by_note: Same cognac, cinnamon and warm woody DNA, with a sharper black
 ebay_url: ""
 origin: UAE
 gtin: "6290360598901"
-exclude_from_feed: true
+exclude_from_feed: false
 ---
