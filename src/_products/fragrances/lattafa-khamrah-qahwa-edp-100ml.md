@@ -10,7 +10,7 @@ concentration: Eau de Parfum (EDP)
 badge: Viral
 custom_badge: ""
 stock_status: in_stock
-stock_quantity: 6
+stock_quantity: 5
 expected_date: November 2026
 featured: false
 published: true
@@ -63,5 +63,5 @@ inspired_by_note: The same boozy, spiced-vanilla gourmand style, with a dark cof
 ebay_url: ""
 origin: UAE
 gtin: "6290360593661"
-exclude_from_feed: true
+exclude_from_feed: false
 ---
