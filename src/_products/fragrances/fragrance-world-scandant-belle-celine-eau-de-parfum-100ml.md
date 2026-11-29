@@ -33,10 +33,12 @@ accords_text: honey, sweet, white floral, citrus, caramel, amber
 origin: UAE
 vegan: false
 image_main: /images/uploads/screenshot-2026-11-28-132846.jpg
-description_short: A warm, honeyed white floral. Mandarin and red orange open it, gardenia and peach fill the heart, and caramel, beeswax and patchouli finish it.
+description_short: A warm, honeyed white floral. Mandarin and red orange open
+  it, gardenia and peach fill the heart, and caramel, beeswax and patchouli
+  finish it.
 description_full: >-
-  <p>Scandant Woman opens bright, with mandarin and red orange giving way almost at once to a honeyed heart of gardenia, orange blossom, jasmine and
-  peach.</p>
+  <p>Scandant Woman opens bright, with mandarin and red orange giving way almost
+  at once to a honeyed heart of gardenia, orange blossom, jasmine and peach.</p>
 
 
   <p>The base is where the sweetness settles: beeswax, caramel and patchouli, with a touch of licorice for a darker edge.</p>
@@ -53,7 +55,7 @@ ysp_thoughts: >-
 inspired_by_name: Jean Paul Gaultier Scandal
 inspired_by_note: Follows the same honey, gardenia and caramel line as Gaultier's Scandal.
 gtin: "6291108322161"
-exclude_from_feed: true
+exclude_from_feed: false
 pt:
   name_pt: Fragrance World Scandant Woman Eau de Parfum 100ml
   blind_buy_note_pt: Mel, caramelo e florais brancos. Compre com confiança se
@@ -61,10 +63,12 @@ pt:
     ou secos.
   best_for_pt: Noite, Encontros, Outono/Inverno | Dias de calor
   inspired_by_note_pt: Segue a mesma linha de mel, gardénia e caramelo do Scandal da Gaultier.
-  description_short_pt: Um floral branco quente e amelado. Tangerina e laranja vermelha abrem, gardénia e pêssego preenchem o coração, e caramelo, cera de
+  description_short_pt: Um floral branco quente e amelado. Tangerina e laranja
+    vermelha abrem, gardénia e pêssego preenchem o coração, e caramelo, cera de
     abelha e patchouli fecham.
   description_full_pt: >-
-    <p>O Scandant Woman abre luminoso, com tangerina e laranja vermelha que dão lugar quase de imediato a um coração amelado de gardénia, flor de
+    <p>O Scandant Woman abre luminoso, com tangerina e laranja vermelha que dão
+    lugar quase de imediato a um coração amelado de gardénia, flor de
     laranjeira, jasmim e pêssego.</p>
 
 
@@ -86,10 +90,12 @@ es:
     perfumes frescos o secos.
   best_for_es: Noche, Citas, Otoño/Invierno | Días de calor
   inspired_by_note_es: Sigue la misma línea de miel, gardenia y caramelo del Scandal de Gaultier.
-  description_short_es: Un floral blanco cálido y amielado. Mandarina y naranja roja abren, gardenia y melocotón llenan el corazón, y caramelo, cera de
+  description_short_es: Un floral blanco cálido y amielado. Mandarina y naranja
+    roja abren, gardenia y melocotón llenan el corazón, y caramelo, cera de
     abejas y pachulí cierran.
   description_full_es: >-
-    <p>Scandant Woman abre luminoso, con mandarina y naranja roja que dan paso casi enseguida a un corazón amielado de gardenia, azahar, jazmín y
+    <p>Scandant Woman abre luminoso, con mandarina y naranja roja que dan paso
+    casi enseguida a un corazón amielado de gardenia, azahar, jazmín y
     melocotón.</p>
 
 
