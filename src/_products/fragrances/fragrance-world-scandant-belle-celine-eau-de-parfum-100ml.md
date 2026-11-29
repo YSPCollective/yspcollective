@@ -32,15 +32,8 @@ base_notes: Beeswax, Caramel, Patchouli, Licorice
 accords_text: honey, sweet, white floral, citrus, caramel, amber
 origin: UAE
 vegan: false
-<<<<<<< HEAD
 image_main: /images/uploads/screenshot-2026-11-28-132846.jpg
-description_short: A warm, honeyed white floral. Blood orange and mandarin open
-  it, gardenia and peach fill the heart, and caramel, beeswax and patchouli
-=======
-image_main: /images/uploads/scandant-belle-celine.webp
-description_short: A warm, honeyed white floral. Mandarin and red orange open it, gardenia and peach fill the heart, and caramel, beeswax and patchouli
->>>>>>> 82e268b (Rename Scandant Belle Celine to Scandant Woman, fix notes)
-  finish it.
+description_short: A warm, honeyed white floral. Mandarin and red orange open it, gardenia and peach fill the heart, and caramel, beeswax and patchouli finish it.
 description_full: >-
   <p>Scandant Woman opens bright, with mandarin and red orange giving way almost at once to a honeyed heart of gardenia, orange blossom, jasmine and
   peach.</p>
