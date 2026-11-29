@@ -40,27 +40,18 @@ vegan: false
 image_main: /images/uploads/lattafa-nasmaat.png
 gallery:
   - /images/uploads/lattafa-nasmaat-2.png
-description_short: A sweet, fruity-floral unisex scent with blackcurrant,
-  pineapple and apricot, a soft white floral heart, and a smooth caramel-vanilla
-  base.
+description_short: >-
+  A sweet, fruity-floral unisex scent. Blackcurrant, pineapple and apricot open it, over a soft floral heart and a caramel-vanilla base.
 description_full: >-
-  <p>Nasmaat opens with juicy blackcurrant, pineapple and apricot, sweet and
-  bright rather than sharp.</p>
-
+  <p>Nasmaat opens with juicy blackcurrant, pineapple and apricot, sweet and bright rather than sharp.</p>
 
   <p>Magnolia, orange blossom, rose and jasmine soften the middle, then caramel, vanilla, sandalwood and cashmeran bring a creamy, warm finish.</p>
 
-
-  <p>A friendly, approachable fragrance that suits everyday wear, particularly in milder weather.</p>
+  <p>It's a friendly, approachable fragrance for everyday wear, especially in milder weather.</p>
 ysp_thoughts: >-
-  <p>We'll be upfront: this one divides opinion. The opening is the star, with
-  juicy blackcurrant, apricot and pineapple that is bright and properly fruity,
-  and plenty of people find it lasts well. A few find the floral dry-down a
-  touch synthetic, so it suits anyone who likes a sweet, modern fruity-floral
-  rather than a natural one.</p>
+  <p>The opening is the star: juicy blackcurrant, apricot and pineapple, properly fruity and fun. It's a cheerful everyday spray with a creamy caramel-vanilla finish.</p>
 
-
-  <p>It's a fun, easy everyday spray, and a good pick if you like Lattafa's sweeter side.</p>
+  <p>A great pick if you like Lattafa's sweeter side, and an easy, feel-good one to reach for through spring, summer and autumn.</p>
 amazon_url: ""
 inspired_by_name: ""
 inspired_by_note: ""
@@ -68,4 +59,38 @@ ebay_url: ""
 origin: UAE
 gtin: "6290360598871"
 exclude_from_feed: false
+pt:
+  name_pt: Lattafa Nasmaat Eau de Parfum 100ml
+  best_for_pt: Dia, Primavera/Verão, Casual
+  blind_buy_note_pt: >-
+    Groselha negra, ananás e alperce sobre caramelo, baunilha e sândalo. Doce e frutado, por isso é melhor se gosta de perfumes gourmand.
+  description_short_pt: >-
+    Um perfume unissexo doce, frutado e floral. Abre com groselha negra, ananás e alperce, sobre um coração floral suave e uma base de caramelo e baunilha.
+  description_full_pt: >-
+    <p>O Nasmaat abre com groselha negra suculenta, ananás e alperce, doce e luminoso em vez de agressivo.</p>
+
+    <p>Magnólia, flor de laranjeira, rosa e jasmim suavizam o meio, e depois caramelo, baunilha, sândalo e cashmeran trazem um final cremoso e quente.</p>
+
+    <p>É um perfume simpático e acessível para o dia a dia, sobretudo em tempo mais ameno.</p>
+  ysp_thoughts_pt: >-
+    <p>A abertura é a estrela: groselha negra suculenta, alperce e ananás, verdadeiramente frutados e divertidos. É um spray alegre para o dia a dia, com um final cremoso de caramelo e baunilha.</p>
+
+    <p>Uma ótima escolha se gosta do lado mais doce da Lattafa, e um perfume fácil e bem-disposto para a primavera, o verão e o outono.</p>
+es:
+  name_es: Lattafa Nasmaat Eau de Parfum 100ml
+  best_for_es: Día, Primavera/Verano, Casual
+  blind_buy_note_es: >-
+    Casis, piña y albaricoque sobre caramelo, vainilla y sándalo. Dulce y afrutado, así que es mejor si disfrutas de los perfumes gourmand.
+  description_short_es: >-
+    Un perfume unisex dulce, afrutado y floral. Abre con casis, piña y albaricoque, sobre un corazón floral suave y un fondo de caramelo y vainilla.
+  description_full_es: >-
+    <p>Nasmaat abre con casis jugoso, piña y albaricoque, dulce y luminoso en lugar de áspero.</p>
+
+    <p>Magnolia, azahar, rosa y jazmín suavizan el centro, y después caramelo, vainilla, sándalo y cashmeran aportan un final cremoso y cálido.</p>
+
+    <p>Es un perfume simpático y accesible para el día a día, sobre todo con tiempo más suave.</p>
+  ysp_thoughts_es: >-
+    <p>La salida es la estrella: casis jugoso, albaricoque y piña, de verdad afrutados y divertidos. Es un spray alegre para el día a día, con un final cremoso de caramelo y vainilla.</p>
+
+    <p>Una gran elección si te gusta el lado más dulce de Lattafa, y un perfume fácil y de buen rollo para primavera, verano y otoño.</p>
 ---

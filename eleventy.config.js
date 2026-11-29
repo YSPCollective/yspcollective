@@ -121,7 +121,16 @@ module.exports = function(eleventyConfig) {
     const beauty = col.getFilteredByGlob("src/_products/beauty/*.md")
       .filter(i => i.data.published !== false)
       .map(i => extractProduct(i, 'beauty'));
-    return [...fragrances, ...beauty].sort((a, b) => {
+    const all = [...fragrances, ...beauty];
+    // Build-time check: a sellable product that is still hidden from the feed (and noindexed).
+    const sellable = ['in_stock', 'low_stock', 'last_one', 'pre_order', 'on_order'];
+    const hidden = all.filter(p => p.exclude_from_feed && sellable.includes(p.stock_status));
+    if (hidden.length) {
+      console.warn('\n⚠ ' + hidden.length + ' product(s) are in stock but still have exclude_from_feed on (hidden from Google feed + noindex):');
+      hidden.forEach(p => console.warn('   - ' + p.name + ' [' + p.stock_status + ']'));
+      console.warn('');
+    }
+    return all.sort((a, b) => {
       const da = a.date_added ? new Date(a.date_added) : new Date(0);
       const db = b.date_added ? new Date(b.date_added) : new Date(0);
       if (db - da !== 0) return db - da; // newest first

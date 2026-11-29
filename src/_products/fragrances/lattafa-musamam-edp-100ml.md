@@ -40,23 +40,18 @@ vegan: false
 image_main: /images/uploads/musamam_2.webp
 gallery:
   - /images/uploads/musamam_1.webp
-description_short: A smooth, woody-aromatic unisex scent with saffron, lavender
-  and mandarin over cedar, amberwood and frankincense.
+description_short: >-
+  A smooth, woody-aromatic unisex scent. Saffron, lavender and mandarin open it, over cedar, amberwood and frankincense.
 description_full: >-
-  <p>Musamam opens with saffron, lavender and bright Italian mandarin, fresh
-  with a touch of luxury.</p>
-
+  <p>Musamam opens with saffron, lavender and bright Italian mandarin, fresh with a touch of luxury.</p>
 
   <p>The heart is dry and woody, built on Virginia cedar, amberwood and geranium. Frankincense, akigalawood and cistus then bring a resinous, slightly ambery finish.</p>
 
-
-  <p>A clean, polished scent that reads as smart rather than sweet, and works from the office to the evening.</p>
+  <p>A clean, polished scent that feels smart rather than sweet, and works from the office to the evening.</p>
 ysp_thoughts: >-
-  <p>Not to be confused with Musamam White Intense, which we already stock. This
-  is the original, and it's a drier, more woody take.</p>
+  <p>Not to be confused with Musamam White Intense, which we also stock. This is the original, and it's a drier, more woody take.</p>
 
-
-  <p>It's a good pick if you want something refined that's easy to wear in cooler weather.</p>
+  <p>It's a good pick if you want something refined and easy to wear in cooler weather, without the sweetness.</p>
 amazon_url: ""
 inspired_by_name: ""
 inspired_by_note: ""
@@ -64,4 +59,38 @@ ebay_url: ""
 origin: UAE
 gtin: "6291108737323"
 exclude_from_feed: false
+pt:
+  name_pt: Lattafa Musamam Eau de Parfum 100ml
+  best_for_pt: Dia, Smart-casual, Outono/Inverno
+  blind_buy_note_pt: >-
+    Açafrão, lavanda e tangerina sobre cedro, amberwood e incenso. Seco, amadeirado e suave.
+  description_short_pt: >-
+    Um perfume unissexo suave, amadeirado e aromático. Abre com açafrão, lavanda e tangerina, sobre cedro, amberwood e incenso.
+  description_full_pt: >-
+    <p>O Musamam abre com açafrão, lavanda e tangerina italiana luminosa, fresco e com um toque de luxo.</p>
+
+    <p>O coração é seco e amadeirado, assente em cedro da Virgínia, amberwood e gerânio. Incenso, akigalawood e cisto trazem depois um final resinoso e ligeiramente âmbar.</p>
+
+    <p>Um perfume limpo e polido, que parece elegante em vez de doce, e funciona do escritório à noite.</p>
+  ysp_thoughts_pt: >-
+    <p>Não confundir com o Musamam White Intense, que também temos. Este é o original, e é uma versão mais seca e amadeirada.</p>
+
+    <p>É uma boa escolha se quer algo refinado e fácil de usar em tempo mais fresco, sem a doçura.</p>
+es:
+  name_es: Lattafa Musamam Eau de Parfum 100ml
+  best_for_es: Día, Smart-casual, Otoño/Invierno
+  blind_buy_note_es: >-
+    Azafrán, lavanda y mandarina sobre cedro, amberwood e incienso. Seco, amaderado y suave.
+  description_short_es: >-
+    Un perfume unisex suave, amaderado y aromático. Abre con azafrán, lavanda y mandarina, sobre cedro, amberwood e incienso.
+  description_full_es: >-
+    <p>Musamam abre con azafrán, lavanda y mandarina italiana luminosa, fresco y con un toque de lujo.</p>
+
+    <p>El corazón es seco y amaderado, construido sobre cedro de Virginia, amberwood y geranio. Incienso, akigalawood y jara aportan después un final resinoso y ligeramente ambarino.</p>
+
+    <p>Un perfume limpio y pulido, que resulta elegante en lugar de dulce, y funciona de la oficina a la noche.</p>
+  ysp_thoughts_es: >-
+    <p>No lo confundas con Musamam White Intense, que también tenemos. Este es el original, y es una versión más seca y amaderada.</p>
+
+    <p>Es una buena elección si quieres algo refinado y fácil de llevar en tiempo más fresco, sin dulzor.</p>
 ---
