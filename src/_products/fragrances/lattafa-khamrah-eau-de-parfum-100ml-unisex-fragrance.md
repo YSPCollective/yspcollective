@@ -3,41 +3,28 @@ name: Lattafa Khamrah 100ml
 slug: lattafa-khamrah-eau-de-parfum-100ml-unisex-fragrance
 price: "34.90"
 rrp: ""
-brand: Lattafa
 gender: Unisex
 size: 100ml
 concentration: Eau de Parfum (EDP)
 badge: Bestseller
-custom_badge: ""
-stock_status: coming_soon
-expected_date: November
-featured: false
+featured: true
 published: true
 date_added: 2026-05-28
-fragrance_family: Oriental Spicy / Gourmand
 best_for: Evening wear, autumn/winter, special occasions
+season:
+  - Autumn
+  - Winter
+  - Spring
 blind_buy_rating: Niche & Specific
-blind_buy_note: Bold cinnamon and dates over a thick resinous amber. Buy
-  confidently if spiced gourmands are your world, and go easy with it, one or
-  two sprays is genuinely enough.
-char_sweet: 5
 char_fresh: 1
-char_masculine: 3
-char_unique: 4
-char_versatile: 2
-heart_notes: Dates, Praline, Tuberose, Mahonial
-accords_text: vanilla, gourmand, sweet, spicy, amber, tonka, woody, resinous, cinnamon, warm
 longevity: 8–12+ hours
 projection: Strong — use 1–2 sprays
 launched: "2022"
 vegan: false
-image_main: /products/lattafa/khamrah/1-60.jpeg
 gallery:
   - /products/lattafa/khamrah/1-60.jpeg
   - /products/lattafa/khamrah/2-60.jpeg
   - /products/lattafa/khamrah/3-60.jpeg
-description_short: Rich, spiced and deeply indulgent. One of the most celebrated
-  Arabic fragrances — bold cinnamon-dates opening, extraordinary resinous base.
 description_full: >
   <p>Rich, spiced, and deeply indulgent — Khamrah is Lattafa at their most
   opulent, and one of the most celebrated Arabic fragrances of the last few
@@ -56,9 +43,8 @@ ysp_thoughts: >
   <p>The spiced opening is bold and the dry-down is extraordinary — deep, resinous, and the kind of warmth that stays with you for hours. It lasts days on clothing. Performance-wise, it comfortably beats fragrances costing five times the price.</p>
 
   <p>A word of warning we pass on to every customer: go easy with it. This is not a five-spray fragrance. One or two on pulse points is all you need — it will do the rest. Get that right and it's one of the best things you'll smell all winter.</p>
-amazon_url: ""
 inspired_by_note: same cognac-vanilla-cinnamon gourmand warmth, richer sillage
-exclude_from_feed: true
+exclude_from_feed: false
 pt:
   name_pt: Lattafa Khamrah 100ml
   description_short_pt: Rico, especiado e profundamente indulgente. Um dos
@@ -87,6 +73,9 @@ pt:
     calma, uma ou duas borrifadelas chegam mesmo.
   inspired_by_note_pt: o mesmo calor gourmand de conhaque, baunilha e canela, com sillage mais rico
 ebay_url: ""
+brand: Lattafa
+char_sweet: 5
+heart_notes: Dates, Praline, Tuberose, Mahonial
 origin: UAE
 es:
   name_es: Lattafa Khamrah 100ml
@@ -123,8 +112,24 @@ accords:
   - vanilla
   - resinous
   - smoky
+custom_badge: ""
+stock_quantity: 11
+expected_date: November
+fragrance_family: Oriental Spicy / Gourmand
+blind_buy_note: Bold cinnamon and dates over a thick resinous amber. Buy
+  confidently if spiced gourmands are your world, and go easy with it, one or
+  two sprays is genuinely enough.
+char_versatile: 2
 base_notes: Vanilla, Tonka Bean, Benzoin, Myrrh, Amberwood, Akigalawood
+amazon_url: ""
 gender_label: Unisex
+stock_status: in_stock
+char_masculine: 3
+char_unique: 4
 top_notes: Cinnamon, Nutmeg, Bergamot
+accords_text: vanilla, gourmand, sweet, spicy, amber, tonka, woody, resinous, cinnamon, warm
+image_main: /products/lattafa/khamrah/1-60.jpeg
+description_short: Rich, spiced and deeply indulgent. One of the most celebrated
+  Arabic fragrances — bold cinnamon-dates opening, extraordinary resinous base.
 inspired_by_name: Kilian Angels' Share
 ---
