@@ -10,7 +10,7 @@ concentration: Eau de Parfum (EDP)
 badge: Popular
 custom_badge: ""
 stock_status: in_stock
-stock_quantity: 10
+stock_quantity: 8
 expected_date: November 2026
 featured: false
 published: true
@@ -66,5 +66,5 @@ inspired_by_note: Same orange, cinnamon and caramel-amber warmth, a close match
 ebay_url: ""
 origin: UAE
 gtin: "6290362340645"
-exclude_from_feed: true
+exclude_from_feed: false
 ---
