@@ -57,7 +57,7 @@ amazon_url: ""
 inspired_by_name: Giorgio Armani Sì Intense
 inspired_by_note: Same blackcurrant-rose-vanilla structure as Armani's Sì Intense.
 gtin: "6290360379609"
-exclude_from_feed: true
+exclude_from_feed: false
 pt:
   blind_buy_note_pt: Groselha preta e baunilha, quente e fácil de usar. Risco
     baixo, e boa escolha se for para oferecer.
