@@ -9,7 +9,7 @@ concentration: Eau de Parfum (EDP)
 badge: Bestseller
 custom_badge: ""
 stock_status: in_stock
-stock_quantity: 12
+stock_quantity: 8
 expected_date: November 2026
 featured: false
 published: true
@@ -60,7 +60,7 @@ inspired_by_name: Jean Paul Gaultier Scandal by Night
 inspired_by_note: Same honeyed, tuberose-laced gourmand character as JPG's
   Scandal by Night flanker.
 gtin: "6291108322178"
-exclude_from_feed: true
+exclude_from_feed: false
 pt:
   blind_buy_note_pt: Mel espesso e tuberosa, ricos sem pedir desculpa. Feito para
     quem já adora florais doces e pesados.
