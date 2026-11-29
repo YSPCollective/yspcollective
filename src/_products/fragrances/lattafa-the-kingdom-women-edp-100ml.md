@@ -65,5 +65,5 @@ inspired_by_note: ""
 ebay_url: ""
 origin: UAE
 gtin: "6290360598352"
-exclude_from_feed: true
+exclude_from_feed: false
 ---
