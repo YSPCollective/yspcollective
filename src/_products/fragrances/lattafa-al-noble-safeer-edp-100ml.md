@@ -66,5 +66,5 @@ inspired_by_note: A similar herbal, resinous woody style, bolder and less delica
 ebay_url: ""
 origin: UAE
 gtin: "6291108738009"
-exclude_from_feed: true
+exclude_from_feed: false
 ---
