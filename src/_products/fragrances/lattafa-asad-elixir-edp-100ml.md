@@ -63,5 +63,5 @@ inspired_by_note: Same spicy, ambery woody DNA, with a warmer, tobacco-leaning d
 ebay_url: ""
 origin: UAE
 gtin: "6290362346548"
-exclude_from_feed: true
+exclude_from_feed: false
 ---
