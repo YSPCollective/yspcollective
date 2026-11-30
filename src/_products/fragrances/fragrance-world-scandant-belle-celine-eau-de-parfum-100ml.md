@@ -30,6 +30,8 @@ top_notes: Mandarin, Red Orange
 heart_notes: Honey, Gardenia, Orange Blossom, Jasmine, Peach
 base_notes: Beeswax, Caramel, Patchouli, Licorice
 accords_text: honey, sweet, white floral, citrus, caramel, amber
+longevity: 5 - 7 hours
+projection: Moderate - Strong
 origin: UAE
 vegan: false
 image_main: /images/uploads/screenshot-2026-11-28-132846.jpg
