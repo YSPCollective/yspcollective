@@ -8,7 +8,7 @@ permalink: "products/{{ product.slug }}.html"
 eleventyComputed:
   title: "{{ product.name }} | YSP Collective"
   description: "{{ product.description_short }}"
-  canonical: "https://yspcollective.com/products/{{ product.slug }}.html"
+  canonical: "{{ page.url | canonicalUrl }}"
   ogImage: "https://yspcollective.com{{ product.image_main }}"
   ogType: "product"
 ---
@@ -35,6 +35,33 @@ eleventyComputed:
 }
 {% endset %}
 {# Schema will be enriched with AggregateRating + Review[] by JS after reviews load #}
+{% set _ss = product.stock_status or "in_stock" %}
+{% if _ss == "sold_out" %}{% set schemaAvail = "https://schema.org/OutOfStock" %}
+{% elif _ss == "pre_order" %}{% set schemaAvail = "https://schema.org/PreOrder" %}
+{% elif _ss == "coming_soon" or _ss == "on_order" %}{% set schemaAvail = "https://schema.org/BackOrder" %}
+{% else %}{% set schemaAvail = "https://schema.org/InStock" %}{% endif %}
+<script type="application/ld+json" id="product-schema">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": {{ product.name | jsonify | safe }},
+  "sku": {{ product.slug | jsonify | safe }},
+  {% if product.gtin %}"gtin": {{ (product.gtin | string) | jsonify | safe }},
+  {% endif %}"image": "https://yspcollective.com{{ product.image_main }}",
+  "description": {{ product.description_short | jsonify | safe }},
+  "brand": { "@type": "Brand", "name": {{ product.brand | jsonify | safe }} },
+  "url": "{{ page.url | canonicalUrl }}",
+  "offers": {
+    "@type": "Offer",
+    "url": "{{ page.url | canonicalUrl }}",
+    "price": "{{ product.price }}",
+    "priceCurrency": "EUR",
+    "itemCondition": "https://schema.org/NewCondition",
+    "availability": "{{ schemaAvail }}",
+    "seller": { "@type": "Organization", "name": "YSP Collective" }
+  }
+}
+</script>
 
 {% block head_extra %}
 <style>
@@ -623,7 +650,7 @@ eleventyComputed:
       <div class="blind-buy-label" data-i18n="pdp_blind_buy">Blind Buy Rating</div>
       <div class="blind-buy-row">
         <span class="blind-buy-badge {{ product.blind_buy_rating | blindBuyClass }}" data-i18n="{{ product.blind_buy_rating | blindBuyKey }}">{{ product.blind_buy_rating }}</span>
-        <a class="blind-buy-explain" href="/_posts/what-does-blind-buy-safe-mean/" data-i18n="pdp_blind_buy_explain">What does this mean?</a>
+        <a class="blind-buy-explain" href="/blog/what-does-blind-buy-safe-mean/" data-i18n="pdp_blind_buy_explain">What does this mean?</a>
       </div>
       {% if product.blind_buy_note %}<div class="blind-buy-note" id="pdp-blind-buy-note">{{ product.blind_buy_note }}</div>{% endif %}
     </div>
@@ -1610,6 +1637,12 @@ eleventyComputed:
       }
     };
 
+    // Start from the server-rendered schema (correct availability, gtin, sku, url)
+    const staticSchemaEl = document.getElementById('product-schema');
+    if (staticSchemaEl) {
+      try { Object.assign(schema, JSON.parse(staticSchemaEl.textContent)); } catch (e) {}
+    }
+
     if (reviews.length) {
       const avg = reviews.reduce((s, r) => s + r.rating, 0) / reviews.length;
       schema["aggregateRating"] = {
@@ -1629,10 +1662,11 @@ eleventyComputed:
     }
 
     // Find existing ld+json or create new one
-    let el = document.querySelector('script[type="application/ld+json"]');
+    let el = document.getElementById('product-schema');
     if (!el) {
       el = document.createElement('script');
       el.type = 'application/ld+json';
+      el.id = 'product-schema';
       document.head.appendChild(el);
     }
     el.textContent = JSON.stringify(schema);

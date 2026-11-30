@@ -1,0 +1,3 @@
+# Blog posts moved from /_posts/<slug>/ to /blog/<slug>/
+/_posts/:slug/ /blog/:slug/ 301
+/_posts/:slug /blog/:slug/ 301

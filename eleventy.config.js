@@ -16,6 +16,7 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "images": "images" });
   eleventyConfig.addPassthroughCopy({ "products": "products" });
   eleventyConfig.addPassthroughCopy("src/*.js");
+  eleventyConfig.addPassthroughCopy({ "src/_redirects": "_redirects" });
   eleventyConfig.addPassthroughCopy({ "src/yspcart.js": "yspcart.js" });
 
   // Favicon files (root → _site root)
@@ -139,6 +140,15 @@ module.exports = function(eleventyConfig) {
   });
 
   // Filters
+  // Canonical/sitemap URL. Cloudflare serves pages without the .html extension
+  // (and redirects .html to it), so canonicals and the sitemap use that form.
+  eleventyConfig.addFilter("canonicalUrl", function(url) {
+    let u = String(url || '/').split('#')[0].split('?')[0];
+    u = u.replace(/\/index\.html$/, '/').replace(/\.html$/, '');
+    if (!u.startsWith('/')) u = '/' + u;
+    return 'https://yspcollective.com' + u;
+  });
+
   eleventyConfig.addFilter("date", function(date, format) {
     if (!date) return '';
     const d = new Date(date);

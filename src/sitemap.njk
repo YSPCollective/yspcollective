@@ -11,19 +11,19 @@ eleventyExcludeFromCollections: true
   </url>
   {%- for cat in categories %}
   <url>
-    <loc>https://yspcollective.com/{{ cat.permalink }}</loc>
+    <loc>{{ ("/" + cat.permalink) | canonicalUrl }}</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   {%- endfor %}
   <url>
-    <loc>https://yspcollective.com/fragrances/by-season.html</loc>
+    <loc>https://yspcollective.com/fragrances/by-season</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   {%- for brand in brands %}
   <url>
-    <loc>https://yspcollective.com/brands/{{ brand.slug }}.html</loc>
+    <loc>https://yspcollective.com/brands/{{ brand.slug }}</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -31,26 +31,26 @@ eleventyExcludeFromCollections: true
   {%- for product in collections.allProducts %}
   {%- if not product.exclude_from_feed %}
   <url>
-    <loc>https://yspcollective.com{{ product.url }}</loc>
+    <loc>{{ product.url | canonicalUrl }}</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   {%- endif %}
   {%- endfor %}
   <url>
-    <loc>https://yspcollective.com/blog.html</loc>
+    <loc>https://yspcollective.com/blog</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   {%- for post in collections.posts %}
   <url>
-    <loc>https://yspcollective.com{{ post.url }}</loc>
+    <loc>{{ post.url | canonicalUrl }}</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   {%- endfor %}
   <url>
-    <loc>https://yspcollective.com/the-guide</loc>
+    <loc>https://yspcollective.com/the-guide/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

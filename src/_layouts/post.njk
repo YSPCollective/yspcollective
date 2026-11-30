@@ -222,6 +222,20 @@ layout: base.njk
   }
 </style>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ title | jsonify | safe }},
+  "description": {{ description | jsonify | safe }},
+  {% if image %}"image": "https://yspcollective.com{{ image }}",
+  {% endif %}"datePublished": "{{ page.date | date('YYYY-MM-DD') }}",
+  "author": { "@type": "Organization", "name": {{ (author or 'YSP Collective') | jsonify | safe }} },
+  "publisher": { "@type": "Organization", "name": "YSP Collective", "logo": { "@type": "ImageObject", "url": "https://yspcollective.com/favicon-192.png" } },
+  "mainEntityOfPage": "{{ page.url | canonicalUrl }}"
+}
+</script>
+
 <article>
   <header class="post-hero">
     {% if image %}

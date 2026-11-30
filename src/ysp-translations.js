@@ -9,7 +9,7 @@ const YSP_TRANSLATIONS = {
     nav_enquire: "Enquire",
 
     // Hero 1
-    hero_1_tag: "Arabian &amp; Niche Fragrance",
+    hero_1_tag: "Arabian & Niche Fragrance",
     hero_1_title: "Luxury Arabian Fragrances<br><em>Without the Luxury Markup</em>",
     hero_1_sub: "Discover iconic scents from Lattafa, Armaf, Rasasi and more — delivered across Europe from Portugal.",
     hero_1_cta1: "Shop Best Sellers",
@@ -25,7 +25,7 @@ const YSP_TRANSLATIONS = {
     // Shop the range
     range_label: "The Collection",
     range_title: "Shop the range",
-    range_frag_label: "Lattafa · Armaf · Rasasi &amp; More",
+    range_frag_label: "Lattafa · Armaf · Rasasi & More",
     range_frag_title: "Shop Fragrances",
     range_link: "Browse the full edit",
 
@@ -260,7 +260,7 @@ const YSP_TRANSLATIONS = {
     nav_enquire: "Saber Mais",
 
     // Hero 1
-    hero_1_tag: "Fragrância Árabe &amp; Nicho",
+    hero_1_tag: "Fragrância Árabe & Nicho",
     hero_1_title: "Fragrâncias Árabes de Luxo<br><em>Sem o Preço de Luxo</em>",
     hero_1_sub: "Descubra perfumes icónicos de Lattafa, Armaf, Rasasi e muito mais — entregues em toda a Europa a partir de Portugal.",
     hero_1_cta1: "Ver Mais Vendidos",
@@ -276,7 +276,7 @@ const YSP_TRANSLATIONS = {
     // Shop the range
     range_label: "A Coleção",
     range_title: "Ver a gama",
-    range_frag_label: "Lattafa · Armaf · Rasasi &amp; Mais",
+    range_frag_label: "Lattafa · Armaf · Rasasi & Mais",
     range_frag_title: "Ver Fragrâncias",
     range_link: "Ver toda a coleção",
 
@@ -518,7 +518,7 @@ const YSP_TRANSLATIONS = {
     nav_enquire: "Consultar",
 
     // Hero 1
-    hero_1_tag: "Fragancia Árabe &amp; Nicho",
+    hero_1_tag: "Fragancia Árabe & Nicho",
     hero_1_title: "Fragancias Árabes de Lujo<br><em>Sin el Precio de Lujo</em>",
     hero_1_sub: "Descubre fragancias icónicas de Lattafa, Armaf, Rasasi y más — entregadas en toda Europa desde Portugal.",
     hero_1_cta1: "Ver Más Vendidos",
@@ -534,7 +534,7 @@ const YSP_TRANSLATIONS = {
     // Shop the range
     range_label: "La Colección",
     range_title: "Ver la gama",
-    range_frag_label: "Lattafa · Armaf · Rasasi &amp; Más",
+    range_frag_label: "Lattafa · Armaf · Rasasi & Más",
     range_frag_title: "Ver Fragancias",
     range_link: "Ver toda la colección",
 
