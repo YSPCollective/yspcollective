@@ -53,7 +53,7 @@ ysp_thoughts: >-
   cherry-tuberose heart.</p>
 
 
-  <p>It is sweet and it is noticeable, so it is best for people who enjoy warm gourmand-leaning scents. If you usually wear fresh or dry fragrances, try a sample first.</p>
+  <p>It is sweet and it is noticeable, so it is best for people who enjoy warm gourmand-leaning scents.</p>
 inspired_by_name: Jean Paul Gaultier Scandal
 inspired_by_note: Follows the same honey, gardenia and caramel line as Gaultier's Scandal.
 gtin: "6291108322161"
@@ -84,7 +84,7 @@ pt:
     vez de um coração de cereja e tuberosa.</p>
 
 
-    <p>É doce e nota-se, por isso é para quem gosta de perfumes quentes e com tendência gourmand. Se costuma usar perfumes frescos ou secos, experimente primeiro uma amostra.</p>
+    <p>É doce e nota-se, por isso é para quem gosta de perfumes quentes e com tendência gourmand. </p>
 es:
   name_es: Fragrance World Scandant Woman Eau de Parfum 100ml
   blind_buy_note_es: Miel, caramelo y florales blancos. Cómpralo con confianza si
@@ -102,9 +102,6 @@ es:
 
 
     <p>El fondo es donde se asienta la dulzura: cera de abejas, caramelo y pachulí, con un toque de regaliz para un lado más oscuro.</p>
-
-
-    <p>Es un perfume floral y dulce, seguro de sí mismo, que luce mejor de noche y en los meses más fríos.</p>
   ysp_thoughts_es: >-
     <p>Si te gusta nuestro Scandant by Night, este es su hermano más luminoso.
     La misma dulzura amielada, pero con más cítricos y florales blancos en la
