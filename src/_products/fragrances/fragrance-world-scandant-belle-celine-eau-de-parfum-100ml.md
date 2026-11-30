@@ -14,7 +14,7 @@ featured: false
 published: true
 date_added: 2026-11-11
 fragrance_family: Sweet Floral Gourmand
-best_for: Evening, Date night, Autumn/Winter | Hot days
+best_for: "Evening, Date night, Autumn/Winter "
 season:
   - Autumn
   - Winter
