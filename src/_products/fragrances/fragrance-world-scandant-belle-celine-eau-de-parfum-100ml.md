@@ -8,7 +8,7 @@ size: 100ml
 concentration: Eau de Parfum (EDP)
 badge: Popular
 stock_status: in_stock
-stock_quantity: 12
+stock_quantity: 10
 expected_date: November 2026
 featured: false
 published: true
