@@ -12,12 +12,12 @@ stock_quantity: 1
 featured: false
 published: true
 date_added: 2026-05-28
-best_for: Daytime wear, summer, beach, casual occasions
+best_for: "Daytime wear, Summer, Beach, Casual occasions"
 season:
   - Spring
   - Summer
 blind_buy_rating: Universal Crowd-Pleaser
-blind_buy_note: 'Ripe mango and iced lemon over vanilla and caramel. Uncomplicated and refreshing, and about as safe as a summer blind buy gets.'
+blind_buy_note: "Ripe mango and zesty lemon over vanilla and caramel. Uncomplicated, refreshing and a very easy summer pick."
 char_sweet: 4
 char_fresh: 4
 char_masculine: 2
@@ -36,25 +36,17 @@ image_main: /images/uploads/mango_ice_gulf_orchid_with_box.jpeg
 gallery:
   - /images/uploads/mango_ice__gulf_orchid_perufmes.jpeg
   - /images/uploads/mangoicewithboxopened-gulforchid.jpeg
-description_short: A fun, fruit-forward EDP from Gulf Orchid — juicy mango and
-  cooling freshness balanced over a soft, musky base. Vibrant, approachable, and
-  perfect for warmer days.
-description_full: >
-  <p>Gulf Orchid Mango Ice Eau de Parfum opens with an immediate burst of ripe,
-  sun-warmed mango and tropical fruit, lifted by an icy, almost mentholic
-  freshness that gives the fragrance its signature cooling effect.</p>
+description_short: "A fun, fruit-forward fragrance: juicy mango, lemon and ginger over white flowers, amber and licorice, with a soft vanilla, caramel and musk base."
+description_full: >-
+  <p>Mango Ice is a vibrant, sun-soaked fruit fragrance with a cool, refreshing sparkle.</p>
 
-  <p>The contrast works beautifully — sweet and juicy on top, crisp and airy underneath. As it dries down, the tropical brightness softens into a clean floral heart before settling into a light base of musk and soft woods that keeps it from feeling fleeting.</p>
+  <p>Mango, lemon, ginger and rhubarb open juicy and zesty. The heart blends white flowers, amber and licorice, and the base of musk, vanilla, caramel and chestnut adds a soft, sweet warmth. The accords read fruity, tropical, sweet and citrus.</p>
 
-  <p>The overall effect is playful and refreshing without being shallow — there's enough structure here to make it a proper fragrance rather than just a fruity novelty.</p>
+  <p>Projection is moderate to strong and it wears for 6-8 hours, which makes it a natural for warm days, the beach and casual summer plans.</p>
+ysp_thoughts: >-
+  <p>Mango Ice is a happy, easy fragrance for anyone who loves juicy fruit. The mango and lemon are bright and refreshing, and the vanilla-caramel base keeps it smooth.</p>
 
-  <p>Longevity sits around 6–8 hours with light to moderate projection. A natural fit for spring and summer, beach days, and casual wear.</p>
-ysp_thoughts: >
-  <p>Mango Ice is unashamedly fun, and we're fine with that. Not everything
-  needs to be complex — sometimes you want something that makes you smile when
-  you spray it.</p>
-
-  <p>This does exactly that. We were drawn to it because it fills a gap in an Arabian fragrance lineup that can lean heavy and resinous — this is the palate cleanser, the warm weather option, the one that surprises people who assume Arabian perfumery is all oud and amber. It earns its place on the shelf by being genuinely different.</p>
+  <p>It's unisex and made for sunshine, so it's a perfect choice for hot days.</p>
 inspired_by_name: God of Fire by Stéphane Humbert Lucas
 gtin: "6290362162629"
 exclude_from_feed: false
@@ -73,26 +65,32 @@ fragrance_family: Fruity Floral
 base_notes: Musk, Vanilla, Caramel, Chestnut
 pt:
   name_pt: Gulf Orchid Mango Ice Eau de Parfum 100ml
-  description_short_pt: 'Uma fragrância EDP divertida e frutada da Gulf Orchid, com manga sumarenta e uma frescura gelada equilibrada sobre uma base suave de almíscar. Vibrante, acessível e perfeita para os dias mais quentes.'
-  description_full_pt: |-
-    <p>O Gulf Orchid Mango Ice Eau de Parfum abre com uma explosão imediata de manga madura, aquecida pelo sol, e fruta tropical, elevada por uma frescura gelada, quase mentolada, que dá ao perfume o seu efeito refrescante característico.</p>
-    <p>O contraste funciona lindamente: doce e sumarento no topo, nítido e arejado por baixo. À medida que seca, o brilho tropical suaviza-se num coração floral limpo antes de assentar numa base leve de almíscar e madeiras suaves, que o impede de parecer passageiro.</p>
-    <p>O efeito geral é lúdico e refrescante sem ser superficial. Há aqui estrutura suficiente para fazer dele um perfume a sério, e não apenas uma novidade frutada.</p>
-    <p>A duração ronda as 6 a 8 horas, com projeção de leve a moderada. Encaixa naturalmente na primavera e no verão, em dias de praia e no uso casual.</p>
-  ysp_thoughts_pt: |-
-    <p>O Mango Ice é assumidamente divertido, e por nós tudo bem. Nem tudo precisa de ser complexo. Às vezes só queremos algo que nos faça sorrir quando o aplicamos.</p>
-    <p>Este faz exatamente isso. Chamou-nos a atenção porque preenche uma lacuna numa linha de perfumes árabes que tende a ser pesada e resinosa. Este é o limpa-palato, a opção para o tempo quente, aquele que surpreende quem parte do princípio de que a perfumaria árabe é só oud e âmbar. Merece o seu lugar na prateleira por ser genuinamente diferente.</p>
-  blind_buy_note_pt: 'Manga madura e limão gelado sobre baunilha e caramelo. Descomplicado e refrescante, e o mais seguro que uma compra às cegas de verão consegue ser.'
+  description_short_pt: "Um perfume divertido e frutado: manga suculenta, limão e gengibre sobre flores brancas, âmbar e alcaçuz, com uma base suave de baunilha, caramelo e almíscar."
+  description_full_pt: >-
+    <p>O Mango Ice é um perfume de fruta vibrante e banhado de sol, com um brilho fresco e refrescante.</p>
+
+    <p>Manga, limão, gengibre e ruibarbo abrem suculentos e vivos. O coração mistura flores brancas, âmbar e alcaçuz, e a base de almíscar, baunilha, caramelo e castanha acrescenta um calor suave e doce. Os acordes são frutados, tropicais, doces e cítricos.</p>
+
+    <p>A projeção é moderada a forte e dura 6-8 horas, o que o torna natural para dias quentes, para a praia e para planos casuais de verão.</p>
+  ysp_thoughts_pt: >-
+    <p>O Mango Ice é um perfume alegre e fácil para quem adora fruta suculenta. A manga e o limão são luminosos e refrescantes, e a base de baunilha e caramelo mantém-no suave.</p>
+
+    <p>É unissexo e feito para o sol, por isso é uma escolha perfeita para dias de calor.</p>
+  blind_buy_note_pt: "Manga madura e limão vivo sobre baunilha e caramelo. Simples, refrescante e uma escolha muito fácil para o verão."
+  best_for_pt: "Dia, Verão, Praia, Ocasiões casuais"
 es:
   name_es: Gulf Orchid Mango Ice Eau de Parfum 100ml
-  description_short_es: 'Una fragancia EDP divertida y afrutada de Gulf Orchid, con mango jugoso y un frescor gélido equilibrado sobre una base suave de almizcle. Vibrante, accesible y perfecta para los días más calurosos.'
-  description_full_es: |-
-    <p>Gulf Orchid Mango Ice Eau de Parfum abre con una explosión inmediata de mango maduro, madurado al sol, y fruta tropical, realzada por un frescor helado, casi mentolado, que le da al perfume su efecto refrescante característico.</p>
-    <p>El contraste funciona de maravilla: dulce y jugoso en la salida, nítido y aireado por debajo. A medida que se asienta, el brillo tropical se suaviza en un corazón floral limpio antes de descansar sobre una base ligera de almizcle y maderas suaves que evita que resulte fugaz.</p>
-    <p>El efecto general es jovial y refrescante sin ser superficial. Hay aquí estructura suficiente para que sea un perfume de verdad, y no solo una novedad afrutada.</p>
-    <p>La duración ronda las 6 a 8 horas, con una proyección de ligera a moderada. Encaja de forma natural en primavera y verano, en días de playa y en el uso diario.</p>
-  ysp_thoughts_es: |-
-    <p>Mango Ice es abiertamente divertido, y nos parece bien. No todo tiene que ser complejo. A veces solo quieres algo que te haga sonreír al ponértelo.</p>
-    <p>Este lo consigue. Nos llamó la atención porque llena un hueco en una gama de perfumes árabes que tiende a ser pesada y resinosa. Este es el limpiador de paladar, la opción para el buen tiempo, el que sorprende a quien da por hecho que la perfumería árabe es solo oud y ámbar. Se gana su sitio en la estantería por ser genuinamente diferente.</p>
-  blind_buy_note_es: 'Mango maduro y limón helado sobre vainilla y caramelo. Sencillo y refrescante, y lo más seguro que puede ser una compra a ciegas de verano.'
+  description_short_es: "Un perfume divertido y afrutado: mango jugoso, limón y jengibre sobre flores blancas, ámbar y regaliz, con un fondo suave de vainilla, caramelo y almizcle."
+  description_full_es: >-
+    <p>Mango Ice es un perfume de fruta vibrante y bañado de sol, con un brillo fresco y refrescante.</p>
+
+    <p>Mango, limón, jengibre y ruibarbo abren jugosos y vivos. El corazón mezcla flores blancas, ámbar y regaliz, y el fondo de almizcle, vainilla, caramelo y castaña aporta una calidez suave y dulce. Los acordes son afrutados, tropicales, dulces y cítricos.</p>
+
+    <p>La proyección es de moderada a fuerte y dura 6-8 horas, lo que lo hace natural para los días cálidos, la playa y los planes casuales de verano.</p>
+  ysp_thoughts_es: >-
+    <p>Mango Ice es un perfume alegre y fácil para quien ama la fruta jugosa. El mango y el limón son luminosos y refrescantes, y el fondo de vainilla y caramelo lo mantiene suave.</p>
+
+    <p>Es unisex y está hecho para el sol, así que es una elección perfecta para los días de calor.</p>
+  blind_buy_note_es: "Mango maduro y limón vivo sobre vainilla y caramelo. Sencillo, refrescante y una elección muy fácil para el verano."
+  best_for_es: "Día, Verano, Playa, Ocasiones casuales"
 ---

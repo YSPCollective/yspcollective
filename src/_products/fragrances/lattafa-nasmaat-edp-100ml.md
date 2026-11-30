@@ -16,14 +16,13 @@ featured: false
 published: true
 date_added: 2026-10-16
 fragrance_family: Fruity Floral Gourmand
-best_for: Daytime, Spring/Summer, Casual wear
+best_for: "Daytime, Spring/Summer, Casual wear"
 season:
   - Spring
   - Summer
   - Autumn
 blind_buy_rating: Know Your Notes
-blind_buy_note: Blackcurrant, pineapple and apricot over caramel, vanilla and
-  sandalwood. Sweet and fruity, so best if you enjoy gourmand scents.
+blind_buy_note: "Blackcurrant, pineapple and apricot over caramel, vanilla and sandalwood. Sweet and fruity, a happy pick for gourmand fans."
 char_sweet: 4
 char_fresh: 3
 char_masculine: 2
@@ -40,18 +39,17 @@ vegan: false
 image_main: /images/uploads/lattafa-nasmaat.png
 gallery:
   - /images/uploads/lattafa-nasmaat-2.png
-description_short: >-
-  A sweet, fruity-floral unisex scent. Blackcurrant, pineapple and apricot open it, over a soft floral heart and a caramel-vanilla base.
+description_short: "A sweet, fruity floral gourmand: blackcurrant, pineapple and apricot open onto magnolia and orange blossom, resting on caramel, vanilla and sandalwood."
 description_full: >-
-  <p>Nasmaat opens with juicy blackcurrant, pineapple and apricot, sweet and bright rather than sharp.</p>
+  <p>Nasmaat is playful, sweet and sunny, a fruity floral with a gourmand heart.</p>
 
-  <p>Magnolia, orange blossom, rose and jasmine soften the middle, then caramel, vanilla, sandalwood and cashmeran bring a creamy, warm finish.</p>
+  <p>Blackcurrant, pineapple and apricot open juicy and bright. Magnolia, orange blossom, rose and jasmine form a soft floral heart, and the base of caramel, vanilla, sandalwood and cashmeran is creamy and comforting.</p>
 
-  <p>It's a friendly, approachable fragrance for everyday wear, especially in milder weather.</p>
+  <p>Projection is moderate and longevity runs 5-7 hours, a lovely choice for daytime and casual wear in spring and summer.</p>
 ysp_thoughts: >-
-  <p>The opening is the star: juicy blackcurrant, apricot and pineapple, properly fruity and fun. It's a cheerful everyday spray with a creamy caramel-vanilla finish.</p>
+  <p>We stock Nasmaat for anyone who loves a fruity, feel-good fragrance. The blackcurrant and pineapple are juicy and fun, and the caramel and vanilla add a sweet, cosy finish.</p>
 
-  <p>A great pick if you like Lattafa's sweeter side, and an easy, feel-good one to reach for through spring, summer and autumn.</p>
+  <p>Unisex and easy to wear, it's a cheerful everyday pick.</p>
 amazon_url: ""
 inspired_by_name: ""
 inspired_by_note: ""
@@ -61,36 +59,32 @@ gtin: "6290360598871"
 exclude_from_feed: false
 pt:
   name_pt: Lattafa Nasmaat Eau de Parfum 100ml
-  best_for_pt: Dia, Primavera/Verão, Casual
-  blind_buy_note_pt: >-
-    Groselha negra, ananás e alperce sobre caramelo, baunilha e sândalo. Doce e frutado, por isso é melhor se gosta de perfumes gourmand.
-  description_short_pt: >-
-    Um perfume unissexo doce, frutado e floral. Abre com groselha negra, ananás e alperce, sobre um coração floral suave e uma base de caramelo e baunilha.
+  best_for_pt: "Dia, Primavera/Verão, Casual"
+  blind_buy_note_pt: "Groselha negra, ananás e alperce sobre caramelo, baunilha e sândalo. Doce e frutado, uma escolha alegre para os fãs de gourmands."
+  description_short_pt: "Um floral frutado gourmand e doce: groselha negra, ananás e alperce abrem para magnólia e flor de laranjeira, assentes em caramelo, baunilha e sândalo."
   description_full_pt: >-
-    <p>O Nasmaat abre com groselha negra suculenta, ananás e alperce, doce e luminoso em vez de agressivo.</p>
+    <p>O Nasmaat é divertido, doce e solarengo, um floral frutado com um coração gourmand.</p>
 
-    <p>Magnólia, flor de laranjeira, rosa e jasmim suavizam o meio, e depois caramelo, baunilha, sândalo e cashmeran trazem um final cremoso e quente.</p>
+    <p>Groselha negra, ananás e alperce abrem sumarentos e luminosos. Magnólia, flor de laranjeira, rosa e jasmim formam um coração floral suave, e a base de caramelo, baunilha, sândalo e cashmeran é cremosa e reconfortante.</p>
 
-    <p>É um perfume simpático e acessível para o dia a dia, sobretudo em tempo mais ameno.</p>
+    <p>A projeção é moderada e a duração chega às 5-7 horas, uma escolha encantadora para o dia e para o uso casual na primavera e no verão.</p>
   ysp_thoughts_pt: >-
-    <p>A abertura é a estrela: groselha negra suculenta, alperce e ananás, verdadeiramente frutados e divertidos. É um spray alegre para o dia a dia, com um final cremoso de caramelo e baunilha.</p>
+    <p>Temos o Nasmaat para quem adora uma fragrância frutada que dá bom humor. A groselha negra e o ananás são sumarentos e divertidos, e o caramelo e a baunilha dão um final doce e acolhedor.</p>
 
-    <p>Uma ótima escolha se gosta do lado mais doce da Lattafa, e um perfume fácil e bem-disposto para a primavera, o verão e o outono.</p>
+    <p>Unissexo e fácil de usar, é uma escolha alegre para o dia a dia.</p>
 es:
   name_es: Lattafa Nasmaat Eau de Parfum 100ml
-  best_for_es: Día, Primavera/Verano, Casual
-  blind_buy_note_es: >-
-    Casis, piña y albaricoque sobre caramelo, vainilla y sándalo. Dulce y afrutado, así que es mejor si disfrutas de los perfumes gourmand.
-  description_short_es: >-
-    Un perfume unisex dulce, afrutado y floral. Abre con casis, piña y albaricoque, sobre un corazón floral suave y un fondo de caramelo y vainilla.
+  best_for_es: "Día, Primavera/Verano, Casual"
+  blind_buy_note_es: "Grosella negra, piña y albaricoque sobre caramelo, vainilla y sándalo. Dulce y frutal, una elección alegre para los fans de los gourmands."
+  description_short_es: "Un floral frutal gourmand y dulce: grosella negra, piña y albaricoque se abren a magnolia y azahar, sobre caramelo, vainilla y sándalo."
   description_full_es: >-
-    <p>Nasmaat abre con casis jugoso, piña y albaricoque, dulce y luminoso en lugar de áspero.</p>
+    <p>Nasmaat es divertido, dulce y soleado, un floral frutal con un corazón gourmand.</p>
 
-    <p>Magnolia, azahar, rosa y jazmín suavizan el centro, y después caramelo, vainilla, sándalo y cashmeran aportan un final cremoso y cálido.</p>
+    <p>Grosella negra, piña y albaricoque abren jugosos y luminosos. Magnolia, azahar, rosa y jazmín forman un corazón floral suave, y el fondo de caramelo, vainilla, sándalo y cashmeran es cremoso y reconfortante.</p>
 
-    <p>Es un perfume simpático y accesible para el día a día, sobre todo con tiempo más suave.</p>
+    <p>La proyección es moderada y la duración llega a las 5-7 horas, una elección encantadora para el día y el uso casual en primavera y verano.</p>
   ysp_thoughts_es: >-
-    <p>La salida es la estrella: casis jugoso, albaricoque y piña, de verdad afrutados y divertidos. Es un spray alegre para el día a día, con un final cremoso de caramelo y vainilla.</p>
+    <p>Tenemos Nasmaat para quien ama una fragancia frutal que levanta el ánimo. La grosella negra y la piña son jugosas y divertidas, y el caramelo y la vainilla dan un final dulce y acogedor.</p>
 
-    <p>Una gran elección si te gusta el lado más dulce de Lattafa, y un perfume fácil y de buen rollo para primavera, verano y otoño.</p>
+    <p>Unisex y fácil de llevar, es una opción alegre para el día a día.</p>
 ---

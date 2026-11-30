@@ -16,15 +16,14 @@ featured: false
 published: true
 date_added: 2026-10-16
 fragrance_family: Floral Fruity Gourmand
-best_for: Daytime, Spring/Summer, Everyday wear
+best_for: "Daytime, Spring/Summer, Everyday wear"
 season:
   - Spring
   - Summer
   - Autumn
   - Winter
 blind_buy_rating: Universal Crowd-Pleaser
-blind_buy_note: Blackcurrant, peony and pear over jasmine, praline and vanilla.
-  Sweet, pretty and easy to wear.
+blind_buy_note: "Blackcurrant, peony and pear over jasmine, praline and vanilla. Sweet, pretty and easy to wear."
 char_sweet: 4
 char_fresh: 3
 char_masculine: 1
@@ -41,18 +40,17 @@ vegan: false
 image_main: /images/uploads/the-kingdom-for-her___2.webp
 gallery:
   - /images/uploads/the-kingdom-for-her___241030.webp
-description_short: >-
-  A sweet, feminine fruity-floral. Blackcurrant, peony and pear open it, softened by jasmine, praline and tonka, over vanilla, sandalwood and musk.
+description_short: "A sweet, pretty floral gourmand: blackcurrant, peony and pear open onto jasmine and praline, resting on vanilla, sandalwood and amber."
 description_full: >-
-  <p>The Kingdom Women opens fresh and fruity, with juicy blackcurrant and pear alongside a soft peony.</p>
+  <p>The Kingdom Women is sweet, pretty and cheerful, a fruity floral with a creamy gourmand heart.</p>
 
-  <p>Jasmine, praline and tonka bean add a gentle, nutty sweetness at the heart. Vanilla, sandalwood, amber and musk then give it a warm, creamy base.</p>
+  <p>Blackcurrant, peony and pear open juicy and bright. Jasmine, praline and tonka bean make the heart soft and indulgent, and the base of vanilla, sandalwood, amber and musk is warm and smooth.</p>
 
-  <p>Pretty and approachable without being heavy, it's a good everyday option through most of the year.</p>
+  <p>Projection is moderate and longevity runs 5-7 hours, a lovely everyday choice for daytime and casual wear.</p>
 ysp_thoughts: >-
-  <p>A sweet fruity-floral that's easy to like and easy to gift. It's pretty, friendly and not at all heavy.</p>
+  <p>We stock The Kingdom Women for anyone who loves a pretty, easy-going fragrance. The pear and blackcurrant are fresh and juicy, and the praline and vanilla add a gentle sweetness.</p>
 
-  <p>If you enjoy a little gourmand sweetness in your florals, we think it's a comfortable everyday pick at a friendly price.</p>
+  <p>It's a feel-good scent that suits the whole year, and one that's easy to wear every day.</p>
 amazon_url: ""
 inspired_by_name: ""
 inspired_by_note: ""
@@ -62,36 +60,32 @@ gtin: "6290360598352"
 exclude_from_feed: false
 pt:
   name_pt: Lattafa The Kingdom Women Eau de Parfum 100ml
-  best_for_pt: Dia, Primavera/Verão, Uso diário
-  blind_buy_note_pt: >-
-    Groselha negra, peónia e pera sobre jasmim, praliné e baunilha. Doce, bonito e fácil de usar.
-  description_short_pt: >-
-    Um frutado floral doce e feminino. Abre com groselha negra, peónia e pera, suavizado por jasmim, praliné e tonka, sobre baunilha, sândalo e almíscar.
+  best_for_pt: "Dia, Primavera/Verão, Uso diário"
+  blind_buy_note_pt: "Groselha negra, peónia e pera sobre jasmim, praliné e baunilha. Doce, bonito e fácil de usar."
+  description_short_pt: "Um floral gourmand doce e bonito: groselha negra, peónia e pera abrem para jasmim e praliné, assentes em baunilha, sândalo e âmbar."
   description_full_pt: >-
-    <p>O The Kingdom Women abre fresco e frutado, com groselha negra suculenta e pera ao lado de uma peónia suave.</p>
+    <p>O The Kingdom Women é doce, bonito e alegre, um floral frutado com um coração gourmand cremoso.</p>
 
-    <p>Jasmim, praliné e fava tonka acrescentam uma doçura suave, com notas de frutos secos, no coração. Baunilha, sândalo, âmbar e almíscar dão-lhe depois uma base quente e cremosa.</p>
+    <p>Groselha negra, peónia e pera abrem sumarentas e luminosas. Jasmim, praliné e fava-tonka tornam o coração suave e indulgente, e a base de baunilha, sândalo, âmbar e almíscar é quente e suave.</p>
 
-    <p>Bonito e acessível sem ser pesado, é uma boa opção para o dia a dia durante a maior parte do ano.</p>
+    <p>A projeção é moderada e a duração chega às 5-7 horas, uma escolha encantadora para o dia a dia e para o uso casual.</p>
   ysp_thoughts_pt: >-
-    <p>Um frutado floral doce, fácil de gostar e fácil de oferecer. É bonito, simpático e nada pesado.</p>
+    <p>Temos o The Kingdom Women para quem adora uma fragrância bonita e descontraída. A pera e a groselha negra são frescas e sumarentas, e o praliné e a baunilha acrescentam uma doçura suave.</p>
 
-    <p>Se gosta de um toque gourmand nos seus florais, achamos que é uma escolha confortável para o dia a dia a um preço simpático.</p>
+    <p>É um perfume que dá bom humor, serve o ano inteiro e é fácil de usar todos os dias.</p>
 es:
   name_es: Lattafa The Kingdom Women Eau de Parfum 100ml
-  best_for_es: Día, Primavera/Verano, Uso diario
-  blind_buy_note_es: >-
-    Casis, peonía y pera sobre jazmín, praliné y vainilla. Dulce, bonito y fácil de llevar.
-  description_short_es: >-
-    Un floral afrutado dulce y femenino. Abre con casis, peonía y pera, suavizado por jazmín, praliné y tonka, sobre vainilla, sándalo y almizcle.
+  best_for_es: "Día, Primavera/Verano, Uso diario"
+  blind_buy_note_es: "Grosella negra, peonía y pera sobre jazmín, praliné y vainilla. Dulce, bonito y fácil de llevar."
+  description_short_es: "Un floral gourmand dulce y bonito: grosella negra, peonía y pera se abren a jazmín y praliné, sobre vainilla, sándalo y ámbar."
   description_full_es: >-
-    <p>The Kingdom Women abre fresco y afrutado, con casis jugoso y pera junto a una peonía suave.</p>
+    <p>The Kingdom Women es dulce, bonito y alegre, un floral frutal con un corazón gourmand cremoso.</p>
 
-    <p>Jazmín, praliné y haba tonka aportan en el corazón un dulzor suave, con notas de frutos secos. Vainilla, sándalo, ámbar y almizcle le dan después un fondo cálido y cremoso.</p>
+    <p>Grosella negra, peonía y pera abren jugosas y luminosas. Jazmín, praliné y haba tonka hacen el corazón suave e indulgente, y el fondo de vainilla, sándalo, ámbar y almizcle es cálido y suave.</p>
 
-    <p>Bonito y accesible sin ser pesado, es una buena opción para el día a día durante la mayor parte del año.</p>
+    <p>La proyección es moderada y la duración llega a las 5-7 horas, una elección encantadora para el día a día y para el uso casual.</p>
   ysp_thoughts_es: >-
-    <p>Un floral afrutado dulce, fácil de querer y fácil de regalar. Es bonito, simpático y nada pesado.</p>
+    <p>Tenemos The Kingdom Women para quien ama una fragancia bonita y desenfadada. La pera y la grosella negra son frescas y jugosas, y el praliné y la vainilla añaden una dulzura suave.</p>
 
-    <p>Si te gusta un toque gourmand en tus florales, creemos que es una elección cómoda para el día a día a un precio amable.</p>
+    <p>Es un perfume que levanta el ánimo, sirve todo el año y es fácil de llevar cada día.</p>
 ---

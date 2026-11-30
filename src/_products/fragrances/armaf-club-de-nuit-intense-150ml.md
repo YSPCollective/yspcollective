@@ -11,7 +11,7 @@ expected_date: ""
 featured: false
 published: true
 date_added: 2026-06-05
-best_for: Year-round, Office, Evening, Formal, Casual
+best_for: "Year-round, Office, Evening, Formal occasions, Casual days"
 char_fresh: 3
 char_masculine: 5
 char_unique: 3
@@ -23,25 +23,17 @@ vegan: false
 gallery:
   - /images/uploads/club-de-nuit-intense-man-2.png
   - /images/uploads/club-de-nuit-intense-man-3.jpeg
-description_full: >
-  <p>Club de Nuit Intense Man needs little introduction — it's been one of the
-  most discussed masculine fragrances of the last decade. The Parfum
-  concentration in 150ml is the best version Armaf have produced of this
-  DNA.</p>
+description_full: >-
+  <p>This is Club de Nuit Intense Man in Parfum concentration and a generous 150ml bottle, ideal for anyone who wants to make the fragrance their signature.</p>
 
-  <p>The opening lands with the characteristic burst of apple, pineapple and bergamot sharpened with blackcurrant. Lively and citrus-forward, with a hint of lemon. The opening is bolder than you might expect from a Parfum, but it clears quickly into the heart, which is where this concentration distinguishes itself. Birch — the smoky, distinctive note at the soul of this fragrance — arrives with more depth and less sharpness than in the EDT, sitting alongside rose and jasmine in a way that feels genuinely refined rather than simply powerful. The dry-down on patchouli, musk and vanilla is warm, earthy and addictive: long-wearing, intimate and confident.</p>
+  <p>The much-loved profile is all here: lemon, pineapple, bergamot, blackcurrant and apple at the top, rose, birch and jasmine in the heart, and a base of musk, ambergris, patchouli and vanilla. Fruity, smoky and woody, it moves from bright and juicy to warm and ambery as it wears.</p>
 
-  <p>Of all the concentrations, the Parfum is the most complete version: smoother than the EDT, more characterful than the EDP. At 150ml, it's also exceptional value per ml. Longevity is reliably in the 10–14 hour range.</p>
-ysp_thoughts: >
-  <p>Creed Aventus is a genuine icon — smoky birch, blackcurrant, pineapple and
-  that warm base that follows you around all day. It also costs upwards of €300
-  for 100ml and has had well-documented consistency issues over the years.</p>
+  <p>Projection is strong and longevity runs to 10–14 hours, so a few sprays carry through the whole day and into the evening. It suits the office, casual days and formal evenings, all year round.</p>
+ysp_thoughts: >-
+  <p>The 150ml Parfum is for anyone who already knows they love this style, or wants to go straight to a big bottle with serious staying power.</p>
 
-  <p>Club de Nuit Intense Man has been the fragrance community's answer to that for nearly a decade. The Parfum concentration at 150ml is the version to get: it's the most satisfying daily wear of the whole CDNIM range. The patchouli in the base adds an earthiness and smoothness the other concentrations lack.</p>
-
-  <p>If you've been wearing the 105ml EDP, the step up to the Parfum is immediately noticeable. If you're new to this fragrance, start here.</p>
-inspired_by_note: same smoky birch, pineapple and oakmoss DNA — one of the
-  closest comparisons in perfumery
+  <p>The smoky birch and blackcurrant profile is as distinctive as ever, and with 10–14 hours of longevity and strong projection it's a dependable all-rounder, from the office to the evening.</p>
+inspired_by_note: "Often compared to Creed Aventus for the same pineapple-and-smoky-birch character."
 ebay_url: ""
 name: Armaf Club de Nuit Intense 150ml
 slug: armaf-club-de-nuit-intense-150ml
@@ -67,34 +59,45 @@ gender_label: Men
 top_notes: Lemon, Pineapple, Bergamot, Black Currant, Apple
 accords_text: citrus, fructured, leather, smoked, woody, aromatic, sweet, fresh, musked
 image_main: /images/uploads/club-de-nuit-intense-man-1.jpeg
-description_short: "The finest concentration of one of fragrance's great value
-  stories. The 150ml Parfum takes Club de Nuit Intense Man's legendary smoky
-  birch and blackcurrant profile and refines it: smoother, earthier and more
-  nuanced than the EDT or EDP, with exceptional longevity. A bold, confident
-  masculine fragrance that consistently outperforms its price."
+description_short: "The Parfum concentration of Armaf's smoky birch and blackcurrant favourite. The same bright fruit opening and warm ambery base, with 10–14 hours of wear in a generous 150ml bottle."
 inspired_by_name: Creed Aventus
+season:
+  - Spring
+  - Summer
+  - Autumn
+  - Winter
+blind_buy_rating: Universal Crowd-Pleaser
 pt:
-  inspired_by_note_pt: 'O mesmo ADN de bétula fumada, ananás e musgo de carvalho, uma das comparações mais próximas de toda a perfumaria'
+  inspired_by_note_pt: "Frequentemente comparado com o Aventus da Creed pelo mesmo carácter de ananás e bétula fumada."
   name_pt: Armaf Club de Nuit Intense 150ml
-  description_short_pt: 'A melhor concentração de uma das grandes histórias de relação qualidade-preço da perfumaria. O Parfum de 150ml pega no lendário perfil de bétula fumada e groselha preta do Club de Nuit Intense Man e refina-o: mais suave, mais terroso e mais matizado do que o EDT ou o EDP, com duração excecional. Um masculino ousado e confiante que supera consistentemente o seu preço.'
-  description_full_pt: |-
-    <p>O Club de Nuit Intense Man dispensa apresentações, porque tem sido um dos perfumes masculinos mais discutidos da última década. A concentração Parfum em 150ml é a melhor versão que a Armaf produziu deste ADN.</p>
-    <p>A abertura chega com a explosão característica de maçã, ananás e bergamota afiadas com groselha preta. Viva e centrada nos cítricos, com um toque de limão. A abertura é mais ousada do que se esperaria de um Parfum, mas passa depressa para o coração, que é onde esta concentração se distingue. A bétula, a nota fumada e distinta que está na alma deste perfume, chega com mais profundidade e menos aresta do que no EDT, e fica ao lado da rosa e do jasmim de uma forma que parece genuinamente refinada em vez de simplesmente poderosa. A secagem em patchouli, almíscar e baunilha é quente, terrosa e viciante: duradoura, íntima e confiante.</p>
-    <p>De todas as concentrações, o Parfum é a versão mais completa, mais suave do que o EDT e com mais carácter do que o EDP. A 150ml, é também um valor excecional por mililitro. A duração fica com fiabilidade entre as 10 e as 14 horas.</p>
-  ysp_thoughts_pt: |-
-    <p>O Creed Aventus é um ícone genuíno, com bétula fumada, groselha preta, ananás e aquela base quente que nos acompanha o dia todo. Também custa mais de 300 € por 100ml e teve problemas de consistência bem documentados ao longo dos anos.</p>
-    <p>O Club de Nuit Intense Man tem sido a resposta da comunidade da perfumaria a isso há quase uma década. A concentração Parfum em 150ml é a versão a levar: é a mais satisfatória para o dia a dia de toda a gama CDNIM. O patchouli na base acrescenta uma qualidade terrosa e uma suavidade que faltam às outras concentrações.</p>
-    <p>Se anda a usar o EDP de 105ml, o salto para o Parfum nota-se de imediato. Se está a chegar agora a este perfume, comece por aqui.</p>
+  description_short_pt: "A concentração Parfum do favorito da Armaf de bétula fumada e groselha negra. A mesma abertura luminosa de fruta e a mesma base quente de âmbar, com 10–14 horas de duração num generoso frasco de 150ml."
+  description_full_pt: >-
+    <p>Este é o Club de Nuit Intense Man em concentração Parfum e num generoso frasco de 150ml, ideal para quem quer fazer dele o seu perfume de assinatura.</p>
+
+    <p>O perfil tão querido está todo aqui: limão, ananás, bergamota, groselha negra e maçã na saída, rosa, bétula e jasmim no coração, e uma base de almíscar, âmbar-cinzento, patchouli e baunilha. Frutado, fumado e amadeirado, passa de luminoso e suculento a quente e ambarado à medida que evolui.</p>
+
+    <p>A projeção é forte e a duração chega às 10–14 horas, por isso poucas borrifadelas acompanham-no ao longo do dia e pela noite dentro. Resulta no escritório, em dias casuais e em noites formais, durante todo o ano.</p>
+  ysp_thoughts_pt: >-
+    <p>O Parfum de 150ml é para quem já sabe que adora este estilo, ou para quem quer ir direto a um frasco grande com muita persistência.</p>
+
+    <p>O perfil de bétula fumada e groselha negra é tão distintivo como sempre e, com 10–14 horas de duração e projeção forte, é um companheiro fiável, do escritório à noite.</p>
+  best_for_pt: "Todo o ano, Escritório, Noite, Ocasiões formais, Dias casuais"
+  blind_buy_note_pt: "Ananás e groselha negra sobre bétula fumada, almíscar e baunilha. Um perfume masculino confiante, duradouro e fácil de apreciar."
 es:
-  inspired_by_note_es: 'El mismo ADN de abedul ahumado, piña y musgo de roble, una de las comparaciones más cercanas de toda la perfumería'
+  inspired_by_note_es: "A menudo se compara con Aventus de Creed por su mismo carácter de piña y abedul ahumado."
   name_es: Armaf Club de Nuit Intense 150ml
-  description_short_es: 'La mejor concentración de una de las grandes historias de relación calidad-precio de la perfumería. El Parfum de 150ml toma el legendario perfil de abedul ahumado y grosella negra del Club de Nuit Intense Man y lo refina: más suave, más terroso y más matizado que el EDT o el EDP, con una duración excepcional. Un masculino atrevido y seguro que supera consistentemente su precio.'
-  description_full_es: |-
-    <p>Club de Nuit Intense Man no necesita presentación, porque ha sido uno de los perfumes masculinos más discutidos de la última década. La concentración Parfum en 150ml es la mejor versión que Armaf ha producido de este ADN.</p>
-    <p>La salida llega con la explosión característica de manzana, piña y bergamota afiladas con grosella negra. Viva y centrada en los cítricos, con un toque de limón. La salida es más atrevida de lo que cabría esperar de un Parfum, pero pasa rápido al corazón, que es donde esta concentración se distingue. El abedul, la nota ahumada y distintiva que está en el alma de este perfume, llega con más profundidad y menos filo que en el EDT, y se sitúa junto a la rosa y el jazmín de una forma que resulta genuinamente refinada en lugar de simplemente potente. La bajada en pachulí, almizcle y vainilla es cálida, terrosa y adictiva: duradera, íntima y segura.</p>
-    <p>De todas las concentraciones, el Parfum es la versión más completa, más suave que el EDT y con más carácter que el EDP. A 150ml, es también un valor excepcional por mililitro. La duración queda con fiabilidad entre las 10 y las 14 horas.</p>
-  ysp_thoughts_es: |-
-    <p>Creed Aventus es un icono genuino, con abedul ahumado, grosella negra, piña y ese fondo cálido que te acompaña todo el día. También cuesta más de 300 € por 100ml y ha tenido problemas de consistencia bien documentados a lo largo de los años.</p>
-    <p>Club de Nuit Intense Man ha sido la respuesta de la comunidad de la perfumería a eso desde hace casi una década. La concentración Parfum en 150ml es la versión que hay que llevarse: es la más satisfactoria para el día a día de toda la gama CDNIM. El pachulí del fondo añade una cualidad terrosa y una suavidad que les faltan a las otras concentraciones.</p>
-    <p>Si llevas el EDP de 105ml, el salto al Parfum se nota de inmediato. Si llegas ahora a este perfume, empieza por aquí.</p>
+  description_short_es: "La concentración Parfum del favorito de Armaf de abedul ahumado y grosella negra. La misma salida luminosa de fruta y el mismo fondo cálido ambarino, con 10–14 horas de duración en un generoso frasco de 150ml."
+  description_full_es: >-
+    <p>Este es Club de Nuit Intense Man en concentración Parfum y en un generoso frasco de 150ml, ideal para quien quiere hacer de él su perfume insignia.</p>
+
+    <p>El perfil tan querido está todo aquí: limón, piña, bergamota, grosella negra y manzana en la salida, rosa, abedul y jazmín en el corazón, y un fondo de almizcle, ámbar gris, pachulí y vainilla. Afrutado, ahumado y amaderado, pasa de luminoso y jugoso a cálido y ambarino a medida que evoluciona.</p>
+
+    <p>La proyección es fuerte y la duración llega a las 10–14 horas, así que pocas vaporizaciones te acompañan durante todo el día y hasta la noche. Funciona en la oficina, en días casuales y en noches formales, durante todo el año.</p>
+  ysp_thoughts_es: >-
+    <p>El Parfum de 150ml es para quien ya sabe que le encanta este estilo, o para quien quiere ir directo a un frasco grande con mucho aguante.</p>
+
+    <p>El perfil de abedul ahumado y grosella negra es tan distintivo como siempre y, con 10–14 horas de duración y proyección fuerte, es un compañero fiable, de la oficina a la noche.</p>
+  best_for_es: "Todo el año, Oficina, Noche, Ocasiones formales, Días casuales"
+  blind_buy_note_es: "Piña y grosella negra sobre abedul ahumado, almizcle y vainilla. Un perfume masculino seguro, duradero y fácil de disfrutar."
+blind_buy_note: "Pineapple and blackcurrant over smoky birch, musk and vanilla. A confident, long-lasting men's fragrance that's easy to enjoy."
 ---

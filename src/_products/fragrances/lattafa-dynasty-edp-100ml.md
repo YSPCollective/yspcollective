@@ -16,14 +16,13 @@ featured: false
 published: true
 date_added: 2026-10-27
 fragrance_family: Woody Spicy Aromatic
-best_for: Evening wear, Autumn/Winter, Smart-casual
+best_for: "Evening wear, Autumn/Winter, Smart-casual"
 season:
   - Autumn
   - Winter
   - Spring
 blind_buy_rating: Know Your Notes
-blind_buy_note: Bergamot, ginger and raspberry over rooibos tea, suede and
-  cedar. Warm, spicy and a little unusual.
+blind_buy_note: "Bergamot, ginger and raspberry over rooibos tea, suede and cedar. Warm, spicy and distinctive, a great pick if you like something with character."
 char_sweet: 2
 char_fresh: 2
 char_masculine: 4
@@ -40,18 +39,17 @@ vegan: false
 image_main: /images/uploads/lattafa-dinasty-2.webp
 gallery:
   - /images/uploads/lattafa-dinasty.webp
-description_short: >-
-  A woody, spicy aromatic with a twist. Bergamot, ginger and raspberry open it, then rooibos tea and soft suede over a cedar and amberwood base.
+description_short: "A warm, spicy woody aromatic: bergamot, ginger, clary sage and raspberry open onto rooibos tea and suede, resting on cedarwood, cashmeran and amberwood."
 description_full: >-
-  <p>Dynasty opens lively, with bergamot, ginger, clary sage and nutmeg, and a touch of raspberry for juiciness. It's bright without ever feeling sharp.</p>
+  <p>Dynasty is warm, spicy and wonderfully distinctive, a woody aromatic with a cosy tea-and-suede heart.</p>
 
-  <p>The heart is where it gets interesting: rooibos tea paired with soft suede, a combination you don't see every day. Cedarwood, cashmeran and amberwood then give it a warm, smooth, woody base.</p>
+  <p>Bergamot, ginger, clary sage, nutmeg and raspberry open with a lively, juicy spice. The heart of rooibos tea and suede is smooth and warm, and the base of cedarwood, cashmeran and amberwood adds a refined, woody-ambery finish.</p>
 
-  <p>It feels modern and a little offbeat, smart and cosy at the same time, and it's at its best in cooler weather.</p>
+  <p>Projection is moderate and longevity runs 6-8 hours, a lovely choice for autumn and winter evenings, spring days and smart-casual occasions.</p>
 ysp_thoughts: >-
-  <p>Tea and suede is a pairing you rarely see, and that's exactly why we wanted Dynasty on the shelf. The rooibos shines up front over a smooth woody base, and it smells far more expensive than it is.</p>
+  <p>Dynasty is for anyone who wants a warm, spicy fragrance with a little individuality. The rooibos-and-suede heart is unusual and cosy, and the raspberry gives the opening a bright, fruity spark.</p>
 
-  <p>It's smart, cosy and a little different, a great pick for autumn and winter days and evenings, and for anyone who wants a signature scent that won't be on everyone else.</p>
+  <p>Unisex and smart, it suits evenings and smart-casual occasions through the cooler months.</p>
 amazon_url: ""
 inspired_by_name: ""
 inspired_by_note: ""
@@ -61,36 +59,32 @@ gtin: "6290360598857"
 exclude_from_feed: false
 pt:
   name_pt: Lattafa Dynasty Eau de Parfum 100ml
-  best_for_pt: Noite, Outono/Inverno, Smart-casual
-  blind_buy_note_pt: >-
-    Bergamota, gengibre e framboesa sobre chá rooibos, camurça e cedro. Quente, especiado e um pouco invulgar.
-  description_short_pt: >-
-    Um aromático amadeirado e especiado com um toque diferente. Abre com bergamota, gengibre e framboesa, seguido de chá rooibos e camurça suave sobre uma base de cedro e amberwood.
+  best_for_pt: "Noite, Outono/Inverno, Smart-casual"
+  blind_buy_note_pt: "Bergamota, gengibre e framboesa sobre chá rooibos, camurça e cedro. Quente, especiado e distinto, uma ótima escolha se gosta de algo com carácter."
+  description_short_pt: "Um aromático amadeirado quente e especiado: bergamota, gengibre, salva-esclareia e framboesa abrem para chá rooibos e camurça, assentes em cedro, cashmeran e amberwood."
   description_full_pt: >-
-    <p>O Dynasty abre animado, com bergamota, gengibre, sálvia esclareia e noz-moscada, e um toque de framboesa para dar sumo. É luminoso sem nunca parecer agressivo.</p>
+    <p>O Dynasty é quente, especiado e maravilhosamente distinto, um aromático amadeirado com um coração acolhedor de chá e camurça.</p>
 
-    <p>O coração é onde fica interessante: chá rooibos aliado a uma camurça suave, uma combinação que não se vê todos os dias. Cedro, cashmeran e amberwood dão-lhe depois uma base quente, suave e amadeirada.</p>
+    <p>Bergamota, gengibre, salva-esclareia, noz-moscada e framboesa abrem com uma especiaria viva e suculenta. O coração de chá rooibos e camurça é suave e quente, e a base de cedro, cashmeran e amberwood acrescenta um final refinado, amadeirado e ambarado.</p>
 
-    <p>Parece moderno e ligeiramente fora do comum, elegante e aconchegante ao mesmo tempo, e brilha sobretudo em tempo mais fresco.</p>
+    <p>A projeção é moderada e a duração chega às 6-8 horas, uma escolha encantadora para noites de outono e inverno, dias de primavera e ocasiões smart-casual.</p>
   ysp_thoughts_pt: >-
-    <p>Chá e camurça é uma combinação que raramente se vê, e foi precisamente por isso que quisemos o Dynasty nas prateleiras. O rooibos brilha à entrada sobre uma base amadeirada e suave, e cheira muito mais caro do que é.</p>
+    <p>O Dynasty é para quem quer um perfume quente e especiado com um toque de individualidade. O coração de rooibos e camurça é invulgar e acolhedor, e a framboesa dá à abertura uma faísca frutada e luminosa.</p>
 
-    <p>É elegante, aconchegante e um pouco diferente, uma ótima escolha para dias e noites de outono e inverno, e para quem quer um perfume de assinatura que não vai ter toda a gente.</p>
+    <p>Unissexo e elegante, fica bem em noites e ocasiões smart-casual nos meses mais frescos.</p>
 es:
   name_es: Lattafa Dynasty Eau de Parfum 100ml
-  best_for_es: Noche, Otoño/Invierno, Smart-casual
-  blind_buy_note_es: >-
-    Bergamota, jengibre y frambuesa sobre té rooibos, ante y cedro. Cálido, especiado y algo inusual.
-  description_short_es: >-
-    Un aromático amaderado y especiado con un toque distinto. Abre con bergamota, jengibre y frambuesa, seguido de té rooibos y ante suave sobre un fondo de cedro y amberwood.
+  best_for_es: "Noche, Otoño/Invierno, Smart-casual"
+  blind_buy_note_es: "Bergamota, jengibre y frambuesa sobre té rooibos, ante y cedro. Cálido, especiado y distinto, una gran elección si te gusta algo con carácter."
+  description_short_es: "Un aromático amaderado cálido y especiado: bergamota, jengibre, salvia sclarea y frambuesa se abren a té rooibos y ante, sobre cedro, cashmeran y amberwood."
   description_full_es: >-
-    <p>Dynasty abre vivo, con bergamota, jengibre, salvia esclarea y nuez moscada, y un toque de frambuesa para darle jugosidad. Es luminoso sin llegar nunca a resultar áspero.</p>
+    <p>Dynasty es cálido, especiado y maravillosamente distinto, un aromático amaderado con un corazón acogedor de té y ante.</p>
 
-    <p>El corazón es donde se pone interesante: té rooibos junto a un ante suave, una combinación que no se ve todos los días. Cedro, cashmeran y amberwood le dan después un fondo cálido, suave y amaderado.</p>
+    <p>Bergamota, jengibre, salvia sclarea, nuez moscada y frambuesa abren con una especia viva y jugosa. El corazón de té rooibos y ante es suave y cálido, y el fondo de cedro, cashmeran y amberwood añade un acabado refinado, amaderado y ambarino.</p>
 
-    <p>Resulta moderno y algo distinto, elegante y acogedor a la vez, y brilla sobre todo con tiempo más fresco.</p>
+    <p>La proyección es moderada y la duración llega a las 6-8 horas, una elección encantadora para noches de otoño e invierno, días de primavera y ocasiones smart-casual.</p>
   ysp_thoughts_es: >-
-    <p>Té y ante es una combinación que rara vez se ve, y precisamente por eso quisimos Dynasty en las estanterías. El rooibos brilla al principio sobre un fondo amaderado y suave, y huele mucho más caro de lo que es.</p>
+    <p>Dynasty es para quien quiere un perfume cálido y especiado con un toque de individualidad. El corazón de rooibos y ante es inusual y acogedor, y la frambuesa da a la salida una chispa afrutada y luminosa.</p>
 
-    <p>Es elegante, acogedor y algo distinto, una gran elección para días y noches de otoño e invierno, y para quien quiere un perfume de firma que no llevará todo el mundo.</p>
+    <p>Unisex y elegante, va bien en noches y ocasiones smart-casual durante los meses más frescos.</p>
 ---

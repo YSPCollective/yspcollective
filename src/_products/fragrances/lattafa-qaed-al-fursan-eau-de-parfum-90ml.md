@@ -13,13 +13,13 @@ featured: true
 published: true
 date_added: 2026-06-02
 fragrance_family: Aromatic Fresh Woody
-best_for: Evening wear, smart-casual, cooler seasons, date night
+best_for: "Evening wear, Smart-casual, Date night, Autumn/Winter"
 season:
   - Spring
   - Autumn
   - Winter
 blind_buy_rating: Universal Crowd-Pleaser
-blind_buy_note: Juicy pineapple and saffron over warm amber and cedar. An Aventus-adjacent crowd-pleaser that suits most occasions.
+blind_buy_note: "Juicy pineapple and saffron over warm amber and cedar. A fresh, fruity-woody crowd-pleaser that suits most occasions."
 char_sweet: 3
 char_fresh: 3
 char_masculine: 4
@@ -38,60 +38,51 @@ vegan: false
 image_main: /images/uploads/lattafa-qaed-al-fursan-1.jpeg
 gallery:
   - /images/uploads/lattafa-qaed-al-fursan-1.jpeg
-description_short: A fresh, sophisticated masculine fragrance from Lattafa —
-  Qaed Al Fursan translates to "leader of the knights", and the fragrance lives
-  up to the name. Polished, confident, and built for everyday excellence.
-description_full: >
-  <p>Lattafa Qaed Al Fursan Eau de Parfum opens with a crisp, aromatic freshness
-  — bergamot and lavender setting a clean, distinguished tone from the first
-  spray.</p>
+description_short: "A fresh, fruity-woody aromatic: juicy pineapple and saffron open onto jasmine and fir balsam, resting on oud wood, cedarwood and amber."
+description_full: >-
+  <p>Qaed Al Fursan is bright, confident and effortlessly smart, a fruity-woody aromatic with plenty of presence.</p>
 
-  <p>The heart brings a subtle floral and spice dimension that adds character without disrupting the overall freshness, while the base of cedarwood, vetiver, and musk gives it a dry, woody depth that anchors the composition beautifully.</p>
+  <p>Pineapple and saffron open juicy and golden. Jasmine and fir balsam shape a fresh, green heart, and the base of oud wood, cedarwood and amber is warm, smooth and refined.</p>
 
-  <p>The result is a fragrance that sits firmly in the modern masculine tradition — office-appropriate, versatile, and consistently well-received.</p>
+  <p>Projection is moderate to strong and longevity runs 8-10 hours, a handsome choice for evenings, smart-casual outfits and date nights.</p>
+ysp_thoughts: >-
+  <p>We stock Qaed Al Fursan for anyone who loves a fresh, fruity, woody signature. The pineapple opening is juicy and eye-catching, and the cedar and amber base keeps it polished.</p>
 
-  <p>Projection is moderate and well-mannered, sillage clean and lasting. Longevity delivers a reliable 8–10 hours.</p>
-
-  <p>A year-round performer that works equally well in a boardroom or a casual setting. One of Lattafa's most broadly appealing releases.</p>
-ysp_thoughts: >
-  <p>Some fragrances have a specific occasion, and some just work everywhere —
-  Qaed Al Fursan is firmly in the second category.</p>
-
-  <p>It has that quality that well-dressed, understated people tend to reach for: nothing to prove, everything to offer.</p>
-
-  <p>We picked it because it's the kind of fragrance that builds quiet loyalty. People don't rave about it the first time they smell it — they just keep coming back to it. That consistency is worth a lot.</p>
+  <p>Easy to wear and easy to dress up, it's a dependable choice for most occasions.</p>
 inspired_by_name: Creed Aventus
-inspired_by_note: fruity-woody Aventus family, lighter projection and more accessible
+inspired_by_note: "The same fruity-woody Aventus family character as Creed Aventus."
 gtin: "6291107455365"
 exclude_from_feed: false
 pt:
-  blind_buy_note_pt: 'Ananás sumarento e açafrão sobre âmbar quente e cedro. Um agrada a todos na órbita do Aventus, que serve para quase todas as ocasiões.'
-  inspired_by_note_pt: 'família Aventus frutada e amadeirada, com projeção mais leve e mais acessível'
+  blind_buy_note_pt: "Ananás sumarento e açafrão sobre âmbar quente e cedro. Um aromático fresco, frutado e amadeirado que agrada à maioria e assenta bem em quase todas as ocasiões."
+  inspired_by_note_pt: "O mesmo carácter da família Aventus, frutado e amadeirado, do Aventus da Creed."
   name_pt: Lattafa Qaed al Fursan Eau de Parfum 90ml
-  description_short_pt: 'Um perfume masculino fresco e sofisticado da Lattafa. Qaed Al Fursan traduz-se por líder dos cavaleiros, e o perfume faz jus ao nome. Polido, confiante e feito para a excelência do dia a dia.'
-  description_full_pt: |-
-    <p>O Lattafa Qaed Al Fursan Eau de Parfum abre com uma frescura nítida e aromática, com bergamota e alfazema a definir um tom limpo e distinto desde a primeira borrifadela.</p>
-    <p>O coração traz uma dimensão subtil de flores e especiarias que acrescenta carácter sem perturbar a frescura geral, enquanto a base de cedro, vetiver e almíscar lhe dá uma profundidade seca e amadeirada que ancora lindamente a composição.</p>
-    <p>O resultado é um perfume que assenta com firmeza na tradição masculina moderna: adequado ao escritório, versátil e sempre bem recebido.</p>
-    <p>A projeção é moderada e bem-educada, e o rasto é limpo e duradouro. A duração garante umas fiáveis 8 a 10 horas.</p>
-    <p>Funciona o ano todo e serve tanto numa sala de reuniões como num contexto informal. É um dos lançamentos mais consensuais da Lattafa.</p>
-  ysp_thoughts_pt: |-
-    <p>Há perfumes com uma ocasião específica, e há outros que simplesmente funcionam em todo o lado. O Qaed Al Fursan está firmemente na segunda categoria.</p>
-    <p>Tem aquela qualidade que as pessoas bem vestidas e discretas costumam procurar: nada a provar, tudo a oferecer.</p>
-    <p>Escolhemo-lo porque é o tipo de perfume que constrói uma lealdade silenciosa. As pessoas não se desfazem em elogios da primeira vez que o cheiram, simplesmente voltam sempre a ele. Essa consistência vale muito.</p>
+  description_short_pt: "Um aromático frutado e amadeirado, fresco: ananás sumarento e açafrão abrem para jasmim e bálsamo de abeto, assentes em madeira de oud, cedro e âmbar."
+  description_full_pt: >-
+    <p>O Qaed Al Fursan é luminoso, confiante e naturalmente elegante, um aromático frutado e amadeirado com muita presença.</p>
+
+    <p>Ananás e açafrão abrem sumarentos e dourados. Jasmim e bálsamo de abeto moldam um coração fresco e verde, e a base de madeira de oud, cedro e âmbar é quente, suave e refinada.</p>
+
+    <p>A projeção é moderada a forte e a duração chega às 8-10 horas, uma escolha elegante para noites, visuais smart-casual e jantares a dois.</p>
+  ysp_thoughts_pt: >-
+    <p>Temos o Qaed Al Fursan para quem adora uma assinatura fresca, frutada e amadeirada. A abertura de ananás é sumarenta e chama a atenção, e a base de cedro e âmbar mantém-no polido.</p>
+
+    <p>Fácil de usar e fácil de arranjar, é uma escolha fiável para a maioria das ocasiões.</p>
+  best_for_pt: "Noite, Smart-casual, Encontros, Outono/Inverno"
 es:
-  blind_buy_note_es: 'Piña jugosa y azafrán sobre ámbar cálido y cedro. Un gusta a todos en la órbita de Aventus, que sirve para casi cualquier ocasión.'
-  inspired_by_note_es: 'familia Aventus afrutada y amaderada, con una proyección más ligera y más accesible'
+  blind_buy_note_es: "Piña jugosa y azafrán sobre ámbar cálido y cedro. Un aromático fresco, frutal y amaderado que gusta a casi todos y encaja en la mayoría de ocasiones."
+  inspired_by_note_es: "El mismo carácter de la familia Aventus, frutal y amaderado, que Aventus de Creed."
   name_es: Lattafa Qaed al Fursan Eau de Parfum 90ml
-  description_short_es: 'Un perfume masculino fresco y sofisticado de Lattafa. Qaed Al Fursan se traduce como líder de los caballeros, y el perfume hace honor al nombre. Pulido, seguro y hecho para la excelencia del día a día.'
-  description_full_es: |-
-    <p>Lattafa Qaed Al Fursan Eau de Parfum abre con un frescor nítido y aromático, con bergamota y lavanda marcando un tono limpio y distinguido desde el primer vaporizado.</p>
-    <p>El corazón trae una dimensión sutil de flores y especias que añade carácter sin alterar el frescor general, mientras que el fondo de cedro, vetiver y almizcle le da una profundidad seca y amaderada que ancla maravillosamente la composición.</p>
-    <p>El resultado es un perfume que se asienta con firmeza en la tradición masculina moderna: apto para la oficina, versátil y siempre bien recibido.</p>
-    <p>La proyección es moderada y educada, y la estela es limpia y duradera. La duración garantiza unas fiables 8 a 10 horas.</p>
-    <p>Funciona todo el año y sirve tanto en una sala de reuniones como en un contexto informal. Es uno de los lanzamientos más consensuados de Lattafa.</p>
-  ysp_thoughts_es: |-
-    <p>Hay perfumes con una ocasión concreta, y hay otros que sencillamente funcionan en todas partes. Qaed Al Fursan está firmemente en la segunda categoría.</p>
-    <p>Tiene esa cualidad que la gente bien vestida y discreta suele buscar: nada que demostrar, todo que ofrecer.</p>
-    <p>Lo elegimos porque es el tipo de perfume que construye una lealtad silenciosa. La gente no se deshace en elogios la primera vez que lo huele, simplemente vuelve a él una y otra vez. Esa constancia vale mucho.</p>
+  description_short_es: "Un aromático frutal y amaderado, fresco: piña jugosa y azafrán se abren a jazmín y bálsamo de abeto, sobre madera de oud, cedro y ámbar."
+  description_full_es: >-
+    <p>Qaed Al Fursan es luminoso, seguro y elegante sin esfuerzo, un aromático frutal y amaderado con mucha presencia.</p>
+
+    <p>Piña y azafrán abren jugosos y dorados. Jazmín y bálsamo de abeto dan forma a un corazón fresco y verde, y el fondo de madera de oud, cedro y ámbar es cálido, suave y refinado.</p>
+
+    <p>La proyección es de moderada a fuerte y la duración llega a las 8-10 horas, una elección con estilo para noches, looks smart-casual y citas.</p>
+  ysp_thoughts_es: >-
+    <p>Tenemos Qaed Al Fursan para quien ama una firma fresca, frutal y amaderada. La salida de piña es jugosa y llamativa, y el fondo de cedro y ámbar lo mantiene pulido.</p>
+
+    <p>Fácil de llevar y fácil de arreglar, es una opción fiable para casi cualquier ocasión.</p>
+  best_for_es: "Noche, Smart-casual, Citas, Otoño/Invierno"
 ---

@@ -16,13 +16,12 @@ featured: false
 published: true
 date_added: 2026-10-27
 fragrance_family: Woody Spicy Tobacco
-best_for: Evening wear, Autumn/Winter, Date night
+best_for: "Evening wear, Autumn/Winter, Date night"
 season:
   - Autumn
   - Winter
 blind_buy_rating: Universal Crowd-Pleaser
-blind_buy_note: Pink pepper and saffron over tobacco, vanilla and amber. A
-  smooth, warm crowd favourite.
+blind_buy_note: "Pink pepper and saffron over tobacco, vanilla and amber. A smooth, warm crowd favourite."
 char_sweet: 3
 char_fresh: 2
 char_masculine: 5
@@ -38,18 +37,17 @@ launched: "2025"
 vegan: false
 image_main: /images/uploads/lattafa-asad-elxir.png
 gallery: []
-description_short: >-
-  A warm, spicy-woody scent for men. Pink pepper, saffron and grapefruit open it, over a smoky tobacco and vanilla heart and a deep amber base.
+description_short: "A smooth, warm woody-spicy fragrance: pink pepper, saffron and grapefruit open onto tobacco, cedarwood and vanilla, resting on patchouli, olibanum, cashmeran and amber."
 description_full: >-
-  <p>Asad Elixir kicks off with pink pepper, saffron and grapefruit: a spicy citrus opening with real bite to it.</p>
+  <p>Asad Elixir is confident, warm and beautifully smooth, a spicy tobacco-vanilla fragrance with real presence.</p>
 
-  <p>The heart turns smoky and creamy, with tobacco, cedarwood and vanilla. Then patchouli, olibanum, cashmeran and amber settle underneath and add depth and warmth.</p>
+  <p>Pink pepper, saffron and grapefruit open with a bright, spicy lift. The heart of tobacco, cedarwood and vanilla is rich and cosy, and the base of patchouli, olibanum, cashmeran and amber adds a resinous, woody depth.</p>
 
-  <p>It's a bold, masculine scent made for cooler evenings. It's noticeably richer and smoother than the original Asad and, with seven to nine hours of wear and moderate to strong projection, it makes itself known.</p>
+  <p>Projection is moderate to strong and longevity runs 7-9 hours, a natural choice for autumn and winter evenings and date nights.</p>
 ysp_thoughts: >-
-  <p>The Elixir is the smoother, warmer side of the Asad line, so don't expect the same profile as the original. Think tobacco and spice with a cosy touch of sweetness.</p>
+  <p>Asad Elixir is a great pick for anyone who loves warm, spicy men's fragrances. The saffron and pink pepper opening is vibrant, and the tobacco-vanilla heart feels smooth and cosy.</p>
 
-  <p>It's the one we'd suggest for a cold night out, or for anyone who likes their fragrances warm, a little smoky and confident. A couple of sprays goes a long way.</p>
+  <p>With 7-9 hours of wear and moderate-to-strong projection, it's a confident evening fragrance.</p>
 amazon_url: ""
 inspired_by_name: Dior Sauvage Elixir
 inspired_by_note: Same spicy, ambery woody DNA, with a warmer, tobacco-leaning drydown.
@@ -59,40 +57,36 @@ gtin: "6290362346548"
 exclude_from_feed: false
 pt:
   name_pt: Lattafa Asad Elixir Eau de Parfum 100ml
-  best_for_pt: Noite, Outono/Inverno, Encontros
-  blind_buy_note_pt: >-
-    Pimenta rosa e açafrão sobre tabaco, baunilha e âmbar. Um favorito suave e quente que agrada a quase todos.
+  best_for_pt: "Noite, Outono/Inverno, Encontros"
+  blind_buy_note_pt: "Pimenta rosa e açafrão sobre tabaco, baunilha e âmbar. Um favorito suave e quente que agrada a muita gente."
   inspired_by_note_pt: >-
     O mesmo ADN amadeirado, especiado e âmbar, com uma secagem mais quente e inclinada para o tabaco.
-  description_short_pt: >-
-    Um perfume masculino quente, de especiarias e madeiras. Abre com pimenta rosa, açafrão e toranja, sobre um coração fumado de tabaco e baunilha e uma base profunda de âmbar.
+  description_short_pt: "Um perfume amadeirado e especiado, quente e suave: pimenta rosa, açafrão e toranja abrem para tabaco, cedro e baunilha, assentes em patchouli, olíbano, cashmeran e âmbar."
   description_full_pt: >-
-    <p>O Asad Elixir começa com pimenta rosa, açafrão e toranja: uma abertura cítrica e especiada com verdadeira mordida.</p>
+    <p>O Asad Elixir é confiante, quente e lindamente suave, um perfume especiado de tabaco e baunilha com presença a sério.</p>
 
-    <p>O coração torna-se fumado e cremoso, com tabaco, cedro e baunilha. Depois, patchouli, olíbano, cashmeran e âmbar assentam por baixo e acrescentam profundidade e calor.</p>
+    <p>Pimenta rosa, açafrão e toranja abrem com um toque luminoso e especiado. O coração de tabaco, cedro e baunilha é rico e acolhedor, e a base de patchouli, olíbano, cashmeran e âmbar acrescenta uma profundidade resinosa e amadeirada.</p>
 
-    <p>É um perfume intenso e masculino, feito para noites mais frescas. É claramente mais rico e suave do que o Asad original e, com sete a nove horas de duração e projeção moderada a forte, faz-se notar.</p>
+    <p>A projeção é moderada a forte e a duração chega às 7-9 horas, uma escolha natural para noites de outono e inverno e jantares a dois.</p>
   ysp_thoughts_pt: >-
-    <p>O Elixir é o lado mais suave e quente da linha Asad, por isso não espere o mesmo perfil do original. Pense em tabaco e especiarias com um toque aconchegante de doçura.</p>
+    <p>O Asad Elixir é uma ótima escolha para quem adora perfumes masculinos quentes e especiados. A abertura de açafrão e pimenta rosa é vibrante, e o coração de tabaco e baunilha é suave e acolhedor.</p>
 
-    <p>É o que sugerimos para uma noite fria, ou para quem gosta de perfumes quentes, ligeiramente fumados e confiantes. Duas borrifadelas rendem muito.</p>
+    <p>Com 7-9 horas de duração e projeção moderada a forte, é um perfume de noite confiante.</p>
 es:
   name_es: Lattafa Asad Elixir Eau de Parfum 100ml
-  best_for_es: Noche, Otoño/Invierno, Citas
-  blind_buy_note_es: >-
-    Pimienta rosa y azafrán sobre tabaco, vainilla y ámbar. Un favorito suave y cálido que gusta a casi todos.
+  best_for_es: "Noche, Otoño/Invierno, Citas"
+  blind_buy_note_es: "Pimienta rosa y azafrán sobre tabaco, vainilla y ámbar. Un favorito suave y cálido que gusta a mucha gente."
   inspired_by_note_es: >-
     El mismo ADN amaderado, especiado y ambarino, con un fondo más cálido y con tendencia al tabaco.
-  description_short_es: >-
-    Un perfume masculino cálido, especiado y amaderado. Abre con pimienta rosa, azafrán y pomelo, sobre un corazón ahumado de tabaco y vainilla y un fondo profundo de ámbar.
+  description_short_es: "Una fragancia amaderada y especiada, cálida y suave: pimienta rosa, azafrán y pomelo se abren a tabaco, cedro y vainilla, sobre pachulí, olíbano, cashmeran y ámbar."
   description_full_es: >-
-    <p>Asad Elixir arranca con pimienta rosa, azafrán y pomelo: una salida cítrica y especiada con verdadero mordiente.</p>
+    <p>Asad Elixir es seguro, cálido y bellamente suave, un perfume especiado de tabaco y vainilla con presencia de verdad.</p>
 
-    <p>El corazón se vuelve ahumado y cremoso, con tabaco, cedro y vainilla. Después, pachulí, olíbano, cashmeran y ámbar se asientan debajo y aportan profundidad y calidez.</p>
+    <p>Pimienta rosa, azafrán y pomelo abren con un toque luminoso y especiado. El corazón de tabaco, cedro y vainilla es rico y acogedor, y el fondo de pachulí, olíbano, cashmeran y ámbar añade una profundidad resinosa y amaderada.</p>
 
-    <p>Es un perfume intenso y masculino, hecho para noches más frescas. Es claramente más rico y suave que el Asad original y, con siete a nueve horas de duración y proyección moderada a fuerte, se deja notar.</p>
+    <p>La proyección es de moderada a fuerte y la duración llega a las 7-9 horas, una elección natural para noches de otoño e invierno y citas.</p>
   ysp_thoughts_es: >-
-    <p>El Elixir es el lado más suave y cálido de la línea Asad, así que no esperes el mismo perfil que el original. Piensa en tabaco y especias con un toque acogedor de dulzor.</p>
+    <p>Asad Elixir es una gran elección para quien ama los perfumes masculinos cálidos y especiados. La salida de azafrán y pimienta rosa es vibrante, y el corazón de tabaco y vainilla resulta suave y acogedor.</p>
 
-    <p>Es el que sugerimos para una noche fría, o para quien disfruta de perfumes cálidos, algo ahumados y seguros. Con un par de vaporizaciones rinde mucho.</p>
+    <p>Con 7-9 horas de duración y proyección de moderada a fuerte, es un perfume de noche seguro.</p>
 ---

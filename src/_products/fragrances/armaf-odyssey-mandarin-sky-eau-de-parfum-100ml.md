@@ -14,13 +14,12 @@ featured: false
 published: true
 date_added: 2026-05-28
 fragrance_family: Amber Citrus Woody
-best_for: Spring, Summer, Daytime, Casual
+best_for: "Spring, Summer, Daytime, Casual days"
 season:
   - Spring
   - Summer
 blind_buy_rating: Universal Crowd-Pleaser
-blind_buy_note: Juicy mandarin over soft caramel. Sweet without being heavy, and
-  very hard to dislike.
+blind_buy_note: "Juicy mandarin over soft caramel and tonka. Sweet without being heavy, and very easy to love."
 char_sweet: 3
 char_fresh: 4
 char_masculine: 4
@@ -38,84 +37,53 @@ vegan: false
 image_main: /images/uploads/armaf-odyssey-mandarin-sky-1.webp
 gallery:
   - /images/uploads/armaf-odyssey-mandarin-sky-2.webp
-description_short: A bright, juicy burst of mandarin and orange that dries down
-  into a smooth caramel and tonka bean heart, fresh, addictive and endlessly
-  wearable. One of the most talked-about releases in the Armaf Odyssey line.
-description_full: >
-  <p>Mandarin Sky opens with an immediately uplifting citrus blast, mandarin
-  orange and orange at the forefront, given subtle complexity by saffron and
-  sage.</p>
+description_short: "A bright, juicy burst of mandarin and orange that melts into a smooth caramel and tonka bean heart. Fresh, sweet and endlessly wearable."
+description_full: >-
+  <p>Odyssey Mandarin Sky is sunny, juicy and just sweet enough, a citrus-gourmand that feels instantly friendly.</p>
 
-  <p>It's vibrant and energetic without being sharp. The heart softens into a smooth, gourmand blend of caramel, tonka bean and marigold, sweet but never cloying, with a warmth that makes it work across seasons.</p>
+  <p>Mandarin orange and orange open it with a vivid sparkle, lifted by saffron and sage. The heart turns warm and smooth with caramel, tonka bean and marigold, and the base of ambroxan, cedar and vetiver adds a clean, woody finish that keeps the sweetness polished.</p>
 
-  <p>The ambroxan-led base adds that skin-like depth and impressive staying power, anchored by cedar and vetiver for a clean, woody finish. Longevity consistently hits 8 hours on skin, and the sillage is notable — a little goes a long way with this one.</p>
-ysp_thoughts: >
-  <p>Mandarin Sky sits in the same territory as Jean Paul Gaultier's Scandal
-  Pour Homme, that citrus-caramel-tonka DNA that's become one of the most
-  crowd-pleasing fragrance profiles of recent years.</p>
+  <p>Moderate-to-strong projection and 8-10 hours of longevity make it a great daytime pick for spring and summer, and an easy favourite for casual days.</p>
+ysp_thoughts: >-
+  <p>Mandarin Sky is a great pick for anyone who loves sweet, juicy fragrances but still wants something that feels fresh. The mandarin opening is bright, and the caramel-tonka heart is smooth and comforting.</p>
 
-  <p>Where Scandal leans heavier and more powdery, Mandarin Sky pushes the bright mandarin note front and centre, making it feel fresher and arguably more versatile.</p>
-
-  <p>It went viral for good reason — people reach for it constantly and it gets compliments in every setting.</p>
-
-  <p>At this price for this level of performance, it's one of the easiest recommendations in the Armaf range. If you haven't tried the Odyssey line yet, this is an excellent place to start.</p>
+  <p>With 8-10 hours of longevity and moderate-to-strong projection, it performs well through a long, warm day. A friendly, easy-to-wear fragrance.</p>
 inspired_by_name: Jean Paul Gaultier Scandal Pour Homme
 inspired_by_note: Same citrus-caramel-tonka DNA, brighter mandarin opening
 gtin: "6294015149371"
 exclude_from_feed: false
 pt:
-  blind_buy_note_pt: Tangerina sumarenta sobre caramelo suave. Doce sem ser
-    pesado, e muito difícil de não gostar.
+  blind_buy_note_pt: "Tangerina suculenta sobre caramelo suave e tonka. Doce sem ser pesado e muito fácil de adorar."
   inspired_by_note_pt: O mesmo ADN de cítricos, caramelo e tonka, com uma abertura
     de tangerina mais luminosa
   name_pt: Armaf Odyssey Mandarin Sky Eau de Parfum 100ml
-  description_short_pt: Uma explosão luminosa e sumarenta de tangerina e laranja
-    que seca para um coração suave de caramelo e fava tonka, fresco, viciante e
-    usável sem fim. Um dos lançamentos mais comentados da linha Armaf Odyssey.
+  description_short_pt: "Uma explosão luminosa e suculenta de tangerina e laranja que se transforma num coração suave de caramelo e fava tonka. Fresco, doce e infinitamente versátil."
   description_full_pt: >-
-    <p>O Mandarin Sky abre com uma explosão cítrica imediatamente animadora, com
-    tangerina e laranja à frente, e uma complexidade subtil dada pelo açafrão e
-    pela salva.</p>
+    <p>O Odyssey Mandarin Sky é solar, suculento e doce na medida certa, um cítrico gourmand que parece simpático desde o primeiro momento.</p>
 
-    <p>É vibrante e enérgico sem ser afiado. O coração suaviza-se numa mistura gourmand de caramelo, fava tonka e calêndula, doce mas nunca enjoativa, com um calor que o faz funcionar em todas as estações.</p>
+    <p>Tangerina e laranja abrem-no com um brilho vivo, realçado por açafrão e salva. O coração fica quente e suave com caramelo, fava tonka e tagete, e a base de ambroxan, cedro e vetiver acrescenta um final limpo e amadeirado que mantém a doçura elegante.</p>
 
-    <p>A base conduzida pelo ambroxan acrescenta aquela profundidade de pele e uma resistência impressionante, ancorada por cedro e vetiver para um final limpo e amadeirado. A duração chega de forma consistente às 8 horas na pele, e o rasto é notável, pelo que pouco produto rende muito.</p>
+    <p>A projeção moderada a forte e as 8-10 horas de duração fazem dele uma ótima escolha diurna para a primavera e o verão, e um favorito fácil para dias casuais.</p>
   ysp_thoughts_pt: >-
-    <p>O Mandarin Sky fica no mesmo território do Scandal Pour Homme da Jean
-    Paul Gaultier, aquele ADN de cítricos, caramelo e tonka que se tornou um dos
-    perfis mais consensuais dos últimos anos.</p>
+    <p>O Mandarin Sky é uma ótima escolha para quem adora perfumes doces e suculentos mas quer algo que continue a parecer fresco. A abertura de tangerina é luminosa, e o coração de caramelo e tonka é suave e reconfortante.</p>
 
-    <p>Onde o Scandal é mais pesado e mais apolvilhado, o Mandarin Sky empurra a nota luminosa de tangerina para a frente, o que o faz parecer mais fresco e possivelmente mais versátil.</p>
-
-    <p>Tornou-se viral por boas razões. As pessoas usam-no constantemente e recolhe elogios em qualquer contexto.</p>
-
-    <p>Por este preço e com este nível de desempenho, é uma das recomendações mais fáceis de toda a gama Armaf. Se ainda não experimentou a linha Odyssey, este é um excelente ponto de partida.</p>
+    <p>Com 8-10 horas de duração e projeção moderada a forte, aguenta bem um dia longo e quente. Um perfume simpático e fácil de usar.</p>
+  best_for_pt: "Primavera, Verão, Dia, Dias casuais"
 es:
-  blind_buy_note_es: Mandarina jugosa sobre caramelo suave. Dulce sin ser pesado,
-    y muy difícil de que no guste.
+  blind_buy_note_es: "Mandarina jugosa sobre caramelo suave y tonka. Dulce sin ser pesado y muy fácil de querer."
   inspired_by_note_es: El mismo ADN de cítricos, caramelo y tonka, con una salida
     de mandarina más luminosa
   name_es: Armaf Odyssey Mandarin Sky Eau de Parfum 100ml
-  description_short_es: Una explosión luminosa y jugosa de mandarina y naranja que
-    baja hacia un corazón suave de caramelo y haba tonka, fresco, adictivo y
-    llevable sin fin. Uno de los lanzamientos más comentados de la línea Armaf
-    Odyssey.
+  description_short_es: "Una explosión luminosa y jugosa de mandarina y naranja que se funde en un corazón suave de caramelo y haba tonka. Fresco, dulce e infinitamente versátil."
   description_full_es: >-
-    <p>Mandarin Sky abre con una explosión cítrica inmediatamente animante, con
-    mandarina y naranja al frente, y una complejidad sutil aportada por el
-    azafrán y la salvia.</p>
+    <p>Odyssey Mandarin Sky es soleado, jugoso y dulce en su justa medida, un cítrico gourmand que resulta amable desde el primer momento.</p>
 
-    <p>Es vibrante y enérgico sin ser afilado. El corazón se suaviza en una mezcla gourmand de caramelo, haba tonka y caléndula, dulce pero nunca empalagosa, con una calidez que lo hace funcionar en todas las estaciones.</p>
+    <p>Mandarina y naranja lo abren con un brillo vivo, realzado por azafrán y salvia. El corazón se vuelve cálido y suave con caramelo, haba tonka y tagetes, y el fondo de ambroxan, cedro y vetiver añade un final limpio y amaderado que mantiene la dulzura elegante.</p>
 
-    <p>El fondo guiado por el ambroxan añade esa profundidad de piel y una resistencia impresionante, anclada por cedro y vetiver para un final limpio y amaderado. La duración alcanza de forma constante las 8 horas en piel, y la estela es notable, así que con poca cantidad basta.</p>
+    <p>La proyección de moderada a fuerte y las 8-10 horas de duración lo convierten en una gran opción de día para primavera y verano, y en un favorito fácil para días casuales.</p>
   ysp_thoughts_es: >-
-    <p>Mandarin Sky se sitúa en el mismo territorio que el Scandal Pour Homme de
-    Jean Paul Gaultier, ese ADN de cítricos, caramelo y tonka que se ha
-    convertido en uno de los perfiles más consensuados de los últimos años.</p>
+    <p>Mandarin Sky es una gran elección para quien ama los perfumes dulces y jugosos pero quiere algo que siga sintiéndose fresco. La salida de mandarina es luminosa, y el corazón de caramelo y tonka es suave y reconfortante.</p>
 
-    <p>Donde Scandal es más pesado y más empolvado, Mandarin Sky empuja la nota luminosa de mandarina al frente, lo que lo hace parecer más fresco y posiblemente más versátil.</p>
-
-    <p>Se volvió viral por buenas razones. La gente lo usa constantemente y recibe elogios en cualquier contexto.</p>
-
-    <p>A este precio y con este nivel de rendimiento, es una de las recomendaciones más fáciles de toda la gama Armaf. Si aún no has probado la línea Odyssey, este es un excelente punto de partida.</p>
+    <p>Con 8-10 horas de duración y proyección de moderada a fuerte, rinde bien durante un día largo y cálido. Un perfume amable y fácil de llevar.</p>
+  best_for_es: "Primavera, Verano, Día, Días casuales"
 ---

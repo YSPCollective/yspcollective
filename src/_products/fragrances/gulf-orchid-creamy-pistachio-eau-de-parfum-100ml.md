@@ -13,7 +13,7 @@ featured: false
 published: true
 date_added: 2026-05-30
 fragrance_family: Gourmand Oriental
-best_for: Daytime wear, spring/summer, casual occasions
+best_for: "Daytime wear, Spring, Summer, Casual occasions"
 char_sweet: 4
 char_fresh: 3
 char_masculine: 2
@@ -33,26 +33,17 @@ gallery:
   - /images/uploads/creamy_pistachio_gulf_orchid_perfume_white_background_bottle.jpeg
   - /images/uploads/creamy_pistachio_gulf_orchid_perfume_white_background_bottle_2.jpeg
   - /images/uploads/creamy_pistachio_gulf_orchid_perfume_white_background_bottle_with_box.jpeg
-description_short: A playful, gourmand oriental from Gulf Orchid — warm
-  pistachio and creamy sweetness wrapped in soft woods and musk. Unique,
-  comforting, and surprisingly addictive.
-description_full: >
-  <p>Gulf Orchid Creamy Pistachio Eau de Parfum is exactly what it promises — a
-  rich, dessert-inspired fragrance built around the warm, nutty sweetness of
-  pistachio layered over creamy vanilla and soft musks.</p>
+description_short: "A playful pistachio gourmand: bergamot and apple open onto neroli, cedarwood and rose, with a creamy base of vanilla, milk and musk."
+description_full: >-
+  <p>Creamy Pistachio is a fun, comforting gourmand that smells like a treat: nutty, milky and softly sweet.</p>
 
-  <p>The opening is inviting and distinctive, immediately setting it apart from conventional florals or aquatics.</p>
+  <p>Bergamot, pistachio and apple open with a bright, green-nutty lift. The heart of neroli, cedarwood and rose adds a gentle floral-woody balance, and the base of vanilla, milk and musk turns creamy and cocooning. The accords read citrus, woody, vanilla, powdery and lactonic.</p>
 
-  <p>As it develops, a base of sandalwood and warm woods adds depth and prevents it from tipping into pure confection — keeping it wearable rather than overwhelming. The result is a fragrance that feels comforting and original in equal measure.</p>
+  <p>Projection is moderate and it lasts 6-8 hours, an easy daytime choice for spring and summer and a lovely pick for casual days.</p>
+ysp_thoughts: >-
+  <p>Creamy Pistachio stands out on our shelf because it does something different. Pistachio gourmands are a joy when they're done well, and this one is soft, milky and easy to wear.</p>
 
-  <p>Longevity is solid at 7–9 hours with a close, skin-hugging sillage that draws people in rather than announcing itself across a room. Unisex in character, though it skews slightly feminine. Ideal for cooler months and evening wear.</p>
-ysp_thoughts: >
-  <p>This one genuinely surprised us. Pistachio as a fragrance note sounds like
-  a gimmick until you actually smell it — and then it just makes sense.</p>
-
-  <p>It's warm, it's different, and it has a quality that makes people ask what you're wearing.</p>
-
-  <p>We picked it because it stands out in a lineup without being weird about it. If you're the kind of person who's bored with smelling like everyone else, Creamy Pistachio is a quiet statement that does the job perfectly.</p>
+  <p>Unisex and friendly, it's a great pick for anyone who wants a comforting, dessert-inspired scent with a fresh lift.</p>
 inspired_by_name: Kayali Yum Pistachio Gelato
 inspired_by_note: Same creamy pistachio-gourmand idea at a fraction of the price
   — a looser interpretation rather than a 1:1 match
@@ -70,30 +61,41 @@ accords:
   - fresh
   - fruity
 base_notes: Vanilla, Milk, Musk
+season:
+  - Spring
+  - Summer
+blind_buy_rating: Know Your Notes
 pt:
   inspired_by_note_pt: 'A mesma ideia gourmand de pistácio cremoso por uma fração do preço, mais uma interpretação livre do que uma correspondência exata'
   name_pt: Gulf Orchid Creamy Pistachio Eau de Parfum 100ml
-  description_short_pt: 'Um oriental gourmand divertido da Gulf Orchid, com pistácio quente e um doce cremoso envolvidos em madeiras suaves e almíscar. Único, reconfortante e surpreendentemente viciante.'
-  description_full_pt: |-
-    <p>O Gulf Orchid Creamy Pistachio Eau de Parfum é exatamente aquilo que promete, um perfume rico e inspirado em sobremesas, construído à volta do doce quente e amendoado do pistácio, sobreposto a baunilha cremosa e almíscares suaves.</p>
-    <p>A abertura é convidativa e distinta, e coloca-o desde logo à parte dos florais e dos aquáticos convencionais.</p>
-    <p>À medida que se desenvolve, uma base de sândalo e madeiras quentes acrescenta profundidade e impede-o de cair na pura confeitaria, mantendo-o usável em vez de esmagador. O resultado é um perfume que parece reconfortante e original em igual medida.</p>
-    <p>A duração é sólida, entre 7 e 9 horas, com um rasto próximo e agarrado à pele que atrai as pessoas em vez de se anunciar por toda a sala. É unissexo no carácter, embora penda ligeiramente para o feminino. Ideal para os meses mais frios e para a noite.</p>
-  ysp_thoughts_pt: |-
-    <p>Este surpreendeu-nos genuinamente. O pistácio como nota de perfume soa a truque até se cheirar, e depois passa a fazer todo o sentido.</p>
-    <p>É quente, é diferente, e tem uma qualidade que leva as pessoas a perguntar o que traz.</p>
-    <p>Escolhemo-lo porque se destaca num conjunto sem ser estranho. Se é do tipo de pessoa que está farta de cheirar como toda a gente, o Creamy Pistachio é uma afirmação discreta que faz o trabalho na perfeição.</p>
+  description_short_pt: "Um gourmand de pistácio divertido: bergamota e maçã abrem para néroli, cedro e rosa, com uma base cremosa de baunilha, leite e almíscar."
+  description_full_pt: >-
+    <p>O Creamy Pistachio é um gourmand divertido e reconfortante que sabe a miminho: com notas de frutos secos, leitoso e docemente suave.</p>
+
+    <p>Bergamota, pistácio e maçã abrem com um toque luminoso, verde e a frutos secos. O coração de néroli, cedro e rosa traz um equilíbrio floral e amadeirado delicado, e a base de baunilha, leite e almíscar torna-se cremosa e envolvente. Os acordes são cítricos, amadeirados, de baunilha, empoados e lácteos.</p>
+
+    <p>A projeção é moderada e dura 6-8 horas, uma escolha fácil para o dia na primavera e no verão e uma ótima opção para dias casuais.</p>
+  ysp_thoughts_pt: >-
+    <p>O Creamy Pistachio destaca-se na nossa prateleira porque faz algo diferente. Os gourmands de pistácio são uma delícia quando bem feitos, e este é suave, leitoso e fácil de usar.</p>
+
+    <p>Unissexo e simpático, é uma ótima escolha para quem quer um aroma reconfortante, inspirado em sobremesa, com um toque fresco.</p>
+  best_for_pt: "Dia, Primavera, Verão, Ocasiões casuais"
+  blind_buy_note_pt: "Pistácio, leite e baunilha com um toque suave de madeira. Cremoso, reconfortante e divertido, uma ótima escolha para quem gosta de gourmands de frutos secos."
 es:
   inspired_by_note_es: 'La misma idea gourmand de pistacho cremoso por una fracción del precio, más una interpretación libre que una coincidencia exacta'
   name_es: Gulf Orchid Creamy Pistachio Eau de Parfum 100ml
-  description_short_es: 'Un oriental gourmand desenfadado de Gulf Orchid, con pistacho cálido y un dulzor cremoso envueltos en maderas suaves y almizcle. Único, reconfortante y sorprendentemente adictivo.'
-  description_full_es: |-
-    <p>Gulf Orchid Creamy Pistachio Eau de Parfum es exactamente lo que promete, un perfume rico e inspirado en los postres, construido en torno al dulzor cálido y avellanado del pistacho, superpuesto a vainilla cremosa y almizcles suaves.</p>
-    <p>La salida es invitadora y distintiva, y lo sitúa desde el principio aparte de los florales y los acuáticos convencionales.</p>
-    <p>A medida que se desarrolla, un fondo de sándalo y maderas cálidas añade profundidad y evita que caiga en la pura repostería, manteniéndolo llevable en lugar de abrumador. El resultado es un perfume que resulta reconfortante y original a partes iguales.</p>
-    <p>La duración es sólida, entre 7 y 9 horas, con una estela cercana y pegada a la piel que atrae a la gente en lugar de anunciarse por toda la sala. Es unisex en carácter, aunque se inclina ligeramente hacia lo femenino. Ideal para los meses fríos y para la noche.</p>
-  ysp_thoughts_es: |-
-    <p>Este nos sorprendió de verdad. El pistacho como nota de perfume suena a truco hasta que lo hueles, y entonces pasa a tener todo el sentido.</p>
-    <p>Es cálido, es diferente, y tiene una cualidad que lleva a la gente a preguntar qué llevas.</p>
-    <p>Lo elegimos porque destaca en un conjunto sin resultar raro. Si eres de esas personas que están cansadas de oler como todo el mundo, Creamy Pistachio es una afirmación discreta que hace el trabajo a la perfección.</p>
+  description_short_es: "Un gourmand de pistacho divertido: bergamota y manzana se abren a neroli, cedro y rosa, con un fondo cremoso de vainilla, leche y almizcle."
+  description_full_es: >-
+    <p>Creamy Pistachio es un gourmand divertido y reconfortante que huele a capricho: con notas de frutos secos, lácteo y suavemente dulce.</p>
+
+    <p>Bergamota, pistacho y manzana abren con un toque luminoso, verde y de frutos secos. El corazón de neroli, cedro y rosa aporta un equilibrio floral y amaderado delicado, y el fondo de vainilla, leche y almizcle se vuelve cremoso y envolvente. Los acordes son cítricos, amaderados, de vainilla, empolvados y lácteos.</p>
+
+    <p>La proyección es moderada y dura 6-8 horas, una elección fácil para el día en primavera y verano y una gran opción para días casuales.</p>
+  ysp_thoughts_es: >-
+    <p>Creamy Pistachio destaca en nuestra estantería porque hace algo diferente. Los gourmands de pistacho son una delicia cuando están bien hechos, y este es suave, lácteo y fácil de llevar.</p>
+
+    <p>Unisex y amable, es una gran elección para quien quiere un aroma reconfortante, inspirado en postres, con un toque fresco.</p>
+  best_for_es: "Día, Primavera, Verano, Ocasiones casuales"
+  blind_buy_note_es: "Pistacho, leche y vainilla con un suave toque amaderado. Cremoso, reconfortante y divertido, una gran elección si te gustan los gourmands de frutos secos."
+blind_buy_note: "Pistachio, milk and vanilla with a soft woody touch. Creamy, comforting and fun, a lovely pick for anyone who enjoys nutty gourmands."
 ---

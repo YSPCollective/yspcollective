@@ -16,14 +16,13 @@ featured: false
 published: true
 date_added: 2026-10-16
 fragrance_family: Aromatic Spicy Leather
-best_for: Evening wear, Autumn/Winter, Smart-casual
+best_for: "Evening wear, Autumn/Winter, Smart-casual"
 season:
   - Autumn
   - Winter
   - Spring
 blind_buy_rating: Know Your Notes
-blind_buy_note: Bergamot, cardamom and lavender over leather, tobacco and
-  vetiver. Aromatic, dry and a little smoky.
+blind_buy_note: "Bergamot, cardamom and lavender over leather, tobacco and vetiver. Aromatic, dry and a little smoky, a refined pick for leather and tobacco fans."
 char_sweet: 2
 char_fresh: 3
 char_masculine: 4
@@ -40,62 +39,54 @@ vegan: false
 image_main: /images/uploads/jasoor___2.webp
 gallery:
   - /images/uploads/jasoor.webp
-description_short: >-
-  An aromatic, spicy unisex scent. Bergamot, cardamom and lavender open it, over a dry base of tobacco, leather, vetiver and tonka.
+description_short: "An aromatic spicy leather: bergamot, cardamom and apple open onto lavender and tobacco, resting on leather, vetiver, patchouli and tonka bean."
 description_full: >-
-  <p>Jasoor opens with bergamot, cardamom and a touch of apple, then moves quickly into an aromatic heart of lavender, geranium and tobacco.</p>
+  <p>Jasoor is smart, aromatic and confident, a spicy leather with a fresh, fruity start.</p>
 
-  <p>The base is dry and slightly smoky: patchouli, leather, vetiver and tonka bean to round it off.</p>
+  <p>Bergamot, cardamom and apple open crisp and bright. Lavender, geranium and tobacco shape the heart, and the base of patchouli, leather, vetiver and tonka bean is dry, smooth and slightly smoky.</p>
 
-  <p>It reads as confident and smart, and suits cooler days and evenings, or smart-casual wear when you want to smell put-together.</p>
+  <p>Projection is moderate and longevity runs 6-8 hours, a handsome choice for evenings, cooler months and smart-casual outfits.</p>
 ysp_thoughts: >-
-  <p>Tobacco and leather over lavender is a distinctive combination, and it's exactly why Jasoor earns its place with us. It's dry, aromatic and grown-up, a real step away from the usual sweet fragrances.</p>
+  <p>We stock Jasoor for anyone who likes a polished, grown-up aromatic. The apple and lavender opening is fresh and inviting, and the leather and tobacco base adds real character.</p>
 
-  <p>A smart, confident everyday signature for cooler days and evenings, and a great pick if you like your scents refined rather than sugary.</p>
+  <p>Unisex and versatile, it works from smart-casual days to evenings out.</p>
 amazon_url: ""
 inspired_by_name: Valentino Uomo Born In Roma Coral Fantasy
-inspired_by_note: Same red apple, lavender and tobacco opening, with a drier,
-  more mature feel and strong longevity.
+inspired_by_note: "The same red apple, lavender and tobacco opening as Valentino Uomo Born In Roma Coral Fantasy, with a drier, more mature feel."
 ebay_url: ""
 origin: UAE
 gtin: "6290360591513"
 exclude_from_feed: false
 pt:
   name_pt: Lattafa Jasoor Eau de Parfum 100ml
-  best_for_pt: Noite, Outono/Inverno, Smart-casual
-  blind_buy_note_pt: >-
-    Bergamota, cardamomo e lavanda sobre couro, tabaco e vetiver. Aromático, seco e ligeiramente fumado.
-  inspired_by_note_pt: >-
-    A mesma abertura de maçã vermelha, lavanda e tabaco, com um toque mais seco e maduro e forte longevidade.
-  description_short_pt: >-
-    Um perfume unissexo aromático e especiado. Abre com bergamota, cardamomo e lavanda, sobre uma base seca de tabaco, couro, vetiver e fava tonka.
+  best_for_pt: "Noite, Outono/Inverno, Smart-casual"
+  blind_buy_note_pt: "Bergamota, cardamomo e lavanda sobre couro, tabaco e vetiver. Aromático, seco e ligeiramente fumado, uma escolha refinada para os fãs de couro e tabaco."
+  inspired_by_note_pt: "A mesma abertura de maçã vermelha, lavanda e tabaco do Uomo Born In Roma Coral Fantasy da Valentino, com um toque mais seco e maduro."
+  description_short_pt: "Um couro aromático e especiado: bergamota, cardamomo e maçã abrem para lavanda e tabaco, assentes em couro, vetiver, patchouli e fava-tonka."
   description_full_pt: >-
-    <p>O Jasoor abre com bergamota, cardamomo e um toque de maçã, passando depressa para um coração aromático de lavanda, gerânio e tabaco.</p>
+    <p>O Jasoor é elegante, aromático e confiante, um couro especiado com um início fresco e frutado.</p>
 
-    <p>A base é seca e ligeiramente fumada: patchouli, couro, vetiver e fava tonka para arredondar.</p>
+    <p>Bergamota, cardamomo e maçã abrem nítidos e luminosos. Lavanda, gerânio e tabaco moldam o coração, e a base de patchouli, couro, vetiver e fava-tonka é seca, suave e ligeiramente fumada.</p>
 
-    <p>Transmite confiança e elegância, e fica bem em dias e noites mais frescos, ou em looks smart-casual quando quer cheirar a arranjado.</p>
+    <p>A projeção é moderada e a duração chega às 6-8 horas, uma escolha elegante para noites, meses mais frescos e visuais smart-casual.</p>
   ysp_thoughts_pt: >-
-    <p>Tabaco e couro sobre lavanda é uma combinação distintiva, e é por isso que o Jasoor merece o seu lugar connosco. É seco, aromático e adulto, um verdadeiro afastamento dos perfumes doces habituais.</p>
+    <p>Temos o Jasoor para quem gosta de um aromático requintado e adulto. A abertura de maçã e lavanda é fresca e convidativa, e a base de couro e tabaco acrescenta carácter a sério.</p>
 
-    <p>Uma assinatura de dia a dia elegante e confiante para dias e noites mais frescos, e uma ótima escolha se gosta dos seus perfumes refinados em vez de açucarados.</p>
+    <p>Unissexo e versátil, funciona desde dias smart-casual até noites de saída.</p>
 es:
   name_es: Lattafa Jasoor Eau de Parfum 100ml
-  best_for_es: Noche, Otoño/Invierno, Smart-casual
-  blind_buy_note_es: >-
-    Bergamota, cardamomo y lavanda sobre cuero, tabaco y vetiver. Aromático, seco y ligeramente ahumado.
-  inspired_by_note_es: >-
-    La misma salida de manzana roja, lavanda y tabaco, con un aire más seco y maduro y gran duración.
-  description_short_es: >-
-    Un perfume unisex aromático y especiado. Abre con bergamota, cardamomo y lavanda, sobre un fondo seco de tabaco, cuero, vetiver y haba tonka.
+  best_for_es: "Noche, Otoño/Invierno, Smart-casual"
+  blind_buy_note_es: "Bergamota, cardamomo y lavanda sobre cuero, tabaco y vetiver. Aromático, seco y ligeramente ahumado, una elección refinada para los fans del cuero y el tabaco."
+  inspired_by_note_es: "La misma salida de manzana roja, lavanda y tabaco que Uomo Born In Roma Coral Fantasy de Valentino, con un aire más seco y maduro."
+  description_short_es: "Un cuero aromático y especiado: bergamota, cardamomo y manzana se abren a lavanda y tabaco, sobre cuero, vetiver, pachulí y haba tonka."
   description_full_es: >-
-    <p>Jasoor abre con bergamota, cardamomo y un toque de manzana, y pasa enseguida a un corazón aromático de lavanda, geranio y tabaco.</p>
+    <p>Jasoor es elegante, aromático y seguro de sí mismo, un cuero especiado con un inicio fresco y frutal.</p>
 
-    <p>El fondo es seco y ligeramente ahumado: pachulí, cuero, vetiver y haba tonka para redondear.</p>
+    <p>Bergamota, cardamomo y manzana abren nítidos y luminosos. Lavanda, geranio y tabaco dan forma al corazón, y el fondo de pachulí, cuero, vetiver y haba tonka es seco, suave y ligeramente ahumado.</p>
 
-    <p>Transmite seguridad y elegancia, y encaja en días y noches más frescos, o en looks smart-casual cuando quieres oler a cuidado.</p>
+    <p>La proyección es moderada y la duración llega a las 6-8 horas, una elección con estilo para noches, meses más frescos y looks smart-casual.</p>
   ysp_thoughts_es: >-
-    <p>Tabaco y cuero sobre lavanda es una combinación distintiva, y por eso Jasoor se gana su sitio con nosotros. Es seco, aromático y adulto, un verdadero paso aparte de los perfumes dulces habituales.</p>
+    <p>Tenemos Jasoor para quien disfruta de un aromático pulido y adulto. La salida de manzana y lavanda es fresca y acogedora, y el fondo de cuero y tabaco aporta carácter de verdad.</p>
 
-    <p>Una firma de día a día elegante y segura para días y noches más frescos, y una gran elección si te gustan tus perfumes refinados en lugar de azucarados.</p>
+    <p>Unisex y versátil, funciona desde días smart-casual hasta noches de salida.</p>
 ---

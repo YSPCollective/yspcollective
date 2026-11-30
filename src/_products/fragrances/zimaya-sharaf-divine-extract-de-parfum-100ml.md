@@ -14,13 +14,13 @@ featured: false
 published: true
 date_added: 2026-05-30
 fragrance_family: Floral Woody Oriental Spicy
-best_for: Evening wear, date night, cooler seasons, formal occasions
+best_for: "Evening wear, Date night, Autumn/Winter, Formal occasions"
 season:
   - Spring
   - Autumn
   - Winter
 blind_buy_rating: Know Your Notes
-blind_buy_note: 'Raspberry liqueur and cinnamon melting into caramel-baked apple, cognac and vanilla. A proper dessert scent, so buy confidently if that is what you are after.'
+blind_buy_note: "Raspberry liqueur and cinnamon melting into caramel-baked apple, cognac and vanilla. A proper dessert scent, perfect for gourmand lovers."
 char_sweet: 4
 char_fresh: 2
 char_masculine: 3
@@ -42,58 +42,51 @@ gallery:
   - /images/uploads/sharaf-divine-br.png
   - /images/uploads/sharaf_divine_1.jpeg
   - /images/uploads/sharaf_divine-1.png
-description_short: A gourmand oriental that opens with playful raspberry and
-  spice before revealing a warm, cognac-laced heart. Sharaf Divine is Zimaya's
-  most indulgent release yet.
-description_full: >
-  <p>Zimaya Sharaf Divine Extrait de Parfum opens with a vibrant burst of
-  raspberry, cinnamon, and bergamot — bright, spiced, and immediately
-  compelling.</p>
+description_short: "A rich dessert gourmand: raspberry, cinnamon and bergamot open onto baked apple, caramel and rose, resting on cognac, vanilla, amber and tonka bean."
+description_full: >-
+  <p>Sharaf Divine is rich, boozy and irresistibly sweet, a dessert-style gourmand with a spiced, fruity glow.</p>
 
-  <p>The heart deepens into caramel, apple, and rose, adding a rich sweetness that feels luxurious rather than cloying. The base is where it earns its name — cognac, tonka bean, vanilla, amber, and moss create a warm, smooth, almost boozy dry-down that lingers long after the opening has faded.</p>
+  <p>Raspberry, cinnamon and bergamot open warm and bright. Apple, caramel and rose melt into a luscious heart, and the base of cognac, vanilla, amber, tonka bean and moss is deep, smooth and long-lasting.</p>
 
-  <p>The extrait concentration gives everything exceptional weight and longevity. Projection is bold without being overpowering.</p>
+  <p>Projection is strong and longevity runs 8-10 hours, made for evenings, date nights and cooler months.</p>
+ysp_thoughts: >-
+  <p>We stock Sharaf Divine for anyone who loves a decadent, spirited gourmand. The cognac and caramel-baked apple feel indulgent, with the cinnamon and raspberry adding a gorgeous spark.</p>
 
-  <p>In the world of fragrance, this sits firmly in the Angel's Share family — if Kilian's iconic cognac-and-vanilla accord appeals to you, Divine delivers that same sophistication at a fraction of the price.</p>
-ysp_thoughts: >
-  <p>This is the one that surprises people. Raspberry and cognac sounds like a
-  cocktail — and in the best possible way, it is.</p>
-
-  <p>Zimaya consistently punches above its price point and Divine is no exception.</p>
-
-  <p>We chose it because it fills a specific gap: the special occasion gourmand that feels genuinely luxurious without costing €280.</p>
-
-  <p>It's the Angel's Share conversation starter, at a price that makes sense.</p>
+  <p>It's an extrait with real presence, a lovely pick for special evenings.</p>
 inspired_by_name: Angels' Share Paradis by Kilian
-inspired_by_note: ""
+inspired_by_note: "The same cognac, cinnamon and baked-apple gourmand character as Kilian Angels' Share Paradis."
 gtin: "6290171077213"
 exclude_from_feed: false
 pt:
-  blind_buy_note_pt: 'Licor de framboesa e canela a derreter em maçã assada com caramelo, conhaque e baunilha. Um perfume de sobremesa a sério, por isso compre com confiança se é isso que procura.'
+  blind_buy_note_pt: "Licor de framboesa e canela que se fundem em maçã assada com caramelo, conhaque e baunilha. Um verdadeiro aroma de sobremesa, perfeito para os amantes de gourmands."
   name_pt: Zimaya Sharaf Divine Extrait de Parfum 100ml
-  description_short_pt: Um oriental gourmand que abre com framboesa divertida e especiarias antes de revelar um coração quente com conhaque. O Sharaf Divine é o lançamento mais indulgente da Zimaya até hoje.
-  description_full_pt: |-
-    <p>O Zimaya Sharaf Divine Extrait de Parfum abre com uma explosão vibrante de framboesa, canela e bergamota, luminosa, especiada e cativante desde o primeiro instante.</p>
-    <p>O coração aprofunda-se em caramelo, maçã e rosa, acrescentando um doce rico que parece luxuoso em vez de enjoativo. É na base que faz jus ao nome: conhaque, fava tonka, baunilha, âmbar e musgo criam uma secagem quente, suave e quase alcoólica, que permanece muito depois de a abertura se ter desvanecido.</p>
-    <p>A concentração extrait dá a tudo um peso e uma duração excecionais. A projeção é ousada sem ser esmagadora.</p>
-    <p>No mundo da perfumaria, isto fica firmemente na família do Angels' Share. Se o icónico acorde de conhaque e baunilha da Kilian lhe agrada, o Divine entrega a mesma sofisticação por uma fração do preço.</p>
-  ysp_thoughts_pt: |-
-    <p>Este é o que surpreende as pessoas. Framboesa e conhaque soa a cocktail, e, no melhor sentido possível, é isso mesmo.</p>
-    <p>A Zimaya joga sistematicamente acima do seu patamar de preço, e o Divine não é exceção.</p>
-    <p>Escolhemo-lo porque preenche uma lacuna específica: o gourmand de ocasião especial que parece genuinamente luxuoso sem custar 280 €.</p>
-    <p>É o ponto de partida da conversa sobre o Angels' Share, a um preço que faz sentido.</p>
+  description_short_pt: "Um gourmand de sobremesa rico: framboesa, canela e bergamota abrem para maçã assada, caramelo e rosa, assentes em conhaque, baunilha, âmbar e fava-tonka."
+  description_full_pt: >-
+    <p>O Sharaf Divine é rico, licoroso e irresistivelmente doce, um gourmand ao estilo de sobremesa com um brilho especiado e frutado.</p>
+
+    <p>Framboesa, canela e bergamota abrem quentes e luminosas. Maçã, caramelo e rosa fundem-se num coração delicioso, e a base de conhaque, baunilha, âmbar, fava-tonka e musgo é profunda, suave e duradoura.</p>
+
+    <p>A projeção é forte e a duração chega às 8-10 horas, feito para noites, jantares a dois e meses mais frescos.</p>
+  ysp_thoughts_pt: >-
+    <p>Temos o Sharaf Divine para quem adora um gourmand decadente e cheio de espírito. O conhaque e a maçã assada com caramelo são indulgentes, com a canela e a framboesa a dar uma faísca deslumbrante.</p>
+
+    <p>É um extrato com verdadeira presença, uma escolha encantadora para noites especiais.</p>
+  best_for_pt: "Noite, Encontros, Outono/Inverno, Ocasiões formais"
+  inspired_by_note_pt: "O mesmo carácter gourmand de conhaque, canela e maçã assada do Angels' Share Paradis da Kilian."
 es:
-  blind_buy_note_es: 'Licor de frambuesa y canela fundiéndose en manzana asada con caramelo, coñac y vainilla. Un perfume de postre de verdad, así que cómpralo con confianza si es lo que buscas.'
+  blind_buy_note_es: "Licor de frambuesa y canela que se funden en manzana asada con caramelo, coñac y vainilla. Un auténtico aroma de postre, perfecto para los amantes de los gourmands."
   name_es: Zimaya Sharaf Divine Extrait de Parfum 100ml
-  description_short_es: Un oriental gourmand que abre con frambuesa desenfadada y especias antes de revelar un corazón cálido con coñac. Sharaf Divine es el lanzamiento más goloso de Zimaya hasta la fecha.
-  description_full_es: |-
-    <p>Zimaya Sharaf Divine Extrait de Parfum abre con una explosión vibrante de frambuesa, canela y bergamota, luminosa, especiada y cautivadora desde el primer instante.</p>
-    <p>El corazón se profundiza en caramelo, manzana y rosa, añadiendo un dulzor rico que resulta lujoso en lugar de empalagoso. Es en el fondo donde hace honor a su nombre: coñac, haba tonka, vainilla, ámbar y musgo crean una bajada cálida, suave y casi licorosa, que permanece mucho después de que la salida se haya desvanecido.</p>
-    <p>La concentración extrait da a todo un peso y una duración excepcionales. La proyección es atrevida sin resultar abrumadora.</p>
-    <p>En el mundo de la perfumería, esto se sitúa firmemente en la familia de Angels' Share. Si el icónico acorde de coñac y vainilla de Kilian te atrae, Divine entrega esa misma sofisticación por una fracción del precio.</p>
-  ysp_thoughts_es: |-
-    <p>Este es el que sorprende a la gente. Frambuesa y coñac suena a cóctel, y, en el mejor sentido posible, lo es.</p>
-    <p>Zimaya juega sistemáticamente por encima de su rango de precio, y Divine no es la excepción.</p>
-    <p>Lo elegimos porque llena un hueco concreto: el gourmand de ocasión especial que se siente genuinamente lujoso sin costar 280 €.</p>
-    <p>Es el punto de partida de la conversación sobre Angels' Share, a un precio que tiene sentido.</p>
+  description_short_es: "Un gourmand de postre rico: frambuesa, canela y bergamota se abren a manzana asada, caramelo y rosa, sobre coñac, vainilla, ámbar y haba tonka."
+  description_full_es: >-
+    <p>Sharaf Divine es rico, licoroso e irresistiblemente dulce, un gourmand al estilo de postre con un brillo especiado y frutal.</p>
+
+    <p>Frambuesa, canela y bergamota abren cálidas y luminosas. Manzana, caramelo y rosa se funden en un corazón delicioso, y el fondo de coñac, vainilla, ámbar, haba tonka y musgo es profundo, suave y duradero.</p>
+
+    <p>La proyección es fuerte y la duración llega a las 8-10 horas, hecho para noches, citas y meses más frescos.</p>
+  ysp_thoughts_es: >-
+    <p>Tenemos Sharaf Divine para quien ama un gourmand decadente y con carácter. El coñac y la manzana asada con caramelo son indulgentes, con la canela y la frambuesa dando una chispa preciosa.</p>
+
+    <p>Es un extracto con verdadera presencia, una elección encantadora para noches especiales.</p>
+  best_for_es: "Noche, Citas, Otoño/Invierno, Ocasiones formales"
+  inspired_by_note_es: "El mismo carácter gourmand de coñac, canela y manzana asada que Angels' Share Paradis de Kilian."
 ---

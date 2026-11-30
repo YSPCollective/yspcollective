@@ -11,25 +11,28 @@ stock_status: sold_out
 featured: false
 published: true
 fragrance_family: "Fresh Aquatic "
-top_notes: Litchi, Pear, Beramot, Pistachio
+top_notes: Litchi, Pear, Bergamot, Pistachio
 heart_notes: Rose, Incense
 longevity: 8-10 hours
 projection: Moderate - Strong
-best_for: Daytime wear, spring/summer, casual occasions, office
+best_for: "Daytime, Spring/Summer, Casual, Office"
 origin: UAE
 launched: "2025"
 vegan: false
 image_main: /images/uploads/rasasi-hawas-eclat-1.webp
-description_short: A lighter, brighter interpretation of the beloved Hawas line. Hawas Eclat brings a sparkling, citrus-led freshness that's effortlessly wearable and built for warmer days.
-description_full: |
-  <p>Rasasi Hawas Eclat is the most luminous expression in the Hawas family — a fresh, citrus-forward fragrance that opens with a burst of bergamot and sparkling top notes before settling into a clean floral heart with subtle aquatic undertones.</p>
-  <p>The base brings a light warmth of woods and soft musk, keeping it grounded without losing its airy character.</p>
-  <p>As the most approachable entry point in the Hawas range, Eclat is designed for everyday wear — office, casual outings, warm weather. Longevity sits at a solid 6–8 hours with moderate projection, making it the kind of fragrance you can apply and forget about in the best possible way. A confident, clean, masculine, with broad appeal.</p>
-ysp_thoughts: |
-  <p>Not every fragrance needs to be a statement. Hawas Eclat is the one you reach for on a warm morning when you just want to smell good without thinking too hard about it.</p>
-  <p>We like it because it's genuinely easy to wear — clean, bright, never overdone. It reminded us that sometimes the most useful fragrance in your collection is the one that just works, every time, without asking anything of you.</p>
+description_short: "A fresh, juicy floral aquatic: litchi, pear and bergamot open onto rose and incense, resting on vanilla, musk and amber."
+description_full: >-
+  <p>Hawas Eclat is fresh, elegant and effortlessly pretty, a juicy fruity floral with a soft aquatic feel.</p>
+
+  <p>Litchi, pear, bergamot and pistachio open bright and juicy. Rose and incense form a refined heart, and the base of vanilla, musk, amber and woody notes is smooth and gently warm.</p>
+
+  <p>Projection is moderate to strong and longevity runs 8-10 hours, a lovely choice for daytime, the office and warm spring and summer days.</p>
+ysp_thoughts: >-
+  <p>We stock Hawas Eclat for anyone who loves a fresh, graceful rose and lychee fragrance. The pear and litchi are juicy, and the incense adds a touch of elegance.</p>
+
+  <p>It's an easy, polished everyday scent that suits the office as much as a weekend out.</p>
 inspired_by_name: Delina da Parfums de Marly
-inspired_by_note: The lychee-rose DNA is classic Delina territory
+inspired_by_note: "The same lychee-rose DNA as Parfums de Marly Delina."
 gtin: "614514339206"
 exclude_from_feed: false
 accords:
@@ -49,26 +52,41 @@ char_fresh: 4
 char_masculine: 1
 char_unique: 3
 char_versatile: 4
+season:
+  - Spring
+  - Summer
+blind_buy_rating: Universal Crowd-Pleaser
 pt:
-  inspired_by_note_pt: O ADN de lichia e rosa é território clássico do Delina
+  inspired_by_note_pt: "O mesmo ADN de lichia e rosa do Delina da Parfums de Marly."
   name_pt: Rasasi Hawas Eclat 100ml
-  description_short_pt: 'Uma interpretação mais leve e mais luminosa da adorada linha Hawas. O Hawas Eclat traz uma frescura efervescente e conduzida pelos cítricos, fácil de usar e feita para os dias mais quentes.'
-  description_full_pt: |-
-    <p>O Rasasi Hawas Eclat é a expressão mais luminosa da família Hawas, um perfume fresco e centrado nos cítricos que abre com uma explosão de bergamota e notas de topo efervescentes, antes de assentar num coração floral limpo com subtons aquáticos subtis.</p>
-    <p>A base traz um calor leve de madeiras e almíscar suave, que o mantém ancorado sem perder o seu carácter arejado.</p>
-    <p>Sendo o ponto de entrada mais acessível da gama Hawas, o Eclat foi pensado para o uso diário, no escritório, em saídas informais e no tempo quente. A duração fica numas sólidas 6 a 8 horas com projeção moderada, o que faz dele o tipo de perfume que se aplica e se esquece, no melhor sentido possível. Um masculino confiante e limpo, de apelo alargado.</p>
-  ysp_thoughts_pt: |-
-    <p>Nem todos os perfumes precisam de ser uma afirmação. O Hawas Eclat é aquele a que se recorre numa manhã quente, quando só se quer cheirar bem sem pensar muito no assunto.</p>
-    <p>Gostamos dele porque é genuinamente fácil de usar, limpo, luminoso e nunca exagerado. Lembrou-nos que às vezes o perfume mais útil da coleção é aquele que simplesmente funciona, sempre, sem nos pedir nada.</p>
+  description_short_pt: "Um floral aquático fresco e sumarento: lichia, pera e bergamota abrem para rosa e incenso, assentes em baunilha, almíscar e âmbar."
+  description_full_pt: >-
+    <p>O Hawas Eclat é fresco, elegante e naturalmente bonito, um floral frutado e sumarento com um toque aquático suave.</p>
+
+    <p>Lichia, pera, bergamota e pistácio abrem luminosos e sumarentos. Rosa e incenso formam um coração refinado, e a base de baunilha, almíscar, âmbar e notas amadeiradas é suave e levemente quente.</p>
+
+    <p>A projeção é moderada a forte e a duração chega às 8-10 horas, uma escolha encantadora para o dia, o escritório e dias quentes de primavera e verão.</p>
+  ysp_thoughts_pt: >-
+    <p>Temos o Hawas Eclat para quem adora uma fragrância fresca e graciosa de rosa e lichia. A pera e a lichia são sumarentas, e o incenso acrescenta um toque de elegância.</p>
+
+    <p>É um perfume fácil e polido para o dia a dia, que serve tanto para o escritório como para um fim de semana de saída.</p>
+  best_for_pt: "Dia, Primavera/Verão, Casual, Escritório"
+  blind_buy_note_pt: "Lichia, pera e bergamota sobre rosa, incenso e baunilha. Fresco, sumarento e elegante, fácil de usar e fácil de adorar."
 es:
-  inspired_by_note_es: El ADN de lichi y rosa es territorio clásico de Delina
+  inspired_by_note_es: "El mismo ADN de lichi y rosa que Delina de Parfums de Marly."
   name_es: Rasasi Hawas Eclat 100ml
-  description_short_es: 'Una interpretación más ligera y más luminosa de la querida línea Hawas. Hawas Eclat trae un frescor chispeante y guiado por los cítricos, fácil de llevar y hecho para los días cálidos.'
-  description_full_es: |-
-    <p>Rasasi Hawas Eclat es la expresión más luminosa de la familia Hawas, un perfume fresco y centrado en los cítricos que abre con una explosión de bergamota y notas de salida chispeantes, antes de asentarse en un corazón floral limpio con matices acuáticos sutiles.</p>
-    <p>El fondo trae una calidez ligera de maderas y almizcle suave, que lo mantiene anclado sin perder su carácter aireado.</p>
-    <p>Al ser el punto de entrada más accesible de la gama Hawas, Eclat está pensado para el uso diario, en la oficina, en salidas informales y en tiempo cálido. La duración queda en unas sólidas 6 a 8 horas con proyección moderada, lo que lo convierte en el tipo de perfume que te pones y olvidas, en el mejor sentido posible. Un masculino seguro y limpio, de atractivo amplio.</p>
-  ysp_thoughts_es: |-
-    <p>No todos los perfumes tienen que ser una afirmación. Hawas Eclat es al que recurres una mañana cálida, cuando solo quieres oler bien sin pensarlo demasiado.</p>
-    <p>Nos gusta porque es genuinamente fácil de llevar, limpio, luminoso y nunca exagerado. Nos recordó que a veces el perfume más útil de la colección es el que sencillamente funciona, siempre, sin pedirte nada.</p>
+  description_short_es: "Un floral acuático fresco y jugoso: lichi, pera y bergamota se abren a rosa e incienso, sobre vainilla, almizcle y ámbar."
+  description_full_es: >-
+    <p>Hawas Eclat es fresco, elegante y bonito sin esfuerzo, un floral frutal y jugoso con un toque acuático suave.</p>
+
+    <p>Lichi, pera, bergamota y pistacho abren luminosos y jugosos. Rosa e incienso forman un corazón refinado, y el fondo de vainilla, almizcle, ámbar y notas amaderadas es suave y ligeramente cálido.</p>
+
+    <p>La proyección es de moderada a fuerte y la duración llega a las 8-10 horas, una elección encantadora para el día, la oficina y días cálidos de primavera y verano.</p>
+  ysp_thoughts_es: >-
+    <p>Tenemos Hawas Eclat para quien ama una fragancia fresca y elegante de rosa y lichi. La pera y el lichi son jugosos, y el incienso añade un toque de elegancia.</p>
+
+    <p>Es un perfume fácil y pulido para el día a día, que sirve tanto para la oficina como para una salida de fin de semana.</p>
+  best_for_es: "Día, Primavera/Verano, Casual, Oficina"
+  blind_buy_note_es: "Lichi, pera y bergamota sobre rosa, incienso y vainilla. Fresco, jugoso y elegante, fácil de llevar y fácil de querer."
+blind_buy_note: "Litchi, pear and bergamot over rose, incense and vanilla. Fresh, juicy and elegant, easy to wear and easy to love."
 ---

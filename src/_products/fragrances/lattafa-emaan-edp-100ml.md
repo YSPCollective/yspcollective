@@ -16,14 +16,13 @@ featured: false
 published: true
 date_added: 2026-10-16
 fragrance_family: Floral Chypre
-best_for: Evening wear, Autumn/Winter, Special occasions
+best_for: "Evening wear, Autumn/Winter, Special occasions"
 season:
   - Autumn
   - Winter
   - Spring
 blind_buy_rating: Know Your Notes
-blind_buy_note: Bergamot and blackcurrant over tuberose, patchouli and vanilla.
-  A floral chypre with a creamy white floral heart.
+blind_buy_note: "Bergamot and blackcurrant over tuberose, patchouli and vanilla. A graceful floral chypre with a creamy white floral heart, lovely for anyone who enjoys elegant florals."
 char_sweet: 3
 char_fresh: 3
 char_masculine: 2
@@ -40,18 +39,17 @@ vegan: false
 image_main: /images/uploads/emaan__2.webp
 gallery:
   - /images/uploads/emaan___250325.webp
-description_short: >-
-  A polished floral chypre. Bergamot, blackcurrant and orange blossom open it, then a creamy jasmine and tuberose heart over patchouli, vanilla and cedarwood.
+description_short: "An elegant floral chypre: bergamot, blackcurrant and orange blossom open onto jasmine, marigold and tuberose, resting on patchouli, vanilla, white musk and cedarwood."
 description_full: >-
-  <p>Emaan opens bright and polished, with bergamot, blackcurrant and orange blossom, fresh and fruity before the florals step in.</p>
+  <p>Emaan is elegant, creamy and polished, a floral chypre built around a luminous white floral heart.</p>
 
-  <p>The heart is a rich white floral blend of jasmine, marigold and tuberose. Underneath, a base of patchouli, vanilla, white musk and cedarwood adds a creamy warmth.</p>
+  <p>Bergamot, blackcurrant and orange blossom open bright and juicy. The heart of jasmine, marigold and tuberose is rich and creamy, and the base of patchouli, vanilla, white musk and cedarwood adds a soft, woody-musky warmth.</p>
 
-  <p>It has a refined, slightly classic feel, with enough warmth to carry it into cooler weather and evenings.</p>
+  <p>Projection is moderate and longevity runs 6-8 hours, a graceful choice for evenings, special occasions and the cooler months.</p>
 ysp_thoughts: >-
-  <p>Tuberose is the star here, so this is one for anyone who already loves a white floral. It's elegant and creamy without being heavy.</p>
+  <p>Emaan is a lovely pick for anyone who enjoys elegant white florals with a touch of fruit. The blackcurrant-and-orange-blossom opening is bright, and the tuberose heart is creamy and refined.</p>
 
-  <p>If that sounds like you, we think it's a lovely, good-value pick, especially for evenings and special occasions.</p>
+  <p>The vanilla-musk base keeps it soft and wearable, a polished option for special occasions.</p>
 amazon_url: ""
 inspired_by_name: Giorgio Armani My Way
 inspired_by_note: Same bright bergamot and orange blossom opening over a soft
@@ -62,40 +60,36 @@ gtin: "6291108738498"
 exclude_from_feed: true
 pt:
   name_pt: Lattafa Emaan Eau de Parfum 100ml
-  best_for_pt: Noite, Outono/Inverno, Ocasiões especiais
-  blind_buy_note_pt: >-
-    Bergamota e groselha negra sobre tuberosa, patchouli e baunilha. Um chipre floral com um coração cremoso de flores brancas.
+  best_for_pt: "Noite, Outono/Inverno, Ocasiões especiais"
+  blind_buy_note_pt: "Bergamota e groselha negra sobre tuberosa, patchouli e baunilha. Um floral chipre gracioso com um coração cremoso de flores brancas, ótimo para quem gosta de florais elegantes."
   inspired_by_note_pt: >-
     A mesma abertura luminosa de bergamota e flor de laranjeira sobre um floral branco suave e uma base de baunilha almiscarada.
-  description_short_pt: >-
-    Um chipre floral polido. Abre com bergamota, groselha negra e flor de laranjeira, seguido de um coração cremoso de jasmim e tuberosa sobre patchouli, baunilha e cedro.
+  description_short_pt: "Um floral chipre elegante: bergamota, groselha negra e flor de laranjeira abrem para jasmim, tagete e tuberosa, assentes em patchouli, baunilha, almíscar branco e cedro."
   description_full_pt: >-
-    <p>O Emaan abre luminoso e polido, com bergamota, groselha negra e flor de laranjeira, fresco e frutado antes de os florais entrarem em cena.</p>
+    <p>O Emaan é elegante, cremoso e cuidado, um floral chipre construído em torno de um luminoso coração de flores brancas.</p>
 
-    <p>O coração é uma mistura rica de flores brancas: jasmim, calêndula e tuberosa. Por baixo, uma base de patchouli, baunilha, almíscar branco e cedro acrescenta uma calidez cremosa.</p>
+    <p>Bergamota, groselha negra e flor de laranjeira abrem luminosas e suculentas. O coração de jasmim, tagete e tuberosa é rico e cremoso, e a base de patchouli, baunilha, almíscar branco e cedro acrescenta um calor suave, amadeirado e almiscarado.</p>
 
-    <p>Tem um toque refinado e ligeiramente clássico, com calor suficiente para o levar para o tempo mais fresco e para as noites.</p>
+    <p>A projeção é moderada e a duração chega às 6-8 horas, uma escolha graciosa para noites, ocasiões especiais e meses mais frescos.</p>
   ysp_thoughts_pt: >-
-    <p>A tuberosa é a estrela aqui, por isso este é para quem já adora um floral branco. É elegante e cremoso sem ser pesado.</p>
+    <p>O Emaan é uma ótima escolha para quem gosta de flores brancas elegantes com um toque de fruta. A abertura de groselha negra e flor de laranjeira é luminosa, e o coração de tuberosa é cremoso e refinado.</p>
 
-    <p>Se se reconhece, achamos que é uma escolha adorável e de bom valor, sobretudo para noites e ocasiões especiais.</p>
+    <p>A base de baunilha e almíscar mantém-no suave e fácil de usar, uma opção cuidada para ocasiões especiais.</p>
 es:
   name_es: Lattafa Emaan Eau de Parfum 100ml
-  best_for_es: Noche, Otoño/Invierno, Ocasiones especiales
-  blind_buy_note_es: >-
-    Bergamota y casis sobre nardo, pachulí y vainilla. Un chipre floral con un corazón cremoso de flores blancas.
+  best_for_es: "Noche, Otoño/Invierno, Ocasiones especiales"
+  blind_buy_note_es: "Bergamota y grosella negra sobre nardo, pachulí y vainilla. Un chipre floral elegante con un corazón cremoso de flores blancas, ideal si disfrutas de los florales elegantes."
   inspired_by_note_es: >-
     La misma salida luminosa de bergamota y azahar sobre un floral blanco suave y un fondo de vainilla almizclada.
-  description_short_es: >-
-    Un chipre floral pulido. Abre con bergamota, casis y azahar, seguido de un corazón cremoso de jazmín y nardo sobre pachulí, vainilla y cedro.
+  description_short_es: "Un chipre floral elegante: bergamota, grosella negra y azahar se abren a jazmín, tagetes y nardo, sobre pachulí, vainilla, almizcle blanco y cedro."
   description_full_es: >-
-    <p>Emaan abre luminoso y pulido, con bergamota, casis y azahar, fresco y afrutado antes de que entren los florales.</p>
+    <p>Emaan es elegante, cremoso y cuidado, un chipre floral construido en torno a un luminoso corazón de flores blancas.</p>
 
-    <p>El corazón es una mezcla rica de flores blancas: jazmín, caléndula y nardo. Debajo, un fondo de pachulí, vainilla, almizcle blanco y cedro aporta una calidez cremosa.</p>
+    <p>Bergamota, grosella negra y azahar abren luminosas y jugosas. El corazón de jazmín, tagetes y nardo es rico y cremoso, y el fondo de pachulí, vainilla, almizcle blanco y cedro añade una calidez suave, amaderada y almizclada.</p>
 
-    <p>Tiene un aire refinado y ligeramente clásico, con calidez suficiente para llevarlo en tiempo más fresco y por la noche.</p>
+    <p>La proyección es moderada y la duración llega a las 6-8 horas, una elección elegante para noches, ocasiones especiales y los meses más frescos.</p>
   ysp_thoughts_es: >-
-    <p>El nardo es la estrella aquí, así que este es para quien ya adora una flor blanca. Es elegante y cremoso sin resultar pesado.</p>
+    <p>Emaan es una gran elección para quien disfruta de las flores blancas elegantes con un toque de fruta. La salida de grosella negra y azahar es luminosa, y el corazón de nardo es cremoso y refinado.</p>
 
-    <p>Si te suena a ti, creemos que es una elección preciosa y de buen valor, sobre todo para la noche y ocasiones especiales.</p>
+    <p>El fondo de vainilla y almizcle lo mantiene suave y fácil de llevar, una opción cuidada para ocasiones especiales.</p>
 ---

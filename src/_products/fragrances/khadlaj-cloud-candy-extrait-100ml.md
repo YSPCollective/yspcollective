@@ -16,12 +16,12 @@ featured: true
 published: true
 date_added: 2026-08-07
 fragrance_family: Sweet Gourmand Fruity
-best_for: Everyday wear, Autumn/Winter, Younger/playful tastes
+best_for: "Everyday wear, Autumn, Winter, Playful style"
 season:
   - Autumn
   - Winter
 blind_buy_rating: Know Your Notes
-blind_buy_note: 'Marshmallow, whipped cream and strawberry, and very sweet indeed. A safe buy if you love dessert scents, too much if you don''t.'
+blind_buy_note: "Marshmallow, whipped cream and strawberry in a sweet, fluffy cloud. A lovely pick if you love dessert scents."
 char_sweet: 5
 char_fresh: 2
 char_masculine: 1
@@ -38,50 +38,54 @@ vegan: false
 image_main: /images/uploads/khadlaj-cloud-candy-extrait-100ml-main.jpg
 gallery:
   - /images/uploads/cloud-candy___2.webp
-description_short: A creamy, candy-sweet gourmand — strawberry, green tangerine
-  and freesia opening into a marshmallow-coconut-whipped cream heart, finished
-  with white musk, vanilla and raspberry. Sweet, fun and instantly recognisable.
-description_full: |-
-  <p>Cloud Candy opens like a strawberry milk with a fizz of green tangerine and a soft floral edge from freesia. Within minutes it develops into the fragrance's signature accord: a fluffy, marshmallow-coconut-whipped cream blend that smells genuinely edible without tipping into artificial or cloying territory.</p>
+description_short: "A creamy, candy-sweet gourmand: strawberry, green tangerine and freesia open onto a marshmallow, coconut and whipped cream heart, finished with white musk, vanilla and raspberry."
+description_full: >-
+  <p>Cloud Candy is playful, fluffy and delightfully sweet, a dessert-style gourmand that feels like a treat.</p>
 
-  <p>The base rounds things out with white musk, vanilla, sugar and raspberry, with ambroxan adding just enough depth to stop it feeling flat. It's a fun, unapologetically sweet fragrance, and the opening reminds us of a Campino strawberry cream sweet.</p>
-ysp_thoughts: |-
-  <p>This is squarely in the sweet-gourmand lane that's exploded in popularity over the last couple of years, and the closest comparison is Dolce & Gabbana's Devotion: the same creamy, strawberry-musk signature, at a completely different price point.</p>
+  <p>Strawberry, green tangerine and freesia open fresh and fruity. The heart is pure indulgence: marshmallow, coconut and whipped cream. The base of white musk, vanilla, sugar, raspberry and ambroxan keeps it soft, sugary and smooth.</p>
 
-  <p>It's a crowd-pleaser rather than a sophisticated statement piece, and that's exactly the gap it fills well.</p>
+  <p>Projection is moderate to strong and longevity runs 6-8 hours, a fun everyday choice for autumn and winter.</p>
+ysp_thoughts: >-
+  <p>Cloud Candy is made for anyone who loves dessert fragrances. The strawberry-and-marshmallow combination is sweet, creamy and instantly recognisable.</p>
+
+  <p>The white musk and ambroxan keep the dry-down soft and airy, so it feels cheerful and light on the skin.</p>
 amazon_url: ""
-inspired_by_name: " Kayali Yum Boujee Marshmallow | 81"
-inspired_by_note: A sophisticated alternative to Kayali Yum Boujee Marshmallow |
-  81, Khadlaj Cloud Candy envelops the skin in an exquisite blend of fluffy pink
-  marshmallow, sun-ripened strawberry, and whipped vanilla cream.
+inspired_by_name: "Kayali Yum Boujee Marshmallow 81"
+inspired_by_note: "A sweet marshmallow, strawberry and vanilla cream in the same spirit as Kayali Yum Boujee Marshmallow 81."
 ebay_url: ""
 origin: UAE
 gtin: "6291107979557"
 exclude_from_feed: false
 pt:
-  blind_buy_note_pt: 'Marshmallow, chantilly e morango, e muito doce mesmo. Compra segura se adora perfumes de sobremesa, demasiado se não adora.'
-  inspired_by_note_pt: 'Uma alternativa sofisticada ao Kayali Yum Boujee Marshmallow 81, o Khadlaj Cloud Candy envolve a pele numa mistura requintada de marshmallow rosa fofo, morango maduro ao sol e creme de baunilha batido.'
+  blind_buy_note_pt: "Marshmallow, chantilly e morango numa nuvem doce e fofa. Uma ótima escolha se adora perfumes de sobremesa."
+  inspired_by_note_pt: "Um creme doce de marshmallow, morango e baunilha, no mesmo espírito do Kayali Yum Boujee Marshmallow 81."
   name_pt: Khadlaj Cloud Candy Extrait de Parfum 100ml
-  description_short_pt: 'Um gourmand cremoso e adocicado, com morango, tangerina verde e frésia a abrir para um coração de marshmallow, coco e chantilly, e um final de almíscar branco, baunilha e framboesa. Doce, divertido e reconhecível de imediato.'
-  description_full_pt: |-
-    <p>O Cloud Candy abre como um batido de morango, com uma efervescência de tangerina verde e um toque floral suave da frésia. Em poucos minutos desenvolve-se no acorde de assinatura do perfume: uma mistura fofa de marshmallow, coco e chantilly que cheira genuinamente a comestível sem cair no artificial nem no enjoativo.</p>
+  description_short_pt: "Um gourmand cremoso e docinho: morango, tangerina verde e frésia abrem para um coração de marshmallow, coco e chantilly, rematado com almíscar branco, baunilha e framboesa."
+  description_full_pt: >-
+    <p>O Cloud Candy é divertido, fofo e deliciosamente doce, um gourmand ao estilo de sobremesa que sabe a miminho.</p>
 
-    <p>A base arredonda o conjunto com almíscar branco, baunilha, açúcar e framboesa, com o ambroxan a dar profundidade suficiente para não parecer plano. É um perfume divertido e assumidamente doce, e a abertura faz-nos lembrar um rebuçado de morango e natas.</p>
-  ysp_thoughts_pt: |-
-    <p>Isto está bem no carril do gourmand doce que explodiu em popularidade nos últimos anos, e a comparação mais próxima é o Devotion da Dolce & Gabbana: a mesma assinatura cremosa de morango e almíscar, num patamar de preço completamente diferente.</p>
+    <p>Morango, tangerina verde e frésia abrem frescos e frutados. O coração é pura indulgência: marshmallow, coco e chantilly. A base de almíscar branco, baunilha, açúcar, framboesa e ambroxan mantém-no suave, açucarado e macio.</p>
 
-    <p>É um perfume que agrada a todos e não uma peça sofisticada de afirmação, e é exatamente essa a lacuna que preenche bem.</p>
+    <p>A projeção é moderada a forte e a duração chega às 6-8 horas, uma escolha divertida para o dia a dia no outono e no inverno.</p>
+  ysp_thoughts_pt: >-
+    <p>O Cloud Candy foi feito para quem adora perfumes de sobremesa. A combinação de morango e marshmallow é doce, cremosa e imediatamente reconhecível.</p>
+
+    <p>O almíscar branco e o ambroxan mantêm a secagem suave e arejada, por isso soa alegre e leve na pele.</p>
+  best_for_pt: "Uso diário, Outono, Inverno, Estilo divertido"
 es:
-  blind_buy_note_es: 'Malvavisco, nata montada y fresa, y muy dulce de verdad. Compra segura si adoras los perfumes de postre, demasiado si no.'
-  inspired_by_note_es: 'Una alternativa sofisticada al Kayali Yum Boujee Marshmallow 81, Khadlaj Cloud Candy envuelve la piel en una mezcla exquisita de malvavisco rosa esponjoso, fresa madurada al sol y crema de vainilla batida.'
+  blind_buy_note_es: "Malvavisco, nata montada y fresa en una nube dulce y esponjosa. Una gran elección si te encantan los perfumes de postre."
+  inspired_by_note_es: "Una crema dulce de malvavisco, fresa y vainilla, en el mismo espíritu que Kayali Yum Boujee Marshmallow 81."
   name_es: Khadlaj Cloud Candy Extrait de Parfum 100ml
-  description_short_es: 'Un gourmand cremoso y goloso, con fresa, mandarina verde y fresia que abren hacia un corazón de malvavisco, coco y nata montada, y un final de almizcle blanco, vainilla y frambuesa. Dulce, divertido y reconocible al instante.'
-  description_full_es: |-
-    <p>Cloud Candy abre como un batido de fresa, con una efervescencia de mandarina verde y un toque floral suave de la fresia. En pocos minutos se desarrolla en el acorde de firma del perfume: una mezcla esponjosa de malvavisco, coco y nata montada que huele genuinamente comestible sin caer en lo artificial ni en lo empalagoso.</p>
+  description_short_es: "Un gourmand cremoso y dulce como un caramelo: fresa, mandarina verde y fresia se abren a un corazón de malvavisco, coco y nata montada, rematado con almizcle blanco, vainilla y frambuesa."
+  description_full_es: >-
+    <p>Cloud Candy es juguetón, esponjoso y deliciosamente dulce, un gourmand al estilo postre que huele a capricho.</p>
 
-    <p>El fondo redondea el conjunto con almizcle blanco, vainilla, azúcar y frambuesa, con el ambroxan aportando la profundidad justa para que no resulte plano. Es un perfume divertido y abiertamente dulce, y la salida nos recuerda a un caramelo de fresa y nata.</p>
-  ysp_thoughts_es: |-
-    <p>Está de lleno en el carril del gourmand dulce que ha explotado en popularidad en los últimos años, y la comparación más cercana es el Devotion de Dolce & Gabbana: la misma firma cremosa de fresa y almizcle, en un nivel de precio completamente distinto.</p>
+    <p>Fresa, mandarina verde y fresia abren frescas y afrutadas. El corazón es pura indulgencia: malvavisco, coco y nata montada. El fondo de almizcle blanco, vainilla, azúcar, frambuesa y ambroxan lo mantiene suave, azucarado y aterciopelado.</p>
 
-    <p>Es un perfume que gusta a todos y no una pieza sofisticada de afirmación, y ese es exactamente el hueco que llena bien.</p>
+    <p>La proyección es de moderada a fuerte y la duración llega a las 6-8 horas, una elección divertida para el día a día en otoño e invierno.</p>
+  ysp_thoughts_es: >-
+    <p>Cloud Candy está hecho para quien ama los perfumes de postre. La combinación de fresa y malvavisco es dulce, cremosa e inmediatamente reconocible.</p>
+
+    <p>El almizcle blanco y el ambroxan mantienen el fondo suave y aireado, así que se siente alegre y ligero sobre la piel.</p>
+  best_for_es: "Uso diario, Otoño, Invierno, Estilo divertido"
 ---

@@ -16,13 +16,12 @@ featured: false
 published: true
 date_added: 2026-10-16
 fragrance_family: Oriental Gourmand
-best_for: Evening wear, Autumn/Winter, Date night
+best_for: "Evening wear, Autumn/Winter, Date night"
 season:
   - Autumn
   - Winter
 blind_buy_rating: Know Your Notes
-blind_buy_note: Cognac, cinnamon and black raspberry over rose, caramel and
-  myrrh. Sweet, boozy and warm.
+blind_buy_note: "Cognac, cinnamon and black raspberry over rose, caramel and myrrh. Sweet, boozy and warm, made for gourmand lovers."
 char_sweet: 4
 char_fresh: 1
 char_masculine: 3
@@ -39,62 +38,54 @@ vegan: false
 image_main: /images/uploads/fire-on-ice_.webp
 gallery:
   - /images/uploads/fire-on-ice___250819.webp
-description_short: >-
-  A warm, boozy gourmand. Cognac, cinnamon and black raspberry open it, with a rose and caramel heart over myrrh, oakmoss and cedarwood.
+description_short: "A sweet, boozy oriental gourmand: cognac, cinnamon and black raspberry open onto rose and caramel, resting on myrrh, oakmoss and cedarwood."
 description_full: >-
-  <p>Fire on Ice opens with cognac, cinnamon and dark raspberry: sweet, a little boozy and instantly warming.</p>
+  <p>Fire on Ice is warm, sweet and glowing, a boozy gourmand with a spiced, fruity edge.</p>
 
-  <p>Rose petals and caramel form the heart. Then myrrh, oakmoss, cedarwood and ambroxan add depth and a dry woody finish, so it never stays purely sugary.</p>
+  <p>Cognac, cinnamon and black raspberry open rich and inviting. Rose, caramel and moss form the heart, and the base of myrrh, oakmoss, cedarwood and ambroxan gives it a smooth, woody depth.</p>
 
-  <p>It's a rich, characterful scent for colder weather, and the 110ml bottle is generous, so you'll get plenty of cosy evenings out of it.</p>
+  <p>Projection is moderate to strong and longevity runs 6-8 hours, ideal for autumn and winter evenings and date nights.</p>
 ysp_thoughts: >-
-  <p>The cognac and berry opening is the big draw. It's boozy, raspberry-forward and properly warming, the sort of scent that makes a cold night out feel special.</p>
+  <p>We stock Fire on Ice for fans of cosy, spirited gourmands. The cognac and cinnamon opening is gorgeous, and the black raspberry and caramel make it feel indulgent without being heavy-handed.</p>
 
-  <p>With the generous 110ml bottle and a rose-and-caramel heart that keeps it from being one-note, it's a brilliant pick for autumn and winter if you love sweet and warm.</p>
+  <p>Unisex and full of character, it's a lovely choice when the evenings turn cool.</p>
 amazon_url: ""
 inspired_by_name: Kilian Angels' Share
-inspired_by_note: Same cognac, cinnamon and warm woody DNA, with a sharper black
-  raspberry opening.
+inspired_by_note: "The same cognac, cinnamon and warm woody DNA as Kilian Angels' Share, with a black raspberry opening."
 ebay_url: ""
 origin: UAE
 gtin: "6290360598901"
 exclude_from_feed: false
 pt:
   name_pt: Lattafa Fire on Ice Eau de Parfum 110ml
-  best_for_pt: Noite, Outono/Inverno, Encontros
-  blind_buy_note_pt: >-
-    Conhaque, canela e framboesa preta sobre rosa, caramelo e mirra. Doce, licoroso e quente.
-  inspired_by_note_pt: >-
-    O mesmo ADN de conhaque, canela e madeiras quentes, com uma abertura de framboesa preta mais incisiva.
-  description_short_pt: >-
-    Um gourmand quente e licoroso. Abre com conhaque, canela e framboesa preta, com um coração de rosa e caramelo sobre mirra, musgo de carvalho e cedro.
+  best_for_pt: "Noite, Outono/Inverno, Encontros"
+  blind_buy_note_pt: "Conhaque, canela e framboesa preta sobre rosa, caramelo e mirra. Doce, licoroso e quente, feito para os amantes de gourmands."
+  inspired_by_note_pt: "O mesmo ADN de conhaque, canela e madeiras quentes do Angels' Share da Kilian, com uma abertura de framboesa preta."
+  description_short_pt: "Um gourmand oriental doce e licoroso: conhaque, canela e framboesa preta abrem para rosa e caramelo, assentes em mirra, musgo de carvalho e cedro."
   description_full_pt: >-
-    <p>O Fire on Ice abre com conhaque, canela e framboesa escura: doce, ligeiramente licoroso e logo aquecedor.</p>
+    <p>O Fire on Ice é quente, doce e luminoso, um gourmand licoroso com um toque especiado e frutado.</p>
 
-    <p>Pétalas de rosa e caramelo formam o coração. Depois, mirra, musgo de carvalho, cedro e ambroxan acrescentam profundidade e um final seco e amadeirado, por isso nunca fica apenas açucarado.</p>
+    <p>Conhaque, canela e framboesa preta abrem ricos e convidativos. Rosa, caramelo e musgo formam o coração, e a base de mirra, musgo de carvalho, cedro e ambroxan dá-lhe uma profundidade suave e amadeirada.</p>
 
-    <p>É um perfume rico e com carácter para tempo mais frio, e o frasco de 110ml é generoso, por isso vai render muitas noites aconchegantes.</p>
+    <p>A projeção é moderada a forte e a duração chega às 6-8 horas, ideal para noites de outono e inverno e jantares a dois.</p>
   ysp_thoughts_pt: >-
-    <p>A abertura de conhaque e frutos vermelhos é o grande atrativo. É licorosa, com framboesa em destaque e verdadeiramente aquecedora, daquelas que tornam especial uma noite fria.</p>
+    <p>Temos o Fire on Ice para os fãs de gourmands acolhedores e cheios de espírito. A abertura de conhaque e canela é deslumbrante, e a framboesa preta e o caramelo tornam-no indulgente sem ser pesado.</p>
 
-    <p>Com o generoso frasco de 110ml e um coração de rosa e caramelo que evita a monotonia, é uma escolha brilhante para o outono e o inverno se adora doce e quente.</p>
+    <p>Unissexo e cheio de carácter, é uma escolha encantadora quando as noites ficam frescas.</p>
 es:
   name_es: Lattafa Fire on Ice Eau de Parfum 110ml
-  best_for_es: Noche, Otoño/Invierno, Citas
-  blind_buy_note_es: >-
-    Coñac, canela y frambuesa negra sobre rosa, caramelo y mirra. Dulce, licoroso y cálido.
-  inspired_by_note_es: >-
-    El mismo ADN de coñac, canela y maderas cálidas, con una salida de frambuesa negra más incisiva.
-  description_short_es: >-
-    Un gourmand cálido y licoroso. Abre con coñac, canela y frambuesa negra, con un corazón de rosa y caramelo sobre mirra, musgo de roble y cedro.
+  best_for_es: "Noche, Otoño/Invierno, Citas"
+  blind_buy_note_es: "Coñac, canela y frambuesa negra sobre rosa, caramelo y mirra. Dulce, licoroso y cálido, hecho para los amantes de los gourmands."
+  inspired_by_note_es: "El mismo ADN de coñac, canela y maderas cálidas que Angels' Share de Kilian, con una salida de frambuesa negra."
+  description_short_es: "Un gourmand oriental dulce y licoroso: coñac, canela y frambuesa negra se abren a rosa y caramelo, sobre mirra, musgo de roble y cedro."
   description_full_es: >-
-    <p>Fire on Ice abre con coñac, canela y frambuesa oscura: dulce, ligeramente licoroso y enseguida reconfortante.</p>
+    <p>Fire on Ice es cálido, dulce y luminoso, un gourmand licoroso con un toque especiado y frutal.</p>
 
-    <p>Pétalos de rosa y caramelo forman el corazón. Después, mirra, musgo de roble, cedro y ambroxan añaden profundidad y un final seco y amaderado, así que nunca se queda en puramente azucarado.</p>
+    <p>Coñac, canela y frambuesa negra abren ricos y acogedores. Rosa, caramelo y musgo forman el corazón, y el fondo de mirra, musgo de roble, cedro y ambroxan le da una profundidad suave y amaderada.</p>
 
-    <p>Es un perfume rico y con carácter para tiempo más frío, y el frasco de 110ml es generoso, así que te dará muchas noches acogedoras.</p>
+    <p>La proyección es de moderada a fuerte y la duración llega a las 6-8 horas, ideal para noches de otoño e invierno y citas.</p>
   ysp_thoughts_es: >-
-    <p>La salida de coñac y frutos rojos es el gran atractivo. Es licorosa, con la frambuesa en primer plano y de verdad reconfortante, de las que hacen especial una noche fría.</p>
+    <p>Tenemos Fire on Ice para los fans de los gourmands acogedores y con carácter. La salida de coñac y canela es preciosa, y la frambuesa negra y el caramelo lo hacen indulgente sin ser pesado.</p>
 
-    <p>Con el generoso frasco de 110ml y un corazón de rosa y caramelo que evita la monotonía, es una elección brillante para otoño e invierno si te encanta lo dulce y cálido.</p>
+    <p>Unisex y lleno de personalidad, es una elección encantadora cuando las noches refrescan.</p>
 ---

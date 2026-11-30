@@ -16,14 +16,13 @@ featured: false
 published: true
 date_added: 2026-10-27
 fragrance_family: White Floral Fruity
-best_for: Daytime, Spring/Summer, Special occasions
+best_for: "Daytime, Spring/Summer, Special occasions"
 season:
   - Spring
   - Summer
   - Autumn
 blind_buy_rating: Universal Crowd-Pleaser
-blind_buy_note: Pomegranate and lily over tuberose, jasmine and vanilla. A
-  bright, feminine white floral that is easy to wear.
+blind_buy_note: "Pomegranate and lily over tuberose, jasmine and vanilla. A bright, feminine white floral that is easy to wear and easy to love."
 char_sweet: 3
 char_fresh: 3
 char_masculine: 1
@@ -40,62 +39,54 @@ vegan: false
 image_main: /images/uploads/lattafafakharwoman2.webp
 gallery:
   - /images/uploads/lattafafakharwoman1.webp
-description_short: >-
-  A bright, feminine white floral. Pomegranate and lily open it, followed by tuberose, jasmine and gardenia, and a soft vanilla and musk finish.
+description_short: "A bright, feminine white floral: pomegranate and lily open onto tuberose, jasmine and gardenia, resting on vanilla, white musk and sandalwood."
 description_full: >-
-  <p>Fakhar Femme opens with pomegranate, lily and a sparkle of aldehydes, bright and clean from the first spray.</p>
+  <p>Fakhar Femme is a radiant white floral, elegant, feminine and easy to wear from the first spray.</p>
 
-  <p>The heart is a lush white floral bouquet of tuberose, jasmine, gardenia, ylang-ylang and peony. Then vanilla, ambroxan, white musk and sandalwood bring a soft, clean finish.</p>
+  <p>Pomegranate, lily, aldehydes and fruits open fresh and sparkling. The heart is a lush bouquet of tuberose, jasmine, gardenia, ylang-ylang and peony, softened by a base of vanilla, ambroxan, white musk and sandalwood.</p>
 
-  <p>Elegant and easy to wear, it's a good all-rounder for daytime and for special occasions, and a lovely bottle to give as a gift.</p>
+  <p>Projection is moderate and longevity runs 5-7 hours, a lovely choice for daytime, warm spring and summer days and special occasions.</p>
 ysp_thoughts: >-
-  <p>A pretty, polished white floral that's easy to love and a lovely bottle to give. Pomegranate and lily keep it bright, and the sweet tuberose and jasmine heart makes it unmistakably feminine.</p>
+  <p>We stock Fakhar Femme for anyone who loves a polished white floral. The tuberose and jasmine heart feels elegant and refined, with a fruity sparkle that keeps it light and fresh.</p>
 
-  <p>It's a lovely all-rounder for daytime and special occasions, elegant without trying too hard.</p>
+  <p>It's a graceful everyday signature that also dresses up beautifully for special occasions.</p>
 amazon_url: ""
 inspired_by_name: Givenchy L'Interdit
-inspired_by_note: Same elegant white floral character of tuberose and jasmine at
-  a fraction of the price.
+inspired_by_note: "The same elegant white floral character of tuberose and jasmine as Givenchy L'Interdit."
 ebay_url: ""
 origin: UAE
 gtin: "6291107456041"
 exclude_from_feed: false
 pt:
   name_pt: Lattafa Fakhar Femme Eau de Parfum 100ml
-  best_for_pt: Dia, Primavera/Verão, Ocasiões especiais
-  blind_buy_note_pt: >-
-    Romã e lírio sobre tuberosa, jasmim e baunilha. Um floral branco luminoso e feminino, fácil de usar.
-  inspired_by_note_pt: >-
-    O mesmo carácter floral branco elegante de tuberosa e jasmim por uma fração do preço.
-  description_short_pt: >-
-    Um floral branco luminoso e feminino. Abre com romã e lírio, seguido de tuberosa, jasmim e gardénia, e um final suave de baunilha e almíscar.
+  best_for_pt: "Dia, Primavera/Verão, Ocasiões especiais"
+  blind_buy_note_pt: "Romã e lírio sobre tuberosa, jasmim e baunilha. Um floral branco luminoso e feminino, fácil de usar e fácil de adorar."
+  inspired_by_note_pt: "O mesmo carácter floral branco elegante de tuberosa e jasmim do L'Interdit da Givenchy."
+  description_short_pt: "Um floral branco luminoso e feminino: romã e lírio abrem para tuberosa, jasmim e gardénia, assentes em baunilha, almíscar branco e sândalo."
   description_full_pt: >-
-    <p>O Fakhar Femme abre com romã, lírio e um brilho de aldeídos, luminoso e limpo desde a primeira borrifadela.</p>
+    <p>O Fakhar Femme é um floral branco radiante, elegante, feminino e fácil de usar desde o primeiro spray.</p>
 
-    <p>O coração é um buquê exuberante de flores brancas: tuberosa, jasmim, gardénia, ilangue-ilangue e peónia. Depois, baunilha, ambroxan, almíscar branco e sândalo trazem um final suave e limpo.</p>
+    <p>Romã, lírio, aldeídos e frutos abrem frescos e cintilantes. O coração é um bouquet luxuriante de tuberosa, jasmim, gardénia, ylang-ylang e peónia, suavizado por uma base de baunilha, ambroxan, almíscar branco e sândalo.</p>
 
-    <p>Elegante e fácil de usar, é um bom todo-o-terreno para o dia e para ocasiões especiais, e um frasco lindo para oferecer.</p>
+    <p>A projeção é moderada e a duração chega às 5-7 horas, uma escolha encantadora para o dia, para dias quentes de primavera e verão e para ocasiões especiais.</p>
   ysp_thoughts_pt: >-
-    <p>Um floral branco bonito e polido, fácil de adorar e um frasco lindo para oferecer. A romã e o lírio mantêm-no luminoso, e o coração doce de tuberosa e jasmim torna-o inconfundivelmente feminino.</p>
+    <p>Temos o Fakhar Femme para quem adora um floral branco requintado. O coração de tuberosa e jasmim é elegante e refinado, com um brilho frutado que o mantém leve e fresco.</p>
 
-    <p>É um adorável todo-o-terreno para o dia e para ocasiões especiais, elegante sem se esforçar demasiado.</p>
+    <p>É uma assinatura graciosa para o dia a dia que se veste também a rigor para ocasiões especiais.</p>
 es:
   name_es: Lattafa Fakhar Femme Eau de Parfum 100ml
-  best_for_es: Día, Primavera/Verano, Ocasiones especiales
-  blind_buy_note_es: >-
-    Granada y lirio sobre nardo, jazmín y vainilla. Un floral blanco luminoso y femenino, fácil de llevar.
-  inspired_by_note_es: >-
-    El mismo carácter floral blanco elegante de nardo y jazmín por una fracción del precio.
-  description_short_es: >-
-    Un floral blanco luminoso y femenino. Abre con granada y lirio, seguido de nardo, jazmín y gardenia, y un final suave de vainilla y almizcle.
+  best_for_es: "Día, Primavera/Verano, Ocasiones especiales"
+  blind_buy_note_es: "Granada y lirio sobre nardo, jazmín y vainilla. Un floral blanco luminoso y femenino, fácil de llevar y fácil de querer."
+  inspired_by_note_es: "El mismo carácter floral blanco elegante de nardo y jazmín que L'Interdit de Givenchy."
+  description_short_es: "Un floral blanco luminoso y femenino: granada y lirio se abren a nardo, jazmín y gardenia, sobre vainilla, almizcle blanco y sándalo."
   description_full_es: >-
-    <p>Fakhar Femme abre con granada, lirio y un destello de aldehídos, luminoso y limpio desde la primera vaporización.</p>
+    <p>Fakhar Femme es un floral blanco radiante, elegante, femenino y fácil de llevar desde el primer spray.</p>
 
-    <p>El corazón es un ramo exuberante de flores blancas: nardo, jazmín, gardenia, ylang-ylang y peonía. Después, vainilla, ambroxan, almizcle blanco y sándalo aportan un final suave y limpio.</p>
+    <p>Granada, lirio, aldehídos y frutas abren frescos y chispeantes. El corazón es un ramo exuberante de nardo, jazmín, gardenia, ylang-ylang y peonía, suavizado por un fondo de vainilla, ambroxan, almizcle blanco y sándalo.</p>
 
-    <p>Elegante y fácil de llevar, es un buen todoterreno para el día y para ocasiones especiales, y un frasco precioso para regalar.</p>
+    <p>La proyección es moderada y la duración llega a las 5-7 horas, una elección encantadora para el día, para días cálidos de primavera y verano y para ocasiones especiales.</p>
   ysp_thoughts_es: >-
-    <p>Un floral blanco bonito y pulido, fácil de adorar y un frasco precioso para regalar. La granada y el lirio lo mantienen luminoso, y el corazón dulce de nardo y jazmín lo hace inconfundiblemente femenino.</p>
+    <p>Tenemos Fakhar Femme para quien ama un floral blanco pulido. El corazón de nardo y jazmín es elegante y refinado, con un toque frutal que lo mantiene ligero y fresco.</p>
 
-    <p>Es un encantador todoterreno para el día y ocasiones especiales, elegante sin esforzarse de más.</p>
+    <p>Es una firma graciosa para el día a día que también se arregla de maravilla para ocasiones especiales.</p>
 ---

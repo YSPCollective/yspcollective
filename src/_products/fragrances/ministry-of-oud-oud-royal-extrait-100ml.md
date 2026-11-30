@@ -16,13 +16,13 @@ featured: true
 published: true
 date_added: 2026-08-07
 fragrance_family: Oriental Fougère Woody
-best_for: Evening, Autumn/Winter, Special occasions
+best_for: "Evening, Special occasions, Autumn/Winter"
 season:
   - Spring
   - Autumn
   - Winter
 blind_buy_rating: Know Your Notes
-blind_buy_note: 'Sharp lemon and red berries into dry cedar and a light, transparent oud. Approachable as ouds go, but it is still an oud.'
+blind_buy_note: "Sharp lemon and red berries into dry cedar and a light, transparent oud. An elegant, fresh take on oud for evenings and special occasions."
 char_sweet: 2
 char_fresh: 3
 char_masculine: 4
@@ -38,44 +38,54 @@ launched: "2021"
 vegan: false
 image_main: /images/uploads/ministry-of-oud-oud-royal.webp
 gallery: []
-description_short: A stylish, oriental fougère opening with sharp lemon and pink
-  berry, a green cedar-galbanum heart, and a warm oud-sandalwood-musk base. One
-  of the more convincing affordable ouds.
-description_full: "Oud Royal opens bright and sharp — lemon, pink berry and
-  bergamot — before cedar, galbanum and angelica root bring a green, slightly
-  bitter aromatic quality to the heart. The base carries the fragrance's
-  namesake note: oud, alongside sandalwood and Tonkin musk, for a warm, woody,
-  spicy finish that's more refined than most fragrances at this price point."
-ysp_thoughts: |-
-  <p>This is a well-known, well-regarded dupe of Creed's Royal Oud, and it's been around long enough (since 2021) to have a solid track record rather than being untested.</p>
+description_short: "A fresh, elegant oud: lemon, pink berry and bergamot open onto cedar and galbanum, resting on light oud, sandalwood and Tonkin musk."
+description_full: >-
+  <p>Oud Royal is crisp, refined and beautifully balanced, a fougère-style oud with a bright, modern feel.</p>
 
-  <p>We think it's one of the more convincing affordable takes on Creed's original: drier and more cedar-forward, with a lighter, more transparent oud than the real thing, but genuinely impressive for the price.</p>
+  <p>Lemon, pink berry and bergamot open sharp and sparkling. Cedar, galbanum and angelica root form a green, woody heart, and the base of oud, sandalwood and Tonkin musk is dry, smooth and transparent.</p>
+
+  <p>Projection is moderate to strong and longevity runs 7-9 hours, a distinguished choice for evenings and special occasions.</p>
+ysp_thoughts: >-
+  <p>We stock Oud Royal for anyone who wants an elegant oud that feels light and wearable. The citrus and cedar keep it fresh, and the oud sits in the background with real class.</p>
+
+  <p>It's an extrait with presence and polish, a lovely pick for dressed-up evenings.</p>
 amazon_url: ""
 inspired_by_name: Creed Royal Oud
-inspired_by_note: Widely regarded as one of the closest affordable takes on
-  Creed's Royal Oud, with a drier, more cedar-forward finish.
+inspired_by_note: "The same fresh, cedar-and-oud character as Creed Royal Oud, with a drier, cedar-forward finish."
 ebay_url: ""
 origin: UAE
 gtin: "6294650987253"
 exclude_from_feed: false
 pt:
   name_pt: Ministry of Oud Oud Royal Extrait de Parfum 100ml
-  description_short_pt: 'Um fougère oriental elegante, que abre com limão intenso e bagas rosadas, tem um coração verde de cedro e gálbano e assenta numa base quente de oud, sândalo e almíscar. Um dos ouds acessíveis mais convincentes.'
-  description_full_pt: 'O Oud Royal abre luminoso e afiado, com limão, bagas rosadas e bergamota, antes de o cedro, o gálbano e a raiz de angélica trazerem ao coração um carácter verde e ligeiramente amargo. A base transporta a nota que dá nome ao perfume: oud, acompanhado de sândalo e almíscar Tonkin, para um final quente, amadeirado e especiado, mais refinado do que a maioria dos perfumes nesta gama de preço.'
-  ysp_thoughts_pt: |-
-    <p>Esta é uma alternativa conhecida e bem considerada ao Royal Oud da Creed, e já existe há tempo suficiente (desde 2021) para ter um historial sólido em vez de ser uma aposta por testar.</p>
+  description_short_pt: "Um oud fresco e elegante: limão, frutos vermelhos e bergamota abrem para cedro e gálbano, assentes em oud leve, sândalo e almíscar de Tonquim."
+  description_full_pt: >-
+    <p>O Oud Royal é nítido, refinado e lindamente equilibrado, um oud ao estilo fougère com um toque luminoso e moderno.</p>
 
-    <p>Na nossa opinião, é uma das versões acessíveis mais convincentes do original da Creed: mais seca e com o cedro mais em evidência, com um oud mais leve e transparente do que o verdadeiro, mas genuinamente impressionante pelo preço.</p>
-  blind_buy_note_pt: 'Limão intenso e bagas vermelhas a evoluir para cedro seco e um oud leve e transparente. Acessível para o que é habitual nos ouds, mas continua a ser um oud.'
-  inspired_by_note_pt: 'Amplamente considerado uma das versões acessíveis mais próximas do Royal Oud da Creed, com um final mais seco e com mais cedro em evidência.'
+    <p>Limão, frutos vermelhos e bergamota abrem intensos e cintilantes. Cedro, gálbano e raiz de angélica formam um coração verde e amadeirado, e a base de oud, sândalo e almíscar de Tonquim é seca, suave e transparente.</p>
+
+    <p>A projeção é moderada a forte e a duração chega às 7-9 horas, uma escolha distinta para noites e ocasiões especiais.</p>
+  ysp_thoughts_pt: >-
+    <p>Temos o Oud Royal para quem quer um oud elegante, leve e fácil de usar. Os cítricos e o cedro mantêm-no fresco, e o oud fica em segundo plano com verdadeira classe.</p>
+
+    <p>É um extrato com presença e requinte, uma escolha encantadora para noites mais arranjadas.</p>
+  blind_buy_note_pt: "Limão intenso e frutos vermelhos que dão lugar a cedro seco e a um oud leve e transparente. Uma abordagem elegante e fresca ao oud, para noites e ocasiões especiais."
+  inspired_by_note_pt: "O mesmo carácter fresco, de cedro e oud, do Royal Oud da Creed, com um final mais seco e com o cedro em destaque."
+  best_for_pt: "Noite, Ocasiões especiais, Outono/Inverno"
 es:
   name_es: Ministry of Oud Oud Royal Extrait de Parfum 100ml
-  description_short_es: 'Un fougère oriental con estilo, que abre con limón intenso y bayas rosas, despliega un corazón verde de cedro y gálbano y descansa sobre una base cálida de oud, sándalo y almizcle. Uno de los oud asequibles más convincentes.'
-  description_full_es: 'Oud Royal abre luminoso y afilado, con limón, bayas rosas y bergamota, antes de que el cedro, el gálbano y la raíz de angélica aporten al corazón un matiz verde y ligeramente amargo. El fondo lleva la nota que da nombre al perfume: oud, junto a sándalo y almizcle Tonkin, para un final cálido, amaderado y especiado, más refinado que el de la mayoría de fragancias en esta franja de precio.'
-  ysp_thoughts_es: |-
-    <p>Es una alternativa conocida y muy bien valorada al Royal Oud de Creed, y lleva el tiempo suficiente en el mercado (desde 2021) como para tener un historial sólido en lugar de ser una apuesta sin probar.</p>
+  description_short_es: "Un oud fresco y elegante: limón, frutos rojos y bergamota se abren a cedro y gálbano, sobre oud ligero, sándalo y almizcle de Tonkín."
+  description_full_es: >-
+    <p>Oud Royal es nítido, refinado y bellamente equilibrado, un oud de estilo fougère con un toque luminoso y moderno.</p>
 
-    <p>Para nosotros, es una de las versiones asequibles más convincentes del original de Creed: más seca y con el cedro más presente, con un oud más ligero y transparente que el auténtico, pero realmente impresionante para lo que cuesta.</p>
-  blind_buy_note_es: 'Limón intenso y bayas rojas evolucionando hacia cedro seco y un oud ligero y transparente. Accesible para lo que suelen ser los oud, pero sigue siendo un oud.'
-  inspired_by_note_es: 'Ampliamente considerado una de las versiones asequibles más cercanas al Royal Oud de Creed, con un final más seco y con el cedro más presente.'
+    <p>Limón, frutos rojos y bergamota abren intensos y chispeantes. Cedro, gálbano y raíz de angélica forman un corazón verde y amaderado, y el fondo de oud, sándalo y almizcle de Tonkín es seco, suave y transparente.</p>
+
+    <p>La proyección es de moderada a fuerte y la duración llega a las 7-9 horas, una elección distinguida para noches y ocasiones especiales.</p>
+  ysp_thoughts_es: >-
+    <p>Tenemos Oud Royal para quien quiere un oud elegante, ligero y fácil de llevar. Los cítricos y el cedro lo mantienen fresco, y el oud queda en segundo plano con auténtica clase.</p>
+
+    <p>Es un extracto con presencia y refinamiento, una elección encantadora para noches más arregladas.</p>
+  blind_buy_note_es: "Limón intenso y frutos rojos que dan paso a cedro seco y a un oud ligero y transparente. Una versión elegante y fresca del oud, para noches y ocasiones especiales."
+  inspired_by_note_es: "El mismo carácter fresco, de cedro y oud, que Royal Oud de Creed, con un final más seco y con el cedro protagonista."
+  best_for_es: "Noche, Ocasiones especiales, Otoño/Invierno"
 ---

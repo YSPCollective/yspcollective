@@ -16,14 +16,14 @@ featured: false
 published: true
 date_added: 2026-08-07
 fragrance_family: Fruity Floral Sweet
-best_for: Daytime, Spring/Summer, Everyday wear
+best_for: "Daytime, Spring, Summer, Everyday wear"
 season:
   - Spring
   - Summer
   - Autumn
   - Winter
 blind_buy_rating: Know Your Notes
-blind_buy_note: 'Coconut milk and crisp apple over vanilla and cashmere wood. Creamy and distinctive, so worth knowing you get on with lactonic scents first.'
+blind_buy_note: "Coconut and crisp apple over vanilla and cashmeran. Creamy, soft and distinctive, a lovely pick if you enjoy milky, skin-close fragrances."
 char_sweet: 4
 char_fresh: 3
 char_masculine: 1
@@ -40,17 +40,17 @@ vegan: false
 image_main: /images/uploads/khadlaj-nuha-edp-85ml-main.jpg
 gallery:
   - /images/uploads/nuha___2.webp
-description_short: A soft, fruity-floral scent opening with coconut and apple,
-  warmed by heliotrope, jasmine and rose, and settling into a smooth
-  vanilla-sandalwood base. A light, pretty everyday fragrance.
-description_full: |-
-  <p>Nuha opens with a pink-tinged coconut and apple accord, sweet and approachable rather than tropical or heavy. Heliotrope, jasmine and rose build a soft floral heart, before vanilla, cashmeran and sandalwood bring it to a smooth, creamy close.</p>
+description_short: "A soft, creamy fruity-floral: coconut and crisp apple open onto heliotrope, jasmine and rose, resting on vanilla, cashmeran and sandalwood."
+description_full: >-
+  <p>Nuha is gentle, creamy and quietly distinctive, a fruity-floral that wears like a soft cashmere layer.</p>
 
-  <p>It's a gentle, close-to-skin fragrance rather than a big projection statement. We'd call it cute, feminine and easy to wear day to day, particularly in warmer months.</p>
-ysp_thoughts: |-
-  <p>We'll be upfront: longevity is mixed, and it stays fairly close to the skin without running especially long. What we like is the character itself, a soft, strawberry-coconut-milk kind of prettiness that reads as younger and playful rather than serious.</p>
+  <p>Coconut and crisp apple open with a fresh, milky sweetness. The heart of heliotrope, jasmine and rose is powdery and floral, and the base of vanilla, cashmeran and sandalwood adds a smooth, cosy warmth.</p>
 
-  <p>We're bringing it in as a lighter, easy option to round out the Khadlaj range alongside Island Dreams and Cloud Candy.</p>
+  <p>Projection is light to moderate and it stays close to the skin for 3-5 hours, which makes it a lovely personal scent for daytime, everyday wear and every season.</p>
+ysp_thoughts: >-
+  <p>We stock Nuha for anyone who prefers a soft, intimate fragrance. The coconut-and-apple opening is gentle and refreshing, and the vanilla-sandalwood base feels cosy and comforting.</p>
+
+  <p>It's easy to wear in any season, and a great choice when you want something close to the skin and effortlessly pretty.</p>
 amazon_url: ""
 inspired_by_name: ""
 inspired_by_note: ""
@@ -59,27 +59,33 @@ origin: UAE
 gtin: "6291107976150"
 exclude_from_feed: false
 pt:
-  blind_buy_note_pt: 'Leite de coco e maçã crocante sobre baunilha e cashmere wood. Cremoso e distinto, por isso vale a pena confirmar que se dá bem com perfumes lactónicos.'
+  blind_buy_note_pt: "Coco e maçã estaladiça sobre baunilha e cashmeran. Cremoso, suave e distinto, uma ótima escolha se gosta de perfumes leitosos e junto à pele."
   name_pt: Khadlaj Nuha Eau de Parfum 85ml
-  description_short_pt: 'Um perfume suave, frutado e floral, que abre com coco e maçã, aquece com heliotrópio, jasmim e rosa e assenta numa base suave de baunilha e sândalo. Um perfume leve e bonito para todos os dias.'
-  description_full_pt: |-
-    <p>O Nuha abre com um acorde rosado de coco e maçã, doce e acessível em vez de tropical ou pesado. O heliotrópio, o jasmim e a rosa constroem um coração floral suave, antes de a baunilha, o cashmeran e o sândalo o levarem a um fecho suave e cremoso.</p>
+  description_short_pt: "Um floral frutado suave e cremoso: coco e maçã estaladiça abrem para heliotrópio, jasmim e rosa, assentes em baunilha, cashmeran e sândalo."
+  description_full_pt: >-
+    <p>O Nuha é delicado, cremoso e discretamente distinto, um floral frutado que se usa como uma camada suave de caxemira.</p>
 
-    <p>É um perfume delicado e rente à pele, e não uma afirmação de grande projeção. Diríamos que é bonito, feminino e fácil de usar no dia a dia, sobretudo nos meses mais quentes.</p>
-  ysp_thoughts_pt: |-
-    <p>Vamos ser diretos: a duração é mista, e fica bastante rente à pele sem durar especialmente. O que nos agrada é o carácter em si, uma beleza suave, de morango com leite de coco, que se lê como mais jovem e divertida em vez de séria.</p>
+    <p>Coco e maçã estaladiça abrem com uma doçura fresca e leitosa. O coração de heliotrópio, jasmim e rosa é empoado e floral, e a base de baunilha, cashmeran e sândalo acrescenta um calor suave e acolhedor.</p>
 
-    <p>Trazemo-lo como uma opção mais leve e fácil para completar a gama Khadlaj, ao lado do Island Dreams e do Cloud Candy.</p>
+    <p>A projeção é leve a moderada e fica junto à pele durante 3-5 horas, o que o torna um aroma pessoal encantador para o dia, para o uso diário e para todas as estações.</p>
+  ysp_thoughts_pt: >-
+    <p>Temos o Nuha para quem prefere um perfume suave e íntimo. A abertura de coco e maçã é delicada e refrescante, e a base de baunilha e sândalo é acolhedora e reconfortante.</p>
+
+    <p>É fácil de usar em qualquer estação e uma ótima escolha quando se quer algo junto à pele e naturalmente bonito.</p>
+  best_for_pt: "Dia, Primavera, Verão, Uso diário"
 es:
-  blind_buy_note_es: 'Leche de coco y manzana crujiente sobre vainilla y madera de cachemira. Cremoso y distintivo, así que conviene confirmar que te llevas bien con los perfumes lactónicos.'
+  blind_buy_note_es: "Coco y manzana crujiente sobre vainilla y cashmeran. Cremoso, suave y distinto, una gran elección si disfrutas de los perfumes lácteos y cercanos a la piel."
   name_es: Khadlaj Nuha Eau de Parfum 85ml
-  description_short_es: 'Un perfume suave, frutal y floral, que abre con coco y manzana, se templa con heliotropo, jazmín y rosa y se asienta en un fondo suave de vainilla y sándalo. Un perfume ligero y bonito para el día a día.'
-  description_full_es: |-
-    <p>Nuha abre con un acorde rosado de coco y manzana, dulce y accesible en lugar de tropical o pesado. El heliotropo, el jazmín y la rosa construyen un corazón floral suave, antes de que la vainilla, el cashmeran y el sándalo lo lleven a un cierre suave y cremoso.</p>
+  description_short_es: "Un floral afrutado suave y cremoso: coco y manzana crujiente se abren a heliotropo, jazmín y rosa, sobre vainilla, cashmeran y sándalo."
+  description_full_es: >-
+    <p>Nuha es delicado, cremoso y discretamente distinto, un floral afrutado que se lleva como una capa suave de cachemira.</p>
 
-    <p>Es un perfume delicado y pegado a la piel, y no una afirmación de gran proyección. Diríamos que es bonito, femenino y fácil de llevar en el día a día, sobre todo en los meses cálidos.</p>
-  ysp_thoughts_es: |-
-    <p>Vamos a ser directos: la duración es dispar, y se queda bastante pegado a la piel sin durar especialmente. Lo que nos gusta es el carácter en sí, una belleza suave, de fresa con leche de coco, que se lee como más joven y desenfadada en lugar de seria.</p>
+    <p>Coco y manzana crujiente abren con una dulzura fresca y láctea. El corazón de heliotropo, jazmín y rosa es empolvado y floral, y el fondo de vainilla, cashmeran y sándalo aporta una calidez suave y acogedora.</p>
 
-    <p>Lo traemos como una opción más ligera y fácil para completar la gama Khadlaj, junto a Island Dreams y Cloud Candy.</p>
+    <p>La proyección es de ligera a moderada y se queda cerca de la piel durante 3-5 horas, lo que lo convierte en un aroma personal encantador para el día, el uso diario y todas las estaciones.</p>
+  ysp_thoughts_es: >-
+    <p>Tenemos Nuha para quien prefiere un perfume suave e íntimo. La salida de coco y manzana es delicada y refrescante, y el fondo de vainilla y sándalo resulta acogedor y reconfortante.</p>
+
+    <p>Es fácil de llevar en cualquier estación y una gran elección cuando buscas algo cercano a la piel y naturalmente bonito.</p>
+  best_for_es: "Día, Primavera, Verano, Uso diario"
 ---

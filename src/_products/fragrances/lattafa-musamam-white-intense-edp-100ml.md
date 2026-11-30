@@ -14,16 +14,14 @@ featured: false
 published: true
 date_added: 2026-06-09
 fragrance_family: Oriental Floral
-best_for: Evening, Date night, Autumn, Winter, Year-round
+best_for: "Evening, Date night, Autumn/Winter, Year-round"
 season:
   - Spring
   - Summer
   - Autumn
   - Winter
 blind_buy_rating: Know Your Notes
-blind_buy_note: Bergamot and orange over creamy coconut, ylang-ylang and
-  sandalwood. Warm and solar rather than fresh, so check you like coconut before
-  committing.
+blind_buy_note: "Bergamot and orange over creamy coconut, ylang-ylang and sandalwood. Warm and solar, a lovely pick for coconut fans."
 char_sweet: 3
 char_fresh: 3
 char_masculine: 2
@@ -43,106 +41,51 @@ gallery:
   - /images/uploads/musamam-white-intense-2.jpg
   - /images/uploads/musamam-white-intense-3.jpg
   - /images/uploads/musamam-white-intense-4.jpg
-description_short: An exotic, seductive unisex EDP opening with spiced bergamot
-  and orange, revealing a rich heart of creamy coconut and ylang ylang over
-  ambroxan, and settling into warm sandalwood and benzoin. Addictive,
-  sophisticated and consistently complimented — the snake bottle earns every bit
-  of its reputation.
-description_full: >
-  <p>Musamam White Intense is immediately recognisable from its striking
-  white-snake bottle, and the fragrance inside lives up to the packaging. It
-  opens with bergamot and orange brightened by warm spices — a lively, slightly
-  exotic introduction that clears quickly and gives way to the real character of
-  the scent. The heart is where Musamam White Intense earns its following:
-  coconut and ylang ylang wrapped around ambroxan create something
-  simultaneously creamy, floral and modern. It's rich without being heavy;
-  exotic without being overbearing. Mahonial adds a soft, almost aquatic-floral
-  dimension that keeps the whole thing feeling sophisticated rather than
-  sweet.</p>
+description_short: "A warm, creamy oriental floral: bergamot and orange open onto coconut and ylang-ylang, resting on sandalwood, benzoin and musk."
+description_full: >-
+  <p>Musamam White Intense is warm, creamy and sun-kissed, with a smooth coconut heart.</p>
 
-  <p>The dry-down lands on warm sandalwood and benzoin — soft, slightly resinous, skin-close. The overall effect has been described as "a luxury spa wrapped in expensive fabric": clean and sensual at once. In our book it's one of the standout Lattafa releases. Performance is solid at 6–10 hours on skin.</p>
-ysp_thoughts: >
-  <p>Musamam White Intense blew up on fragrance communities in 2023–2024 for
-  good reason. The combination of creamy spiced coconut, ylang ylang and
-  ambroxan is genuinely compelling — it sits in the territory of BDK's Gris
-  Charnel, a fragrance that costs over €175 and has earned serious niche
-  credibility. We'd happily reach for Musamam as the go-to daily wear
-  alternative. The snake bottle photos made it famous on social media, but the
-  fragrance would have found its audience anyway. At 100ml for this price, it's
-  exceptional value for something this distinctive. If you want an oriental that
-  feels expensive and gets noticed, this is the most direct route.</p>
+  <p>Bergamot, orange and spices open bright and inviting. Coconut, ylang-ylang, ambroxan and mahonial form the heart, and the base of sandalwood, benzoin and musk is soft and enveloping.</p>
+
+  <p>Projection is moderate and longevity runs 6-10 hours, a lovely choice for evenings, date nights and all year round.</p>
+ysp_thoughts: >-
+  <p>We stock Musamam White Intense for anyone who loves a creamy, spiced coconut. It's rich and comforting, with a sandalwood and benzoin base that feels smooth and luxurious.</p>
+
+  <p>Unisex and versatile across the seasons, it's an easy bottle to reach for again and again.</p>
 inspired_by_name: BDK Parfums Gris Charnel
-inspired_by_note: That same creamy, spiced-coconut warmth — richer in the base,
-  more assertive projection.
+inspired_by_note: "The same creamy, spiced-coconut warmth as BDK Parfums Gris Charnel."
 gtin: "6290360593159"
 exclude_from_feed: false
 pt:
-  blind_buy_note_pt: Bergamota e laranja sobre coco cremoso, ylang-ylang e
-    sândalo. Quente e solar em vez de fresco, por isso confirme que gosta de
-    coco antes de avançar.
-  inspired_by_note_pt: Aquele mesmo calor cremoso de coco especiado, mais rico na
-    base e com projeção mais assertiva.
+  blind_buy_note_pt: "Bergamota e laranja sobre coco cremoso, ylang-ylang e sândalo. Quente e solar, uma escolha encantadora para os fãs de coco."
+  inspired_by_note_pt: "O mesmo calor cremoso de coco especiado do Gris Charnel da BDK Parfums."
   name_pt: Lattafa Musamam White Intense EDP 100ml
-  description_short_pt: Um EDP unissexo exótico e sedutor, que abre com bergamota
-    especiada e laranja, revela um coração rico de coco cremoso e ylang-ylang
-    sobre ambroxan e assenta em sândalo quente e benjoim. Viciante, sofisticado
-    e constantemente elogiado, o frasco da serpente merece toda a reputação que
-    tem.
+  description_short_pt: "Um floral oriental quente e cremoso: bergamota e laranja abrem para coco e ylang-ylang, assentes em sândalo, benjoim e almíscar."
   description_full_pt: >-
-    <p>O Musamam White Intense é imediatamente reconhecível pelo seu
-    impressionante frasco de serpente branca, e o perfume lá dentro está à
-    altura da embalagem. Abre com bergamota e laranja iluminadas por especiarias
-    quentes, uma introdução viva e ligeiramente exótica que passa depressa e dá
-    lugar ao verdadeiro carácter do perfume. É no coração que o Musamam White
-    Intense conquista os seus seguidores: coco e ylang-ylang envolvidos em
-    ambroxan criam algo simultaneamente cremoso, floral e moderno. É rico sem
-    ser pesado, exótico sem ser autoritário. O mahonial acrescenta uma dimensão
-    suave, quase aquática e floral, que mantém o conjunto sofisticado em vez de
-    doce.</p>
+    <p>O Musamam White Intense é quente, cremoso e beijado pelo sol, com um coração suave de coco.</p>
 
-    <p>A secagem assenta em sândalo quente e benjoim, suave, ligeiramente resinosa e rente à pele. O efeito geral já foi descrito como um spa de luxo envolvido em tecido caro: limpo e sensual ao mesmo tempo. Na nossa opinião, é um dos lançamentos de destaque da Lattafa. O desempenho é sólido, entre 6 e 10 horas na pele.</p>
-  ysp_thoughts_pt: <p>O Musamam White Intense explodiu nas comunidades de
-    perfumaria em 2023 e 2024 por boas razões. A combinação de coco especiado e
-    cremoso, ylang-ylang e ambroxan é genuinamente cativante e fica no
-    território do Gris Charnel da BDK, um perfume que custa mais de 175 € e que
-    ganhou credibilidade a sério no nicho. Para o dia a dia, o Musamam é a
-    alternativa a que recorreríamos sem hesitar. As fotografias do frasco de
-    serpente tornaram-no famoso nas redes sociais, mas o perfume teria
-    encontrado o seu público de qualquer forma. A 100ml por este preço, é um
-    valor excecional para algo tão distinto. Se quer um oriental que pareça caro
-    e que se note, este é o caminho mais direto.</p>
+    <p>Bergamota, laranja e especiarias abrem luminosas e convidativas. Coco, ylang-ylang, ambroxan e mahonial formam o coração, e a base de sândalo, benjoim e almíscar é macia e envolvente.</p>
+
+    <p>A projeção é moderada e a duração chega às 6-10 horas, uma escolha encantadora para noites, jantares a dois e todo o ano.</p>
+  ysp_thoughts_pt: >-
+    <p>Temos o Musamam White Intense para quem adora um coco cremoso e especiado. É rico e reconfortante, com uma base de sândalo e benjoim suave e luxuosa.</p>
+
+    <p>Unissexo e versátil ao longo das estações, é um frasco a que apetece voltar sempre.</p>
+  best_for_pt: "Noite, Encontros, Outono/Inverno, Todo o ano"
 es:
-  blind_buy_note_es: Bergamota y naranja sobre coco cremoso, ylang-ylang y
-    sándalo. Cálido y solar en lugar de fresco, así que confirma que te gusta el
-    coco antes de decidirte.
-  inspired_by_note_es: Ese mismo calor cremoso de coco especiado, más rico en el
-    fondo y con una proyección más rotunda.
+  blind_buy_note_es: "Bergamota y naranja sobre coco cremoso, ylang-ylang y sándalo. Cálido y solar, una elección encantadora para los fans del coco."
+  inspired_by_note_es: "El mismo calor cremoso de coco especiado que Gris Charnel de BDK Parfums."
   name_es: Lattafa Musamam White Intense EDP 100ml
-  description_short_es: Un EDP unisex exótico y seductor, que abre con bergamota
-    especiada y naranja, revela un corazón rico de coco cremoso y ylang-ylang
-    sobre ambroxan y se asienta en sándalo cálido y benjuí. Adictivo,
-    sofisticado y constantemente elogiado, el frasco de la serpiente merece toda
-    la reputación que tiene.
+  description_short_es: "Un floral oriental cálido y cremoso: bergamota y naranja se abren a coco e ylang-ylang, sobre sándalo, benjuí y almizcle."
   description_full_es: >-
-    <p>Musamam White Intense es reconocible al instante por su llamativo frasco
-    de serpiente blanca, y el perfume que hay dentro está a la altura del
-    empaque. Abre con bergamota y naranja iluminadas por especias cálidas, una
-    introducción viva y algo exótica que pasa rápido y da paso al verdadero
-    carácter del perfume. Es en el corazón donde Musamam White Intense conquista
-    a sus seguidores: coco y ylang-ylang envueltos en ambroxan crean algo
-    simultáneamente cremoso, floral y moderno. Es rico sin ser pesado, exótico
-    sin ser autoritario. El mahonial añade una dimensión suave, casi acuática y
-    floral, que mantiene el conjunto sofisticado en lugar de dulce.</p>
+    <p>Musamam White Intense es cálido, cremoso y besado por el sol, con un corazón suave de coco.</p>
 
-    <p>La bajada se asienta en sándalo cálido y benjuí, suave, ligeramente resinosa y pegada a la piel. El efecto general se ha descrito como un spa de lujo envuelto en tejido caro: limpio y sensual a la vez. En nuestra opinión, es uno de los lanzamientos destacados de Lattafa. El rendimiento es sólido, entre 6 y 10 horas en piel.</p>
-  ysp_thoughts_es: <p>Musamam White Intense explotó en las comunidades de
-    perfumería en 2023 y 2024 por buenas razones. La combinación de coco
-    especiado y cremoso, ylang-ylang y ambroxan es genuinamente cautivadora y se
-    sitúa en el territorio del Gris Charnel de BDK, un perfume que cuesta más de
-    175 € y que se ha ganado credibilidad de verdad en el nicho. Para el día a
-    día, Musamam es la alternativa a la que recurriríamos sin dudar. Las fotos
-    del frasco de serpiente lo hicieron famoso en redes sociales, pero el
-    perfume habría encontrado su público de todos modos. A 100ml por este
-    precio, es un valor excepcional para algo tan distintivo. Si quieres un
-    oriental que parezca caro y que se note, este es el camino más directo.</p>
+    <p>Bergamota, naranja y especias abren luminosas y acogedoras. Coco, ylang-ylang, ambroxan y mahonial forman el corazón, y el fondo de sándalo, benjuí y almizcle es suave y envolvente.</p>
+
+    <p>La proyección es moderada y la duración llega a las 6-10 horas, una elección encantadora para noches, citas y todo el año.</p>
+  ysp_thoughts_es: >-
+    <p>Tenemos Musamam White Intense para quien ama un coco cremoso y especiado. Es rico y reconfortante, con un fondo de sándalo y benjuí suave y lujoso.</p>
+
+    <p>Unisex y versátil a lo largo de las estaciones, es un frasco al que apetece volver siempre.</p>
+  best_for_es: "Noche, Citas, Otoño/Invierno, Todo el año"
 ---

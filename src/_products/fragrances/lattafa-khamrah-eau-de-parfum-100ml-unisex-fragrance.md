@@ -10,12 +10,12 @@ badge: Bestseller
 featured: true
 published: true
 date_added: 2026-05-28
-best_for: Evening wear, autumn/winter, special occasions
+best_for: "Evening wear, Autumn/Winter, Special occasions"
 season:
   - Autumn
   - Winter
   - Spring
-blind_buy_rating: Niche & Specific
+blind_buy_rating: Universal Crowd-Pleaser
 char_fresh: 1
 longevity: 8–12+ hours
 projection: Strong — use 1–2 sprays
@@ -25,53 +25,34 @@ gallery:
   - /products/lattafa/khamrah/1-60.jpeg
   - /products/lattafa/khamrah/2-60.jpeg
   - /products/lattafa/khamrah/3-60.jpeg
-description_full: >
-  <p>Rich, spiced, and deeply indulgent — Khamrah is Lattafa at their most
-  opulent, and one of the most celebrated Arabic fragrances of the last few
-  years.</p>
+description_full: >-
+  <p>Khamrah is rich, spiced and deeply indulgent, Lattafa at their most opulent and one of the most popular Arabian fragrances around.</p>
 
-  <p>The name draws from the Arabic word for something intoxicating, and the fragrance lives up to it. The opening delivers citrusy bergamot framed by warm, velvety cinnamon and nutmeg — immediate, confident, and impossible to ignore. The heart deepens into dates, praline, and tuberose: a creamy, almost edible warmth that sits somewhere between a spiced Arabian pastry and a fine cognac. The base then delivers a sumptuous trail of vanilla, tonka bean, myrrh, benzoin, and precious amberwood — resinous, smoky, and extraordinarily long-lasting.</p>
+  <p>Bergamot, cinnamon and nutmeg open warm and velvety. Dates, praline, tuberose and mahonial make the heart creamy and almost edible, somewhere between a spiced Arabian pastry and a fine cognac, and the base of vanilla, tonka bean, benzoin, myrrh, amberwood and akigalawood is resinous, smooth and long-lasting.</p>
 
-  <p>This is unambiguously a cold-weather, evening fragrance. It's bold, it projects, and it demands a little restraint — one or two sprays is genuinely enough. In fragrance circles it's often compared to Kilian's Angels' Share, with Khamrah being spicier and fruitier, carrying that cinnamon-dates signature over a rich resinous amber base — at a fraction of the price.</p>
+  <p>Projection is strong and longevity runs 8-12+ hours, made for autumn and winter evenings and special occasions. One or two sprays are all it takes to make an impression.</p>
+ysp_thoughts: >-
+  <p>Khamrah is a true staple of the Arabian gourmand world, and it's easy to see why. The cinnamon-and-dates opening is irresistible, and the resinous vanilla and amber dry-down is pure comfort.</p>
 
-  <p>If you want a fragrance that makes people stop and ask what you're wearing, this is it.</p>
-ysp_thoughts: >
-  <p>Khamrah is one of those fragrances you smell once and immediately
-  understand the hype. We tried it, fully expected it to be overhyped, and came
-  away genuinely impressed.</p>
-
-  <p>The spiced opening is bold and the dry-down is extraordinary — deep, resinous, and the kind of warmth that stays with you for hours. It lasts days on clothing. Performance-wise, it comfortably beats fragrances costing five times the price.</p>
-
-  <p>A word of warning we pass on to every customer: go easy with it. This is not a five-spray fragrance. One or two on pulse points is all you need — it will do the rest. Get that right and it's one of the best things you'll smell all winter.</p>
-inspired_by_note: same cognac-vanilla-cinnamon gourmand warmth, richer sillage
+  <p>A couple of sprays on the pulse points is all you need, and it will keep you company all evening. It's a true staple for anyone who loves a warm, spiced gourmand.</p>
+inspired_by_note: "The same cognac-vanilla-cinnamon gourmand warmth as Kilian Angels' Share."
 exclude_from_feed: false
 pt:
   name_pt: Lattafa Khamrah 100ml
-  description_short_pt: Rico, especiado e profundamente indulgente. Um dos
-    perfumes árabes mais aclamados, com uma abertura intensa de canela e tâmaras
-    e uma base resinosa extraordinária.
+  description_short_pt: "Um gourmand especiado muito popular: canela, noz-moscada e bergamota abrem para tâmaras, praliné e tuberosa, assentes em baunilha, fava-tonka, benjoim e mirra."
   description_full_pt: >-
-    <p>Rico, especiado e profundamente indulgente, o Khamrah é a Lattafa no seu
-    registo mais opulento e um dos perfumes árabes mais aclamados dos últimos
-    anos.</p>
+    <p>O Khamrah é rico, especiado e profundamente indulgente, a Lattafa no seu registo mais opulento e um dos perfumes árabes mais populares da atualidade.</p>
 
-    <p>O nome vem da palavra árabe para algo inebriante, e o perfume faz jus a isso. A abertura traz bergamota cítrica enquadrada por canela e noz-moscada quentes e aveludadas: imediata, confiante e impossível de ignorar. O coração aprofunda-se em tâmaras, praliné e tuberosa, um calor cremoso e quase comestível, algures entre um doce árabe especiado e um bom conhaque. A base entrega depois um rasto sumptuoso de baunilha, fava tonka, mirra, benjoim e amberwood precioso: resinoso, fumado e de duração extraordinária.</p>
+    <p>Bergamota, canela e noz-moscada abrem quentes e aveludadas. Tâmaras, praliné, tuberosa e mahonial tornam o coração cremoso e quase comestível, algures entre um doce árabe especiado e um bom conhaque, e a base de baunilha, fava-tonka, benjoim, mirra, amberwood e akigalawood é resinosa, suave e duradoura.</p>
 
-    <p>É, sem margem para dúvidas, um perfume de tempo frio e de noite. É intenso, projeta bem e exige alguma contenção: uma ou duas borrifadelas são genuinamente suficientes. Nos meios da perfumaria é frequentemente comparado ao Angels’ Share da Kilian, sendo o Khamrah mais especiado e mais frutado, com aquela assinatura de canela e tâmaras sobre uma base rica de âmbar resinoso, por uma fração do preço.</p>
-
-    <p>Se procura um perfume que faça as pessoas pararem para perguntar o que está a usar, é este.</p>
+    <p>A projeção é forte e a duração chega às 8-12+ horas, feito para noites de outono e inverno e ocasiões especiais. Uma ou duas borrifadelas bastam para deixar marca.</p>
   ysp_thoughts_pt: >-
-    <p>O Khamrah é um daqueles perfumes que se cheira uma vez e se percebe logo
-    o entusiasmo à volta dele. Experimentámo-lo à espera de o achar
-    sobrevalorizado e ficámos genuinamente impressionados.</p>
+    <p>O Khamrah é um verdadeiro clássico dos gourmands árabes, e percebe-se porquê. A abertura de canela e tâmaras é irresistível, e a secagem resinosa de baunilha e âmbar é puro conforto.</p>
 
-    <p>A abertura especiada é intensa e a secagem é extraordinária: profunda, resinosa, com aquele tipo de calor que fica connosco durante horas. Na roupa dura dias. Em termos de desempenho, supera com folga perfumes que custam cinco vezes mais.</p>
-
-    <p>Um aviso que damos a todos os clientes: vá com calma. Este não é um perfume de cinco borrifadelas. Uma ou duas nos pontos de pulsação são tudo o que precisa, o resto faz-se sozinho. Acerte nisso e será das melhores coisas que vai cheirar durante todo o inverno.</p>
-  blind_buy_note_pt: Canela intensa e tâmaras sobre um âmbar resinoso e espesso.
-    Compre com confiança se os gourmands especiados são o seu mundo, e vá com
-    calma, uma ou duas borrifadelas chegam mesmo.
-  inspired_by_note_pt: o mesmo calor gourmand de conhaque, baunilha e canela, com sillage mais rico
+    <p>Duas borrifadelas nos pontos de pulsação chegam e fazem-lhe companhia a noite toda. É um verdadeiro clássico para quem adora um gourmand quente e especiado.</p>
+  blind_buy_note_pt: "Canela intensa e tâmaras sobre um âmbar resinoso e espesso. Um gourmand especiado muito popular, perfeito se o seu mundo são os gourmands especiados."
+  inspired_by_note_pt: "O mesmo calor gourmand de conhaque, baunilha e canela do Angels' Share da Kilian."
+  best_for_pt: "Noite, Outono/Inverno, Ocasiões especiais"
 ebay_url: ""
 brand: Lattafa
 char_sweet: 5
@@ -79,31 +60,20 @@ heart_notes: Dates, Praline, Tuberose, Mahonial
 origin: UAE
 es:
   name_es: Lattafa Khamrah 100ml
-  description_short_es: Rico, especiado y profundamente goloso. Uno de los
-    perfumes árabes más aclamados, con una salida intensa de canela y dátiles y
-    un fondo resinoso extraordinario.
+  description_short_es: "Un gourmand especiado muy popular: canela, nuez moscada y bergamota se abren a dátiles, praliné y nardo, sobre vainilla, haba tonka, benjuí y mirra."
   description_full_es: >-
-    <p>Rico, especiado y profundamente goloso, Khamrah es Lattafa en su versión
-    más opulenta y uno de los perfumes árabes más aclamados de los últimos
-    años.</p>
+    <p>Khamrah es rico, especiado y profundamente goloso, Lattafa en su versión más opulenta y uno de los perfumes árabes más populares del momento.</p>
 
-    <p>El nombre procede de la palabra árabe que designa algo embriagador, y el perfume le hace justicia. La salida trae bergamota cítrica enmarcada por canela y nuez moscada cálidas y aterciopeladas: inmediata, segura e imposible de ignorar. El corazón se ahonda en dátiles, praliné y nardo, un calor cremoso y casi comestible que se sitúa entre un dulce árabe especiado y un buen coñac. El fondo despliega después una estela suntuosa de vainilla, haba tonka, mirra, benjuí y amberwood precioso: resinoso, ahumado y de una duración extraordinaria.</p>
+    <p>Bergamota, canela y nuez moscada abren cálidas y aterciopeladas. Dátiles, praliné, nardo y mahonial hacen el corazón cremoso y casi comestible, a medio camino entre un dulce árabe especiado y un buen coñac, y el fondo de vainilla, haba tonka, benjuí, mirra, amberwood y akigalawood es resinoso, suave y duradero.</p>
 
-    <p>Es, sin lugar a dudas, un perfume de tiempo frío y de noche. Es intenso, proyecta bien y pide cierta contención: con una o dos vaporizaciones basta de sobra. En los círculos de perfumería se compara a menudo con Angels’ Share de Kilian, siendo Khamrah más especiado y más afrutado, con esa firma de canela y dátiles sobre un fondo rico de ámbar resinoso, y por una fracción del precio.</p>
-
-    <p>Si buscas un perfume que haga que la gente se pare a preguntarte qué llevas puesto, es este.</p>
+    <p>La proyección es fuerte y la duración llega a las 8-12+ horas, hecho para noches de otoño e invierno y ocasiones especiales. Con una o dos vaporizaciones dejas huella.</p>
   ysp_thoughts_es: >-
-    <p>Khamrah es uno de esos perfumes que hueles una vez y entiendes al momento
-    tanto revuelo. Lo probamos esperando que estuviera sobrevalorado y nos dejó
-    realmente impresionados.</p>
+    <p>Khamrah es un auténtico clásico de los gourmands árabes, y es fácil ver por qué. La salida de canela y dátiles es irresistible, y el fondo resinoso de vainilla y ámbar es puro confort.</p>
 
-    <p>La salida especiada es intensa y el fondo es extraordinario: profundo, resinoso, con ese tipo de calidez que te acompaña durante horas. En la ropa aguanta días. En rendimiento, supera con holgura a perfumes que cuestan cinco veces más.</p>
-
-    <p>Un aviso que damos a todos nuestros clientes: ve con calma. Este no es un perfume de cinco vaporizaciones. Con una o dos en los puntos de pulso tienes de sobra, el resto lo hace solo. Acierta con eso y será de lo mejor que huelas en todo el invierno.</p>
-  blind_buy_note_es: Canela intensa y dátiles sobre un ámbar resinoso y espeso.
-    Cómpralo con confianza si los gourmand especiados son lo tuyo, y ve con
-    calma, con una o dos vaporizaciones basta.
-  inspired_by_note_es: el mismo calor gourmand de coñac, vainilla y canela, con una estela más rica
+    <p>Un par de vaporizaciones en los puntos de pulso es todo lo que necesitas y te acompañará toda la noche. Es un clásico para quien ama un gourmand cálido y especiado.</p>
+  blind_buy_note_es: "Canela intensa y dátiles sobre un ámbar resinoso y denso. Un gourmand especiado muy popular, perfecto si los gourmands especiados son lo tuyo."
+  inspired_by_note_es: "El mismo calor gourmand de coñac, vainilla y canela que Angels' Share de Kilian."
+  best_for_es: "Noche, Otoño/Invierno, Ocasiones especiales"
 accords:
   - spicy
   - gourmand
@@ -116,9 +86,7 @@ custom_badge: ""
 stock_quantity: 11
 expected_date: November
 fragrance_family: Oriental Spicy / Gourmand
-blind_buy_note: Bold cinnamon and dates over a thick resinous amber. Buy
-  confidently if spiced gourmands are your world, and go easy with it, one or
-  two sprays is genuinely enough.
+blind_buy_note: "Bold cinnamon and dates over a thick resinous amber. A hugely popular spiced gourmand, perfect if spiced gourmands are your world."
 char_versatile: 2
 base_notes: Vanilla, Tonka Bean, Benzoin, Myrrh, Amberwood, Akigalawood
 amazon_url: ""
@@ -129,7 +97,6 @@ char_unique: 4
 top_notes: Cinnamon, Nutmeg, Bergamot
 accords_text: vanilla, gourmand, sweet, spicy, amber, tonka, woody, resinous, cinnamon, warm
 image_main: /products/lattafa/khamrah/1-60.jpeg
-description_short: Rich, spiced and deeply indulgent. One of the most celebrated
-  Arabic fragrances — bold cinnamon-dates opening, extraordinary resinous base.
+description_short: "A hugely popular spiced gourmand: cinnamon, nutmeg and bergamot open onto dates, praline and tuberose, resting on vanilla, tonka bean, benzoin and myrrh."
 inspired_by_name: Kilian Angels' Share
 ---

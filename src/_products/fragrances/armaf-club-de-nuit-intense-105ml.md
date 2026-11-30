@@ -10,7 +10,7 @@ badge: Popular
 featured: true
 published: true
 date_added: 2026-08-07
-best_for: Evening wear, cooler seasons, formal and smart-casual occasions
+best_for: "Evening wear, Formal occasions, Smart-casual, Spring, Autumn, Winter"
 season:
   - Spring
   - Autumn
@@ -25,59 +25,34 @@ gallery:
   - /products/armaf/club-de-nuit-intense-man/club-de-nuit-image-3.jpeg
   - /images/uploads/club-de-nuit-image-2.png
   - /products/armaf/club-de-nuit-intense-man/club-de-nuit-image-1.jpeg
-description_full: >
-  <p>There's a reason Club de Nuit Intense Man has become one of the most
-  talked-about fragrances on the internet — and it has nothing to do with its
-  price.</p>
+description_full: >-
+  <p>Club de Nuit Intense Man is one of Armaf's best-known fragrances, and it's easy to see why. It's bold, fruity-smoky and instantly recognisable, with a character that has made it a favourite among fragrance fans.</p>
 
-  <p>Launched in 2015, this woody-spicy fragrance opens with a bright, energetic burst of lemon, pineapple, bergamot, black currant, and apple — a citrus-fruit opening that's confident and immediately attention-grabbing.</p>
+  <p>The opening is a bright burst of lemon, pineapple, bergamot, blackcurrant and apple, juicy and energetic. The heart adds rose, birch and jasmine for a smoky, masculine depth, and the base of musk, ambergris, patchouli and vanilla gives a warm, smooth finish with a woody, smoky character.</p>
 
-  <p>The heart softens into birch, jasmine, and rose, adding a masculine depth that keeps things from ever feeling sharp or one-dimensional. Then the base takes over: a smooth, full-bodied foundation of ambergris, musk, patchouli, and vanilla that lingers long after everything else has settled.</p>
+  <p>Projection is strong and longevity runs to 8–12 hours, so it carries from the first spray to the end of the evening. It's a great fit for spring, autumn and winter, and for evenings, formal occasions and smart-casual days alike.</p>
+ysp_thoughts: >-
+  <p>Club de Nuit Intense Man is one of the best-known names in men's value fragrance, and it earns its place on our shelf. The pineapple-and-birch opening is memorable, and the smoky, ambery dry-down is what keeps people coming back.</p>
 
-  <p>Performance is where this fragrance has built its reputation. Projection is strong in the first few hours, longevity regularly hits the 8–12 hour mark on skin, and the dry-down — smoky, warm, and quietly sophisticated — is genuinely excellent.</p>
-
-  <p>CDNIM (as it's known in fragrance circles) is widely regarded as one of the finest value propositions in men's fragrance. At this price point, it's almost unreasonably good. Suitable for evening wear, cooler weather, and any occasion where you want to leave an impression.</p>
-ysp_thoughts: >
-  <p>We carry a lot of fragrances, but Club de Nuit Intense Man is in a
-  different category. It's one of those bottles that gets brought up every time
-  someone asks "what's the best value men's fragrance you can buy?" — and the
-  answer is almost always this.</p>
-
-  <p>The dry-down is genuinely special. It takes 20–30 minutes to fully settle, but once it does, you get a warm, smoky, woody base that punches well above its price bracket. It lasts all day, projects properly, and consistently draws compliments.</p>
-
-  <p>We tried it ourselves before listing it. It now gets worn regularly. That's usually all we need to know.</p>
-inspired_by_note: same smoky birch, pineapple and oakmoss DNA — one of the
-  closest comparisons in perfumery
+  <p>With strong projection and 8–12 hours of wear, it covers a long day, and the fruity-smoky character works for evenings, formal occasions and smart-casual days. It's also a lovely entry point for anyone discovering Arabian fragrances.</p>
+inspired_by_note: "Often compared to Creed Aventus for the same pineapple-and-smoky-birch character."
 exclude_from_feed: true
 pt:
   name_pt: Armaf Club de Nuit Intense 105ml
-  description_short_pt: Um dos perfumes masculinos com melhor relação
-    qualidade-preço do mercado. Abertura intensa de cítricos e fruta, secagem
-    excecional e 8 a 12 horas de duração.
+  description_short_pt: "Um dos perfumes de excelente relação qualidade-preço mais celebrados da perfumaria masculina. Uma abertura luminosa de limão, ananás e groselha negra dá lugar a bétula fumada e a uma base quente de almíscar, âmbar-cinzento e baunilha. Projeção forte e 8–12 horas de duração."
   description_full_pt: >-
-    <p>Há uma razão para o Club de Nuit Intense Man se ter tornado um dos
-    perfumes mais comentados da internet, e não tem nada a ver com o preço.</p>
+    <p>O Club de Nuit Intense Man é um dos perfumes mais conhecidos da Armaf, e é fácil perceber porquê. É ousado, frutado e fumado, imediatamente reconhecível, com um carácter que o tornou um favorito entre os apreciadores de perfumes.</p>
 
-    <p>Lançado em 2015, este perfume amadeirado e especiado abre com uma explosão luminosa e enérgica de limão, ananás, bergamota, groselha preta e maçã. É uma abertura cítrica e frutada, confiante e que chama a atenção de imediato.</p>
+    <p>A abertura é uma explosão luminosa de limão, ananás, bergamota, groselha negra e maçã, suculenta e energética. O coração acrescenta rosa, bétula e jasmim para uma profundidade fumada e masculina, e a base de almíscar, âmbar-cinzento, patchouli e baunilha dá um final quente e suave, com carácter amadeirado e fumado.</p>
 
-    <p>O coração suaviza-se em bétula, jasmim e rosa, acrescentando uma profundidade masculina que impede o conjunto de alguma vez soar agressivo ou unidimensional. Depois entra a base: um alicerce suave e encorpado de âmbar cinzento, almíscar, patchouli e baunilha, que permanece muito depois de tudo o resto ter assentado.</p>
-
-    <p>É no desempenho que este perfume construiu a sua reputação. A projeção é forte nas primeiras horas, a duração atinge regularmente as 8 a 12 horas na pele, e a secagem, fumada, quente e discretamente sofisticada, é genuinamente excelente.</p>
-
-    <p>O CDNIM, como é conhecido nos meios da perfumaria, é amplamente considerado uma das melhores propostas de valor da perfumaria masculina. Por este preço, é quase bom demais para ser verdade. Indicado para a noite, para tempo mais fresco e para qualquer ocasião em que queira deixar marca.</p>
+    <p>A projeção é forte e a duração chega às 8–12 horas, por isso acompanha-o desde a primeira borrifadela até ao fim da noite. Encaixa muito bem na primavera, no outono e no inverno, e tanto em noites e ocasiões formais como em dias smart-casual.</p>
   ysp_thoughts_pt: >-
-    <p>Temos muitos perfumes, mas o Club de Nuit Intense Man está noutra
-    categoria. É um daqueles frascos que aparece sempre que alguém pergunta qual
-    é o melhor perfume masculino pelo dinheiro, e a resposta é quase sempre
-    esta.</p>
+    <p>O Club de Nuit Intense Man é um dos nomes mais conhecidos dos perfumes masculinos com excelente relação qualidade-preço e merece o seu lugar na nossa prateleira. A abertura de ananás e bétula fica na memória, e a secagem fumada e âmbar é o que faz as pessoas voltar.</p>
 
-    <p>A secagem é genuinamente especial. Demora 20 a 30 minutos a assentar por completo, mas quando assenta revela uma base quente, fumada e amadeirada muito acima do seu escalão de preço. Dura o dia todo, projeta como deve ser e recolhe elogios com regularidade.</p>
-
-    <p>Experimentámo-lo antes de o colocar à venda. Hoje faz parte do uso regular cá de casa. Normalmente, é tudo o que precisamos de saber.</p>
-  blind_buy_note_pt: A compra às cegas mais segura que temos. Frutado, fumado e
-    amplamente adorado, e ainda não conhecemos ninguém que não goste.
-  inspired_by_note_pt: O mesmo ADN de bétula fumada, ananás e musgo de carvalho,
-    uma das comparações mais próximas de toda a perfumaria
+    <p>Com projeção forte e 8–12 horas de duração, aguenta um dia inteiro, e o carácter frutado e fumado resulta bem em noites, ocasiões formais e dias smart-casual. É também uma excelente porta de entrada para quem está a descobrir os perfumes árabes.</p>
+  blind_buy_note_pt: "Ananás e limão frutados sobre bétula fumada e almíscar quente. Um perfume masculino que agrada a quase todos e é fácil de adorar."
+  inspired_by_note_pt: "Frequentemente comparado com o Aventus da Creed pelo mesmo carácter de ananás e bétula fumada."
+  best_for_pt: "Noite, Ocasiões formais, Smart-casual, Primavera, Outono, Inverno"
 ebay_url: ""
 brand: Armaf
 char_sweet: 2
@@ -85,35 +60,20 @@ heart_notes: Rose, Birch, Jasmine
 origin: UAE
 es:
   name_es: Armaf Club de Nuit Intense 105ml
-  description_short_es: Uno de los perfumes masculinos con mejor relación
-    calidad-precio del mercado. Salida intensa de cítricos y fruta, fondo
-    excepcional y entre 8 y 12 horas de duración.
+  description_short_es: "Uno de los perfumes de mejor relación calidad-precio más celebrados de la perfumería masculina. Una salida luminosa de limón, piña y grosella negra da paso a abedul ahumado y a un fondo cálido de almizcle, ámbar gris y vainilla. Proyección fuerte y 8–12 horas de duración."
   description_full_es: >-
-    <p>Hay un motivo por el que Club de Nuit Intense Man se ha convertido en uno
-    de los perfumes más comentados de internet, y no tiene nada que ver con su
-    precio.</p>
+    <p>Club de Nuit Intense Man es uno de los perfumes más conocidos de Armaf, y es fácil ver por qué. Es atrevido, afrutado y ahumado, inmediatamente reconocible, con un carácter que lo ha convertido en favorito entre los aficionados a los perfumes.</p>
 
-    <p>Lanzado en 2015, este perfume amaderado y especiado abre con una explosión luminosa y enérgica de limón, piña, bergamota, grosella negra y manzana. Es una salida cítrica y afrutada, segura de sí misma y que llama la atención de inmediato.</p>
+    <p>La salida es una explosión luminosa de limón, piña, bergamota, grosella negra y manzana, jugosa y enérgica. El corazón añade rosa, abedul y jazmín para una profundidad ahumada y masculina, y el fondo de almizcle, ámbar gris, pachulí y vainilla da un final cálido y suave, de carácter amaderado y ahumado.</p>
 
-    <p>El corazón se suaviza con abedul, jazmín y rosa, y aporta una profundidad masculina que evita en todo momento que el conjunto resulte agresivo o plano. Después toma el relevo el fondo: una base suave y con cuerpo de ámbar gris, almizcle, pachulí y vainilla que permanece mucho después de que todo lo demás se haya asentado.</p>
-
-    <p>El rendimiento es lo que ha dado fama a este perfume. La proyección es fuerte durante las primeras horas, la duración alcanza con regularidad las 8 a 12 horas en piel, y el fondo, ahumado, cálido y discretamente sofisticado, es realmente excelente.</p>
-
-    <p>El CDNIM, como se lo conoce en los círculos de perfumería, está considerado una de las mejores relaciones calidad-precio de la perfumería masculina. A este precio, resulta casi demasiado bueno. Ideal para la noche, para el tiempo fresco y para cualquier ocasión en la que quieras dejar huella.</p>
+    <p>La proyección es fuerte y la duración llega a las 8–12 horas, así que te acompaña desde la primera vaporización hasta el final de la noche. Encaja muy bien en primavera, otoño e invierno, y tanto en noches y ocasiones formales como en días smart-casual.</p>
   ysp_thoughts_es: >-
-    <p>Trabajamos con muchos perfumes, pero Club de Nuit Intense Man juega en
-    otra liga. Es uno de esos frascos que sale a relucir cada vez que alguien
-    pregunta cuál es el mejor perfume masculino por su precio, y la respuesta
-    casi siempre es esta.</p>
+    <p>Club de Nuit Intense Man es uno de los nombres más conocidos de los perfumes masculinos de gran relación calidad-precio y se merece su sitio en nuestra estantería. La salida de piña y abedul se queda en la memoria, y el fondo ahumado y ambarino es lo que hace que la gente repita.</p>
 
-    <p>El fondo es realmente especial. Tarda entre 20 y 30 minutos en asentarse del todo, pero cuando lo hace aparece una base cálida, ahumada y amaderada muy por encima de su rango de precio. Dura todo el día, proyecta como es debido y recibe elogios constantemente.</p>
-
-    <p>Lo probamos nosotros mismos antes de ponerlo a la venta. Hoy forma parte del uso habitual de la casa. Normalmente, con eso nos basta.</p>
-  blind_buy_note_es: La compra a ciegas más segura que tenemos. Afrutado, ahumado
-    y ampliamente querido, y todavía no hemos conocido a nadie a quien no le
-    guste.
-  inspired_by_note_es: El mismo ADN de abedul ahumado, piña y musgo de roble, una
-    de las comparaciones más cercanas de toda la perfumería
+    <p>Con proyección fuerte y 8–12 horas de duración, aguanta un día entero, y su carácter afrutado y ahumado funciona en noches, ocasiones formales y días smart-casual. Es además una gran puerta de entrada para quien está descubriendo los perfumes árabes.</p>
+  blind_buy_note_es: "Piña y limón afrutados sobre abedul ahumado y almizcle cálido. Un perfume masculino que gusta a casi todos y es fácil de querer."
+  inspired_by_note_es: "A menudo se compara con Aventus de Creed por su mismo carácter de piña y abedul ahumado."
+  best_for_es: "Noche, Ocasiones formales, Smart-casual, Primavera, Otoño, Invierno"
 accords:
   - woody
   - spicy
@@ -126,8 +86,7 @@ custom_badge: ""
 stock_quantity: 5
 expected_date: ""
 fragrance_family: Woody Spicy
-blind_buy_note: The safest blind buy we stock. Fruity, smoky and widely loved,
-  and we have yet to meet anyone who dislikes it.
+blind_buy_note: "Fruity pineapple and lemon over smoky birch and warm musk. A crowd-pleasing, easy-to-love men's fragrance."
 char_versatile: 3
 base_notes: Musk, Ambergris, Patchouli, Vanilla
 amazon_url: ""
@@ -138,8 +97,6 @@ char_unique: 3
 top_notes: Lemon, Pineapple, Bergamot, Black Currant, Apple
 accords_text: citrus, fructured, leather, smoked, woody, aromatic, sweet, fresh, musked
 image_main: /images/uploads/club-de-nuit-image-3.jpeg
-description_short: One of the most celebrated value fragrances in men's
-  perfumery. Bold citrus-fruit opening, exceptional dry-down, 8–12 hour
-  longevity.
+description_short: "One of the most celebrated value fragrances in men's perfumery. A bright lemon, pineapple and blackcurrant opening gives way to smoky birch and a warm musk, ambergris and vanilla base. Strong projection and 8–12 hours of wear."
 inspired_by_name: Creed Aventus
 ---

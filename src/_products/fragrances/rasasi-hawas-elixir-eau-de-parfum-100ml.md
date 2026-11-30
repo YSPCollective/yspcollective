@@ -11,7 +11,7 @@ stock_status: sold_out
 featured: false
 published: true
 date_added: 2026-06-02
-best_for: Evening wear, cooler seasons, date night, autumn/winter
+best_for: "Evening wear, Date night, Autumn/Winter"
 char_sweet: 4
 char_fresh: 3
 char_masculine: 3
@@ -29,77 +29,56 @@ gallery:
   - /images/uploads/hawas-elixir-perfume-100ml-edp-rasasi-162791967.jpeg
   - /images/uploads/hawas-elixir-perfume-100ml-edp-rasasi-162791771.jpeg
   - /images/uploads/hawas-elixir-perfume-100ml-edp-rasasi-169880839.jpeg
-description_short: A modern aquatic-oriental from Dubai's Rasasi — fresh and
-  magnetic in equal measure. Hawas Elixir takes the wildly popular original
-  Hawas and deepens it into something richer, more seductive, and
-  longer-lasting.
-description_full: >
-  <p>Rasasi Hawas Elixir Eau de Parfum is the elevated companion to one of the
-  most talked-about Arabian fragrances of recent years.</p>
+description_short: "A bold aquatic oriental: mint, bergamot and artemisia open onto dark chocolate, lavender and benzoin, resting on vanilla, tonka bean and white musk."
+description_full: >-
+  <p>Hawas Elixir is bold, sweet and magnetic, an aquatic oriental with a dark chocolate heart.</p>
 
-  <p>Where the original Hawas leaned fresh and aquatic, the Elixir version adds a darker, more sensual dimension — warm spices and ambergris deepen the marine opening, while a base of woods, musk, and subtle vanilla creates a dry-down that's smooth, modern, and genuinely compelling.</p>
+  <p>Mint, bergamot and artemisia open cool and invigorating. Dark chocolate, lavender and benzoin make the heart rich and aromatic, and the base of vanilla, tonka bean and white musk is smooth and long-lasting.</p>
 
-  <p>The result is a fragrance that bridges the gap between Western-style fresh masculines and the warmth of Arabian perfumery. Projection is confident without being aggressive, and longevity consistently delivers 8–10+ hours.</p>
+  <p>Projection is strong and longevity runs 8-10 hours, made for evenings, date nights and cooler months.</p>
+ysp_thoughts: >-
+  <p>We stock Hawas Elixir for anyone who loves a fragrance with real presence. The fresh mint opening against the dark chocolate and vanilla is a striking combination.</p>
 
-  <p>Versatile enough for daytime but with enough depth to carry into the evening. Works across seasons, particularly strong in spring and autumn.</p>
-ysp_thoughts: >
-  <p>Hawas already had our attention — it's one of those fragrances that
-  genuinely surprised us when we first tried it.</p>
-
-  <p>The Elixir takes everything we liked about the original and adds a warmth and depth that makes it feel more considered, more grown-up.</p>
-
-  <p>It sits in that rare sweet spot where it's fresh enough to wear casually but rich enough to feel like a proper evening fragrance. We stocked this because we'd wear it ourselves — and that's always the starting point for what ends up on our shelves.</p>
+  <p>Unisex and confident, it's a great pick for evenings out.</p>
 inspired_by_name: Jean Paul Gaultier Le Male Elixir
-inspired_by_note: shares the same sophisticated DNA as JPG Le Male Elixir, but
-  with a unique Middle Eastern twist and enhanced performance.
+inspired_by_note: "The same sophisticated DNA as Jean Paul Gaultier Le Male Elixir, with a unique Middle Eastern twist."
 gtin: "614514331057"
+season:
+  - Autumn
+  - Winter
+blind_buy_rating: Know Your Notes
 pt:
-  inspired_by_note_pt: partilha o mesmo ADN sofisticado do JPG Le Male Elixir, mas
-    com uma volta do Médio Oriente muito própria e desempenho superior.
+  inspired_by_note_pt: "O mesmo ADN sofisticado do Le Male Elixir da Jean Paul Gaultier, com uma volta muito própria do Médio Oriente."
   name_pt: Rasasi Hawas Elixir Eau de Parfum 100ml
-  description_short_pt: Um aquático oriental moderno da Rasasi, do Dubai, fresco e
-    magnético em igual medida. O Hawas Elixir pega no Hawas original,
-    imensamente popular, e aprofunda-o em algo mais rico, mais sedutor e mais
-    duradouro.
+  description_short_pt: "Um oriental aquático ousado: hortelã, bergamota e artemísia abrem para chocolate negro, lavanda e benjoim, assentes em baunilha, fava-tonka e almíscar branco."
   description_full_pt: >-
-    <p>O Rasasi Hawas Elixir Eau de Parfum é o companheiro elevado de um dos
-    perfumes árabes mais comentados dos últimos anos.</p>
+    <p>O Hawas Elixir é ousado, doce e magnético, um oriental aquático com um coração de chocolate negro.</p>
 
-    <p>Onde o Hawas original apostava no fresco e no aquático, a versão Elixir acrescenta uma dimensão mais escura e sensual. Especiarias quentes e âmbar cinzento aprofundam a abertura marinha, enquanto uma base de madeiras, almíscar e uma baunilha subtil cria uma secagem suave, moderna e genuinamente cativante.</p>
+    <p>Hortelã, bergamota e artemísia abrem frescas e revigorantes. Chocolate negro, lavanda e benjoim tornam o coração rico e aromático, e a base de baunilha, fava-tonka e almíscar branco é suave e duradoura.</p>
 
-    <p>O resultado é um perfume que faz a ponte entre os frescos masculinos de estilo ocidental e o calor da perfumaria árabe. A projeção é confiante sem ser agressiva, e a duração entrega de forma consistente 8 a 10 horas ou mais.</p>
-
-    <p>Versátil o suficiente para o dia, mas com profundidade suficiente para seguir pela noite. Funciona em todas as estações, e é particularmente forte na primavera e no outono.</p>
+    <p>A projeção é forte e a duração chega às 8-10 horas, feito para noites, jantares a dois e meses mais frescos.</p>
   ysp_thoughts_pt: >-
-    <p>O Hawas já tinha a nossa atenção. É um daqueles perfumes que nos
-    surpreendeu genuinamente quando o experimentámos pela primeira vez.</p>
+    <p>Temos o Hawas Elixir para quem adora uma fragrância com verdadeira presença. A abertura fresca de hortelã contra o chocolate negro e a baunilha é uma combinação marcante.</p>
 
-    <p>O Elixir pega em tudo aquilo de que gostámos no original e acrescenta um calor e uma profundidade que o fazem parecer mais pensado e mais adulto.</p>
-
-    <p>Fica naquele ponto raro em que é fresco o suficiente para usar de forma casual mas rico o suficiente para parecer um perfume de noite a sério. Trouxemo-lo porque nós próprios o usaríamos, e esse é sempre o ponto de partida para o que acaba nas nossas prateleiras.</p>
+    <p>Unissexo e confiante, é uma ótima escolha para noites de saída.</p>
+  best_for_pt: "Noite, Encontros, Outono/Inverno"
+  blind_buy_note_pt: "Hortelã e bergamota sobre chocolate negro, lavanda e baunilha. Ousado, fresco e doce, um destaque para as noites."
 es:
-  inspired_by_note_es: comparte el mismo ADN sofisticado del JPG Le Male Elixir,
-    pero con un giro de Oriente Medio muy propio y un rendimiento superior.
+  inspired_by_note_es: "El mismo ADN sofisticado que Le Male Elixir de Jean Paul Gaultier, con un giro muy propio de Oriente Medio."
   name_es: Rasasi Hawas Elixir Eau de Parfum 100ml
-  description_short_es: Un acuático oriental moderno de Rasasi, de Dubái, fresco y
-    magnético a partes iguales. Hawas Elixir toma el Hawas original, enormemente
-    popular, y lo profundiza en algo más rico, más seductor y más duradero.
+  description_short_es: "Un oriental acuático atrevido: menta, bergamota y artemisa se abren a chocolate negro, lavanda y benjuí, sobre vainilla, haba tonka y almizcle blanco."
   description_full_es: >-
-    <p>Rasasi Hawas Elixir Eau de Parfum es el compañero elevado de uno de los
-    perfumes árabes más comentados de los últimos años.</p>
+    <p>Hawas Elixir es atrevido, dulce y magnético, un oriental acuático con un corazón de chocolate negro.</p>
 
-    <p>Donde el Hawas original apostaba por lo fresco y lo acuático, la versión Elixir añade una dimensión más oscura y sensual. Especias cálidas y ámbar gris profundizan la salida marina, mientras que un fondo de maderas, almizcle y una vainilla sutil crea una bajada suave, moderna y genuinamente cautivadora.</p>
+    <p>Menta, bergamota y artemisa abren frescas y vigorizantes. Chocolate negro, lavanda y benjuí hacen el corazón rico y aromático, y el fondo de vainilla, haba tonka y almizcle blanco es suave y duradero.</p>
 
-    <p>El resultado es un perfume que tiende un puente entre los frescos masculinos de estilo occidental y la calidez de la perfumería árabe. La proyección es segura sin ser agresiva, y la duración entrega de forma constante 8 a 10 horas o más.</p>
-
-    <p>Versátil para el día, pero con profundidad suficiente para continuar por la noche. Funciona en todas las estaciones, y es especialmente fuerte en primavera y otoño.</p>
+    <p>La proyección es fuerte y la duración llega a las 8-10 horas, hecho para noches, citas y meses más frescos.</p>
   ysp_thoughts_es: >-
-    <p>Hawas ya tenía nuestra atención. Es uno de esos perfumes que nos
-    sorprendió de verdad cuando lo probamos por primera vez.</p>
+    <p>Tenemos Hawas Elixir para quien ama una fragancia con verdadera presencia. La salida fresca de menta frente al chocolate negro y la vainilla es una combinación llamativa.</p>
 
-    <p>El Elixir toma todo lo que nos gustaba del original y añade una calidez y una profundidad que lo hacen parecer más meditado y más adulto.</p>
-
-    <p>Se sitúa en ese punto raro en el que es lo bastante fresco para llevarlo de forma casual pero lo bastante rico para sentirse como un perfume de noche de verdad. Lo trajimos porque nosotros mismos lo llevaríamos, y ese es siempre el punto de partida de lo que acaba en nuestras estanterías.</p>
+    <p>Unisex y seguro de sí mismo, es una gran elección para salidas nocturnas.</p>
+  best_for_es: "Noche, Citas, Otoño/Invierno"
+  blind_buy_note_es: "Menta y bergamota sobre chocolate negro, lavanda y vainilla. Atrevido, fresco y dulce, un fijo para las noches."
 accords:
   - vanilla
   - aromatic
@@ -116,4 +95,5 @@ stock_quantity: 0
 fragrance_family: Aquatic Oriental
 char_versatile: 3
 base_notes: Vanilla, Tonka Bean, White Musk
+blind_buy_note: "Mint and bergamot over dark chocolate, lavender and vanilla. Bold, fresh and sweet, a standout for evenings."
 ---

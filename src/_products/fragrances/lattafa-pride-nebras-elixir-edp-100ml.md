@@ -16,14 +16,13 @@ featured: false
 published: true
 date_added: 2026-10-27
 fragrance_family: Oriental Vanilla Gourmand
-best_for: Daytime, Date night, Autumn/Winter
+best_for: "Daytime, Date night, Autumn/Winter"
 season:
   - Autumn
   - Winter
   - Spring
 blind_buy_rating: Know Your Notes
-blind_buy_note: Milk candy and whipped cream over sugar cane and vanilla. Very
-  sweet and creamy, so best if you love gourmands.
+blind_buy_note: "Milk candy and whipped cream over sugar cane and vanilla. Very sweet and creamy, a treat for gourmand lovers."
 char_sweet: 5
 char_fresh: 1
 char_masculine: 1
@@ -40,18 +39,17 @@ vegan: false
 image_main: /images/uploads/nebras-elixir___2.webp
 gallery:
   - /images/uploads/nebras-elixir___250918.webp
-description_short: >-
-  A very sweet, creamy gourmand. Milk candy and whipped cream open it, with sugar cane and heliotrope and a soft vanilla and musk base.
+description_short: "A sweet, creamy vanilla gourmand: milk candy and whipped cream open onto sugar cane and heliotrope, resting on vanilla, musk and ambroxan."
 description_full: >-
-  <p>Nebras Elixir opens with milk candy and whipped cream, sweet and playful from the first spray.</p>
+  <p>Pride Nebras Elixir is pure dessert, a sweet, creamy vanilla gourmand with a candy-like sparkle.</p>
 
-  <p>Sugar cane and powdery heliotrope sit at the heart, then vanilla, musk and ambroxan give it a smooth, soft dry-down.</p>
+  <p>Milk candy and whipped cream open soft and indulgent. Sugar cane and heliotrope shape the heart, and the base of vanilla, musk and ambroxan is smooth, warm and cuddly.</p>
 
-  <p>A dessert-style scent with a clean finish, best suited to cooler days and evenings.</p>
+  <p>Projection is moderate and longevity runs 6-8 hours, lovely for daytime, date nights and autumn and winter.</p>
 ysp_thoughts: >-
-  <p>This is a true sugar-lover's scent, with milk candy and whipped cream leading into a soft vanilla base. Comforting, creamy and easy to wear.</p>
+  <p>We stock Pride Nebras Elixir for gourmand lovers who want something properly sweet and creamy. The milk candy and whipped cream opening is playful and delicious, and the vanilla base keeps it cosy.</p>
 
-  <p>If you love a dessert-style gourmand with a clean, soft finish, it's a cosy, feel-good pick for cooler days and evenings.</p>
+  <p>Unisex and easy to wear, it's a treat for anyone with a sweet tooth.</p>
 amazon_url: ""
 inspired_by_name: ""
 inspired_by_note: ""
@@ -61,36 +59,32 @@ gtin: "6290362348054"
 exclude_from_feed: false
 pt:
   name_pt: Lattafa Pride Nebras Elixir Eau de Parfum 100ml
-  best_for_pt: Dia, Encontros, Outono/Inverno
-  blind_buy_note_pt: >-
-    Rebuçado de leite e chantilly sobre cana-de-açúcar e baunilha. Muito doce e cremoso, por isso é melhor se adora gourmands.
-  description_short_pt: >-
-    Um gourmand muito doce e cremoso. Abre com rebuçado de leite e chantilly, com cana-de-açúcar e heliotrópio e uma base suave de baunilha e almíscar.
+  best_for_pt: "Dia, Encontros, Outono/Inverno"
+  blind_buy_note_pt: "Rebuçado de leite e chantilly sobre cana-de-açúcar e baunilha. Muito doce e cremoso, um mimo para os amantes de gourmands."
+  description_short_pt: "Um gourmand de baunilha doce e cremoso: rebuçado de leite e chantilly abrem para cana-de-açúcar e heliotrópio, assentes em baunilha, almíscar e ambroxan."
   description_full_pt: >-
-    <p>O Nebras Elixir abre com rebuçado de leite e chantilly, doce e divertido desde a primeira borrifadela.</p>
+    <p>O Pride Nebras Elixir é pura sobremesa, um gourmand de baunilha doce e cremoso com um brilho de caramelo.</p>
 
-    <p>Cana-de-açúcar e heliotrópio empoado ficam no coração, e depois baunilha, almíscar e ambroxan dão-lhe uma secagem suave e macia.</p>
+    <p>Rebuçado de leite e chantilly abrem suaves e indulgentes. Cana-de-açúcar e heliotrópio moldam o coração, e a base de baunilha, almíscar e ambroxan é suave, quente e aconchegante.</p>
 
-    <p>Um perfume ao estilo sobremesa com um final limpo, mais indicado para dias e noites mais frescos.</p>
+    <p>A projeção é moderada e a duração chega às 6-8 horas, encantador para o dia, jantares a dois, outono e inverno.</p>
   ysp_thoughts_pt: >-
-    <p>Este é um verdadeiro perfume para quem adora açúcar, com rebuçado de leite e chantilly a darem lugar a uma base suave de baunilha. Reconfortante, cremoso e fácil de usar.</p>
+    <p>Temos o Pride Nebras Elixir para os amantes de gourmands que querem algo bem doce e cremoso. A abertura de rebuçado de leite e chantilly é divertida e deliciosa, e a base de baunilha mantém-no acolhedor.</p>
 
-    <p>Se adora um gourmand ao estilo sobremesa com um final limpo e suave, é uma escolha aconchegante e bem-disposta para dias e noites mais frescos.</p>
+    <p>Unissexo e fácil de usar, é um mimo para quem tem queda por doces.</p>
 es:
   name_es: Lattafa Pride Nebras Elixir Eau de Parfum 100ml
-  best_for_es: Día, Citas, Otoño/Invierno
-  blind_buy_note_es: >-
-    Caramelo de leche y nata montada sobre caña de azúcar y vainilla. Muy dulce y cremoso, así que es mejor si adoras los gourmand.
-  description_short_es: >-
-    Un gourmand muy dulce y cremoso. Abre con caramelo de leche y nata montada, con caña de azúcar y heliotropo y un fondo suave de vainilla y almizcle.
+  best_for_es: "Día, Citas, Otoño/Invierno"
+  blind_buy_note_es: "Caramelo de leche y nata montada sobre caña de azúcar y vainilla. Muy dulce y cremoso, un capricho para los amantes de los gourmands."
+  description_short_es: "Un gourmand de vainilla dulce y cremoso: caramelo de leche y nata montada se abren a caña de azúcar y heliotropo, sobre vainilla, almizcle y ambroxan."
   description_full_es: >-
-    <p>Nebras Elixir abre con caramelo de leche y nata montada, dulce y juguetón desde la primera vaporización.</p>
+    <p>Pride Nebras Elixir es puro postre, un gourmand de vainilla dulce y cremoso con un destello de caramelo.</p>
 
-    <p>Caña de azúcar y heliotropo empolvado forman el corazón, y después vainilla, almizcle y ambroxan le dan un fondo suave y mullido.</p>
+    <p>Caramelo de leche y nata montada abren suaves e indulgentes. Caña de azúcar y heliotropo dan forma al corazón, y el fondo de vainilla, almizcle y ambroxan es suave, cálido y acogedor.</p>
 
-    <p>Un perfume estilo postre con un final limpio, más indicado para días y noches más frescos.</p>
+    <p>La proyección es moderada y la duración llega a las 6-8 horas, encantador para el día, citas, otoño e invierno.</p>
   ysp_thoughts_es: >-
-    <p>Este es un auténtico perfume para quien adora el azúcar, con caramelo de leche y nata montada que dan paso a un fondo suave de vainilla. Reconfortante, cremoso y fácil de llevar.</p>
+    <p>Tenemos Pride Nebras Elixir para los amantes de los gourmands que quieren algo bien dulce y cremoso. La salida de caramelo de leche y nata montada es divertida y deliciosa, y el fondo de vainilla lo mantiene acogedor.</p>
 
-    <p>Si adoras un gourmand estilo postre con un final limpio y suave, es una elección acogedora y de buen rollo para días y noches más frescos.</p>
+    <p>Unisex y fácil de llevar, es un capricho para quien tiene un punto goloso.</p>
 ---

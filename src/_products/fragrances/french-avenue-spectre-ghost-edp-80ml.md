@@ -16,13 +16,13 @@ featured: true
 published: true
 date_added: 2026-08-07
 fragrance_family: Woody Aromatic Spicy
-best_for: Office, Casual, Close-wear/personal scent
+best_for: "Office, Casual, Close-wear/personal scent"
 season:
   - Spring
   - Autumn
   - Winter
 blind_buy_rating: Universal Crowd-Pleaser
-blind_buy_note: Sharp ginger and bergamot over creamy vanilla and cedar. Easy to wear across most of the year and hard to get wrong.
+blind_buy_note: "Ginger and bergamot over creamy vanilla and cedar. Smooth, easy to wear across most of the year and very easy to enjoy."
 char_sweet: 3
 char_fresh: 3
 char_masculine: 4
@@ -39,22 +39,17 @@ vegan: false
 image_main: /images/uploads/spectre-ghost.webp
 gallery:
   - /images/uploads/spectre-ghost___2.webp
-description_short: A refined, close-wearing fragrance opening with ginger,
-  cardamom and bergamot, a fruity-floral pink pepper heart, and a smooth
-  vanilla-cedarwood-patchouli base. Subtle by design.
+description_short: "A refined, close-wearing fragrance: ginger, cardamom and bergamot open onto a pink pepper and blackcurrant heart, resting on smooth vanilla, cedarwood and patchouli."
 description_full: >-
-  Spectre Ghost opens with a spiced burst of ginger, cardamom and bergamot -
-  lively without being sharp. The heart softens into pink pepper, blackcurrant
-  and Turkish rose, a fruity-floral combination that keeps things interesting
-  through the middle stage. It settles into a creamy, woody base of vanilla,
-  cedarwood and patchouli, rounded out with amber, benzoin and musk.
+  <p>Spectre Ghost is smooth, understated and quietly stylish, a skin-close fragrance with a spicy-creamy character.</p>
 
+  <p>Ginger, cardamom and bergamot open warm and lively. The heart adds pink pepper, blackcurrant and rose for a fruity-floral twist, and the base of vanilla, cedarwood and patchouli is creamy, woody and comforting.</p>
 
-  True to its name, this is a "ghost" of a fragrance - it lives close to the skin rather than filling a room. It rewards people who like a personal scent that only becomes noticeable up close, rather than something built to project across a space.
-ysp_thoughts: |-
-  <p>We want to set the right expectation on this one: it's a subtle, close-to-skin fragrance rather than a big-projection scent. You may need to be within a couple of inches to really pick it up. The dry-down (vanilla, cedar, patchouli) is genuinely well done and worth wearing it for.</p>
+  <p>It's designed as a soft, close-wearing scent, with 5-7 hours of longevity. A great pick for the office, casual days and cooler months, and for anyone who likes a personal, intimate trail.</p>
+ysp_thoughts: >-
+  <p>Spectre Ghost is for people who like to smell great without announcing it. The ginger-and-vanilla combination is creamy and spicy at once, and the soft projection keeps it intimate.</p>
 
-  <p>It's an easy recommendation for anyone who prefers a personal, low-key daily scent over something loud.</p>
+  <p>Easy to wear across most of the year and a great everyday choice.</p>
 amazon_url: ""
 inspired_by_name: "Nishane Ani "
 inspired_by_note: Spectre Ghost delivers the same rich ginger, warm spice, and
@@ -65,29 +60,35 @@ origin: UAE
 gtin: "6290360372723"
 exclude_from_feed: false
 pt:
-  blind_buy_note_pt: Gengibre intenso e bergamota sobre baunilha cremosa e cedro. Fácil de usar quase todo o ano e difícil de errar.
+  blind_buy_note_pt: "Gengibre e bergamota sobre baunilha cremosa e cedro. Suave, fácil de usar durante a maior parte do ano e muito fácil de apreciar."
   inspired_by_note_pt: 'O Spectre Ghost traz a mesma assinatura de gengibre rico, especiarias quentes e baunilha cremosa do Ani da Nishane, mas dispensa a abertura verde e afiada do original a favor de um primeiro spray mais suave.'
   name_pt: French Avenue Spectre Ghost Eau de Parfum 80ml
-  description_short_pt: 'Um perfume refinado e de uso rente à pele, que abre com gengibre, cardamomo e bergamota, tem um coração frutado e floral de pimenta rosa e assenta numa base suave de baunilha, cedro e patchouli. Discreto por opção.'
-  description_full_pt: |-
-    O Spectre Ghost abre com uma explosão especiada de gengibre, cardamomo e bergamota, viva sem ser afiada. O coração suaviza-se em pimenta rosa, groselha preta e rosa turca, uma combinação frutada e floral que mantém o interesse na fase intermédia. Assenta numa base cremosa e amadeirada de baunilha, cedro e patchouli, arredondada com âmbar, benjoim e almíscar.
+  description_short_pt: "Um perfume refinado, junto à pele: gengibre, cardamomo e bergamota abrem para um coração de pimenta rosa e groselha negra, assente em baunilha suave, cedro e patchouli."
+  description_full_pt: >-
+    <p>O Spectre Ghost é suave, discreto e elegante sem fazer alarde, um perfume junto à pele com um carácter especiado e cremoso.</p>
 
-    Fiel ao nome, este é um perfume fantasma. Vive rente à pele em vez de encher uma sala. Recompensa quem gosta de um perfume pessoal, que só se nota de perto, em vez de algo construído para projetar por todo o espaço.
-  ysp_thoughts_pt: |-
-    <p>Queremos criar a expectativa certa sobre este: é um perfume discreto e rente à pele, e não um perfume de grande projeção. Pode ser preciso estar a poucos centímetros para o apanhar bem. A secagem de baunilha, cedro e patchouli está genuinamente bem feita e justifica o uso.</p>
+    <p>Gengibre, cardamomo e bergamota abrem quentes e vivos. O coração acrescenta pimenta rosa, groselha negra e rosa para um toque floral frutado, e a base de baunilha, cedro e patchouli é cremosa, amadeirada e reconfortante.</p>
 
-    <p>É uma recomendação fácil para quem prefere um perfume diário pessoal e discreto a algo ruidoso.</p>
+    <p>Foi pensado como um aroma suave e junto à pele, com 5-7 horas de duração. Uma ótima escolha para o escritório, dias casuais e meses mais frescos, e para quem gosta de um rasto pessoal e íntimo.</p>
+  ysp_thoughts_pt: >-
+    <p>O Spectre Ghost é para quem gosta de cheirar muito bem sem o anunciar. A combinação de gengibre e baunilha é cremosa e especiada ao mesmo tempo, e a projeção suave mantém-no íntimo.</p>
+
+    <p>Fácil de usar durante a maior parte do ano e uma ótima escolha para o dia a dia.</p>
+  best_for_pt: "Escritório, Casual, Perfume pessoal junto à pele"
 es:
-  blind_buy_note_es: Jengibre intenso y bergamota sobre vainilla cremosa y cedro. Fácil de llevar casi todo el año y difícil de errar.
+  blind_buy_note_es: "Jengibre y bergamota sobre vainilla cremosa y cedro. Suave, fácil de llevar durante la mayor parte del año y muy fácil de disfrutar."
   inspired_by_note_es: 'Spectre Ghost trae la misma firma de jengibre rico, especias cálidas y vainilla cremosa del Ani de Nishane, pero prescinde de la salida verde y afilada del original a favor de un primer vaporizado más suave.'
   name_es: French Avenue Spectre Ghost Eau de Parfum 80ml
-  description_short_es: 'Un perfume refinado y de uso pegado a la piel, que abre con jengibre, cardamomo y bergamota, despliega un corazón frutal y floral de pimienta rosa y descansa sobre un fondo suave de vainilla, cedro y pachulí. Discreto por decisión.'
-  description_full_es: |-
-    Spectre Ghost abre con una explosión especiada de jengibre, cardamomo y bergamota, viva sin ser afilada. El corazón se suaviza con pimienta rosa, grosella negra y rosa turca, una combinación frutal y floral que mantiene el interés en la fase intermedia. Se asienta en un fondo cremoso y amaderado de vainilla, cedro y pachulí, redondeado con ámbar, benjuí y almizcle.
+  description_short_es: "Un perfume refinado y cercano a la piel: jengibre, cardamomo y bergamota se abren a un corazón de pimienta rosa y grosella negra, sobre vainilla suave, cedro y pachulí."
+  description_full_es: >-
+    <p>Spectre Ghost es suave, discreto y elegante sin hacer ruido, un perfume cercano a la piel con un carácter especiado y cremoso.</p>
 
-    Fiel a su nombre, este es un perfume fantasma. Vive pegado a la piel en lugar de llenar una sala. Recompensa a quien disfruta de un perfume personal, que solo se nota de cerca, en lugar de algo construido para proyectar por todo el espacio.
-  ysp_thoughts_es: |-
-    <p>Queremos crear la expectativa correcta sobre este: es un perfume discreto y pegado a la piel, y no uno de gran proyección. Puede que haga falta estar a pocos centímetros para captarlo bien. El fondo de vainilla, cedro y pachulí está genuinamente bien hecho y justifica llevarlo.</p>
+    <p>Jengibre, cardamomo y bergamota abren cálidos y vivos. El corazón añade pimienta rosa, grosella negra y rosa para un toque floral afrutado, y el fondo de vainilla, cedro y pachulí es cremoso, amaderado y reconfortante.</p>
 
-    <p>Es una recomendación fácil para quien prefiere un perfume diario personal y discreto antes que algo ruidoso.</p>
+    <p>Está pensado como un aroma suave y cercano a la piel, con 5-7 horas de duración. Una gran elección para la oficina, los días casuales y los meses más frescos, y para quien disfruta de una estela personal e íntima.</p>
+  ysp_thoughts_es: >-
+    <p>Spectre Ghost es para quien quiere oler muy bien sin anunciarlo. La combinación de jengibre y vainilla es cremosa y especiada a la vez, y la proyección suave lo mantiene íntimo.</p>
+
+    <p>Fácil de llevar durante la mayor parte del año y una gran elección para el día a día.</p>
+  best_for_es: "Oficina, Casual, Perfume personal cercano a la piel"
 ---

@@ -14,14 +14,14 @@ stock_quantity: 3
 featured: false
 published: true
 date_added: 2026-06-02
-best_for: Evening wear, all seasons, special occasions, date night
+best_for: "Evening wear, Special occasions, Date night, All seasons"
 season:
   - Spring
   - Summer
   - Autumn
   - Winter
 blind_buy_rating: Niche & Specific
-blind_buy_note: 'Taif rose with dark plum, saffron and smoky incense. Rose this dominant divides a room, so it is one for people who already wear rose.'
+blind_buy_note: "Taif rose with dark plum, saffron and smoky incense. A rich, regal rose, made for people who love rose."
 char_sweet: 3
 char_fresh: 2
 char_masculine: 3
@@ -42,25 +42,17 @@ gallery:
   - /images/uploads/swiss-arabian-enigma-of-taif-4.jpeg
   - /images/uploads/swiss-arabian-enigma-of-taif-5.jpeg
   - /images/uploads/swiss-arabian-enigma-of-taif-6.jpeg
-description_short: A warm, rosy oriental from one of Dubai's most respected
-  fragrance houses. Enigma of Taif captures the legendary Taif rose of Saudi
-  Arabia — rich, velvety, and deeply complex. Long-lasting and distinctly
-  Arabian in character.
-description_full: >
-  <p>Swiss Arabian Enigma of Taif is an ode to the Taif rose, grown in the
-  mountains of Saudi Arabia and considered the most prized rose in the Arab
-  world. This EDP opens with a lush, powdery rose heart, layered over warm oud,
-  amber, and musk — creating a rich, enveloping scent that evolves beautifully
-  on skin. Bottled in Swiss Arabian's signature elegant packaging, it's a
-  fragrance that feels both ceremonial and wearable. Expect 8–10+ hours of
-  longevity and exceptional projection in the opening hours. Suited to cooler
-  weather and evening wear, though its depth carries effortlessly into day.</p>
-ysp_thoughts: >
-  <p>Taif rose is to Arabian perfumery what Grasse is to French — it's the
-  benchmark. Swiss Arabian has been crafting in Dubai since 1974 and this is one
-  of their most refined expressions. If you're curious about true Arabian rose
-  perfumery without paying niche European prices, this is the one to start with.
-  We chose it because it converts — customers who smell it, buy it.</p>
+description_short: "A lavish Taif rose oriental: cardamom, pink pepper and plum open onto Taif rose, saffron and olibanum, resting on oakwood, molasses and amber."
+description_full: >-
+  <p>Enigma of Taif is a luxurious floral oriental built around the legendary Taif rose, rich, dark and unforgettable.</p>
+
+  <p>Cardamom, black pepper, pink pepper, elemi and plum open spicy and jewel-like. Taif rose, saffron, violet, osmanthus and olibanum form a deep, velvety heart, and the base of oakwood, molasses, vetiver, amber and labdanum is sweet, smoky and long-lasting.</p>
+
+  <p>Projection is strong and longevity runs 7-12+ hours, made for evenings, special occasions and date nights in any season.</p>
+ysp_thoughts: >-
+  <p>We stock Enigma of Taif for rose lovers who want the real Arabian experience. The Taif rose is front and centre, wrapped in saffron, plum and smoky incense for a rich, regal feel.</p>
+
+  <p>It's an extrait with great presence, a statement fragrance for special evenings.</p>
 inspired_by_name: ""
 inspired_by_note: ""
 gtin: "6295124050275"
@@ -74,15 +66,33 @@ accords:
 fragrance_family: Floral Oriental
 base_notes: Oakwood, Molasses, Vetiver, Amber, Labdanum
 pt:
-  blind_buy_note_pt: 'Rosa de Taif com ameixa escura, açafrão e incenso fumado. Uma rosa tão dominante divide qualquer sala, por isso é um perfume para quem já usa rosa.'
+  blind_buy_note_pt: "Rosa de Taif com ameixa escura, açafrão e incenso fumado. Uma rosa rica e majestosa, feita para quem adora rosa."
   name_pt: Swiss Arabian Enigma of Taif Extrait de Parfum
-  description_short_pt: 'Um oriental quente e rosado de uma das casas de perfumaria mais respeitadas do Dubai. O Enigma of Taif capta a lendária rosa de Taif da Arábia Saudita, rica, aveludada e profundamente complexa. De longa duração e de carácter distintamente árabe.'
-  description_full_pt: '<p>O Swiss Arabian Enigma of Taif é uma ode à rosa de Taif, cultivada nas montanhas da Arábia Saudita e considerada a rosa mais valiosa do mundo árabe. Este EDP abre com um coração de rosa exuberante e apolvilhado, sobreposto a oud quente, âmbar e almíscar, criando um perfume rico e envolvente que evolui lindamente na pele. Engarrafado na elegante embalagem de assinatura da Swiss Arabian, é um perfume que parece ao mesmo tempo cerimonial e usável. Conte com 8 a 10 horas de duração ou mais e uma projeção excecional nas primeiras horas. Indicado para tempo mais fresco e para a noite, embora a sua profundidade se prolongue sem esforço pelo dia.</p>'
-  ysp_thoughts_pt: '<p>A rosa de Taif é para a perfumaria árabe o que Grasse é para a francesa: é a referência. A Swiss Arabian trabalha no Dubai desde 1974 e esta é uma das suas expressões mais refinadas. Se tem curiosidade sobre a verdadeira perfumaria árabe de rosa sem pagar preços de nicho europeu, é por aqui que se começa. Escolhemo-lo porque funciona: quem o cheira, leva-o.</p>'
+  description_short_pt: "Um oriental suntuoso de rosa de Taif: cardamomo, pimenta rosa e ameixa abrem para rosa de Taif, açafrão e olíbano, assentes em madeira de carvalho, melaço e âmbar."
+  description_full_pt: >-
+    <p>O Enigma of Taif é um floral oriental luxuoso construído em torno da lendária rosa de Taif, rico, escuro e inesquecível.</p>
+
+    <p>Cardamomo, pimenta preta, pimenta rosa, elemi e ameixa abrem especiados e cintilantes como joias. Rosa de Taif, açafrão, violeta, osmanthus e olíbano formam um coração profundo e aveludado, e a base de madeira de carvalho, melaço, vetiver, âmbar e lábdano é doce, fumada e duradoura.</p>
+
+    <p>A projeção é forte e a duração chega às 7-12+ horas, feito para noites, ocasiões especiais e jantares a dois em qualquer estação.</p>
+  ysp_thoughts_pt: >-
+    <p>Temos o Enigma of Taif para os amantes de rosa que querem a verdadeira experiência árabe. A rosa de Taif está em destaque, envolvida em açafrão, ameixa e incenso fumado para um ar rico e majestoso.</p>
+
+    <p>É um extrato com grande presença, uma fragrância de assinatura para noites especiais.</p>
+  best_for_pt: "Noite, Ocasiões especiais, Encontros, Todo o ano"
 es:
-  blind_buy_note_es: 'Rosa de Taif con ciruela oscura, azafrán e incienso ahumado. Una rosa tan dominante divide cualquier sala, así que es un perfume para quien ya lleva rosa.'
+  blind_buy_note_es: "Rosa de Taif con ciruela oscura, azafrán e incienso ahumado. Una rosa rica y majestuosa, hecha para quienes aman la rosa."
   name_es: Swiss Arabian Enigma of Taif Extrait de Parfum
-  description_short_es: 'Un oriental cálido y rosado de una de las casas de perfumería más respetadas de Dubái. Enigma of Taif capta la legendaria rosa de Taif de Arabia Saudí, rica, aterciopelada y profundamente compleja. De larga duración y de carácter marcadamente árabe.'
-  description_full_es: '<p>Swiss Arabian Enigma of Taif es una oda a la rosa de Taif, cultivada en las montañas de Arabia Saudí y considerada la rosa más valiosa del mundo árabe. Este EDP abre con un corazón de rosa exuberante y empolvado, superpuesto a oud cálido, ámbar y almizcle, creando un perfume rico y envolvente que evoluciona maravillosamente en la piel. Embotellado en el elegante empaque de firma de Swiss Arabian, es un perfume que se siente a la vez ceremonial y llevable. Cuenta con 8 a 10 horas de duración o más y una proyección excepcional en las primeras horas. Indicado para tiempo fresco y para la noche, aunque su profundidad se prolonga sin esfuerzo durante el día.</p>'
-  ysp_thoughts_es: '<p>La rosa de Taif es para la perfumería árabe lo que Grasse es para la francesa: es la referencia. Swiss Arabian trabaja en Dubái desde 1974 y esta es una de sus expresiones más refinadas. Si sientes curiosidad por la verdadera perfumería árabe de rosa sin pagar precios de nicho europeo, es por aquí por donde se empieza. Lo elegimos porque funciona: quien lo huele, se lo lleva.</p>'
+  description_short_es: "Un oriental suntuoso de rosa de Taif: cardamomo, pimienta rosa y ciruela se abren a rosa de Taif, azafrán y olíbano, sobre madera de roble, melaza y ámbar."
+  description_full_es: >-
+    <p>Enigma of Taif es un floral oriental lujoso construido alrededor de la legendaria rosa de Taif, rico, oscuro e inolvidable.</p>
+
+    <p>Cardamomo, pimienta negra, pimienta rosa, elemí y ciruela abren especiados y brillantes como joyas. Rosa de Taif, azafrán, violeta, osmanthus y olíbano forman un corazón profundo y aterciopelado, y el fondo de madera de roble, melaza, vetiver, ámbar y ládano es dulce, ahumado y duradero.</p>
+
+    <p>La proyección es fuerte y la duración llega a las 7-12+ horas, hecho para noches, ocasiones especiales y citas en cualquier estación.</p>
+  ysp_thoughts_es: >-
+    <p>Tenemos Enigma of Taif para los amantes de la rosa que quieren la auténtica experiencia árabe. La rosa de Taif es la protagonista, envuelta en azafrán, ciruela e incienso ahumado para un aire rico y majestuoso.</p>
+
+    <p>Es un extracto con gran presencia, una fragancia de firma para noches especiales.</p>
+  best_for_es: "Noche, Ocasiones especiales, Citas, Todo el año"
 ---

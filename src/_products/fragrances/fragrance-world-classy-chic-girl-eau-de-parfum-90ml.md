@@ -14,12 +14,12 @@ featured: false
 published: true
 date_added: 2026-06-17
 fragrance_family: Amber Floral Gourmand
-best_for: Evening, Autumn, Winter, Date Night
+best_for: "Evening, Date night, Autumn, Winter"
 season:
   - Autumn
   - Winter
 blind_buy_rating: Universal Crowd-Pleaser
-blind_buy_note: 'Roasted coffee, almond and cacao, done the crowd-pleasing way. A safe buy for anyone who likes the Good Girl family.'
+blind_buy_note: "Roasted coffee, almond and cacao with white florals in the heart. A warm, crowd-pleasing gourmand and a lovely pick for anyone who enjoys sweet, floral evening scents."
 char_sweet: 4
 char_fresh: 1
 char_masculine: 1
@@ -38,61 +38,52 @@ image_main: /images/uploads/fragrance-world-classy-chic-1.webp
 gallery:
   - /images/uploads/fragrance-world-classy-chic-1.webp
   - /images/uploads/fragrance-world-classy-chic-2.webp
-description_short: The bold dual-character scent made famous by Carolina Herrera
-  Good Girl, reimagined by Fragrance World at an accessible price. Almond and
-  coffee over a lush tuberose and jasmine heart, with an addictive tonka, cacao
-  and praline dry-down.
-description_full: >
-  <p>Classy Chic Girl is built around one of the most recognisable note pyramids
-  in modern perfumery — the same DNA that made Carolina Herrera Good Girl a
-  global bestseller. If you love that fragrance but not the price tag, this is
-  the conversation you've been waiting to have.</p>
+description_short: "A glamorous gourmand with almond and coffee over a lush tuberose and jasmine heart, finishing in a creamy tonka, cacao and praline dry-down."
+description_full: >-
+  <p>Classy Chic Girl is a rich, feminine gourmand that wraps almond, coffee and white flowers in warm, creamy sweetness.</p>
 
-  <p>The opening is confident and distinctive: bitter almond and roasted coffee cut through bright bergamot and lemon, creating that instantly recognisable contrast of edgy darkness and fresh citrus. It doesn't smell cheap — it smells deliberate.</p>
+  <p>The opening pairs almond and coffee with bergamot and lemon for a bright, aromatic start. The heart is a bouquet of tuberose, jasmine, orange blossom and rose, and the base is where it really indulges: tonka bean, cacao, vanilla and praline, with musk, amber, cinnamon, patchouli and cedar adding warmth and depth.</p>
 
-  <p>The heart is where it earns its reputation. Tuberose, Sambac jasmine, orange blossom and rose create a luminous, slightly intoxicating floral core — feminine without being delicate, opulent without being heavy.</p>
+  <p>Projection is moderate and longevity runs 6-9 hours, so it's easy to wear without overwhelming a room. A lovely choice for evenings, date nights, and autumn and winter days.</p>
+ysp_thoughts: >-
+  <p>Classy Chic Girl is a gorgeous option for anyone who loves sweet, coffee-kissed gourmands with a floral twist. The almond and coffee opening is instantly appealing, and the tuberose heart gives it elegance.</p>
 
-  <p>Then the base takes over and this is where Classy Chic Girl lives. Tonka bean, cacao, vanilla, praline and amber settle into a warm, addictive trail that sits close to the skin and gets better with every hour. Musk, cinnamon and patchouli add depth without sweetness overload.</p>
-
-  <p>A standout choice for evenings, autumn wear, or anyone who wants to smell expensive without paying designer prices.</p>
-ysp_thoughts: >
-  <p>Classy Chic Girl sits in one of our favourite value spots — a note pyramid
-  that the fragrance community knows and loves, at a price that makes it an easy
-  yes. The Good Girl DNA (tuberose + tonka + cacao) is very much present and
-  accounted for.</p>
-
-  <p>We'd recommend this to anyone looking for a confident, evening-ready feminine that won't disappear after an hour. Bottle design is clean and presentable — perfectly gift-worthy.</p>
+  <p>The tonka, cacao and praline base is warm and indulgent without being heavy, and the moderate projection and 6-9 hours of wear make it very easy to enjoy from evening into night.</p>
 inspired_by_name: Carolina Herrera Good Girl
 inspired_by_note: Same iconic note pyramid — almond and coffee opening, tuberose
   and jasmine heart, tonka and cacao dry-down — at a fraction of the price.
 gtin: "6291106486513"
 exclude_from_feed: false
 pt:
-  blind_buy_note_pt: 'Café torrado, amêndoa e cacau, na versão que agrada a toda a gente. Compra segura para quem gosta da família do Good Girl.'
+  blind_buy_note_pt: "Café torrado, amêndoa e cacau com flores brancas no coração. Um gourmand quente que agrada a muita gente e uma ótima escolha para quem gosta de perfumes doces e florais para a noite."
   inspired_by_note_pt: 'A mesma pirâmide olfativa icónica, com abertura de amêndoa e café, coração de tuberosa e jasmim e secagem de tonka e cacau, por uma fração do preço.'
   name_pt: Fragrance World Classy Chic Girl Eau de Parfum 90ml
-  description_short_pt: 'O perfume de duplo carácter que o Good Girl da Carolina Herrera tornou famoso, reimaginado pela Fragrance World a um preço acessível. Amêndoa e café sobre um coração exuberante de tuberosa e jasmim, com uma secagem viciante de tonka, cacau e praliné.'
-  description_full_pt: |-
-    <p>O Classy Chic Girl está construído à volta de uma das pirâmides olfativas mais reconhecíveis da perfumaria moderna, o mesmo ADN que fez do Good Girl da Carolina Herrera um êxito global. Se adora esse perfume mas não o preço, é esta a conversa que andava à espera de ter.</p>
-    <p>A abertura é confiante e distinta: amêndoa amarga e café torrado atravessam bergamota luminosa e limão, criando aquele contraste imediatamente reconhecível entre escuridão arrojada e frescura cítrica. Não cheira a barato, cheira a intencional.</p>
-    <p>É no coração que ganha a sua reputação. Tuberosa, jasmim Sambac, flor de laranjeira e rosa criam um núcleo floral luminoso e ligeiramente inebriante, feminino sem ser delicado, opulento sem ser pesado.</p>
-    <p>Depois a base assume o comando, e é aí que o Classy Chic Girl vive. Fava tonka, cacau, baunilha, praliné e âmbar assentam num rasto quente e viciante que fica rente à pele e melhora a cada hora. O almíscar, a canela e o patchouli acrescentam profundidade sem excesso de doce.</p>
-    <p>Uma escolha de destaque para a noite, para o outono, ou para quem quer cheirar a caro sem pagar preços de designer.</p>
-  ysp_thoughts_pt: |-
-    <p>O Classy Chic Girl fica num dos nossos pontos preferidos em relação qualidade-preço: uma pirâmide olfativa que a comunidade da perfumaria conhece e adora, a um preço que torna a decisão fácil. O ADN do Good Girl, com tuberosa, tonka e cacau, está bem presente.</p>
-    <p>Recomendamo-lo a quem procura um feminino confiante e pronto para a noite, que não desapareça ao fim de uma hora. O design do frasco é limpo e apresentável, e serve perfeitamente para oferecer.</p>
+  description_short_pt: "Um gourmand glamoroso com amêndoa e café sobre um coração luxuriante de tuberosa e jasmim, que termina numa secagem cremosa de fava tonka, cacau e praliné."
+  description_full_pt: >-
+    <p>O Classy Chic Girl é um gourmand rico e feminino que envolve amêndoa, café e flores brancas numa doçura quente e cremosa.</p>
+
+    <p>A abertura junta amêndoa e café a bergamota e limão, para um início luminoso e aromático. O coração é um ramo de tuberosa, jasmim, flor de laranjeira e rosa, e a base é onde se entrega por completo: fava tonka, cacau, baunilha e praliné, com almíscar, âmbar, canela, patchouli e cedro a acrescentar calor e profundidade.</p>
+
+    <p>A projeção é moderada e a duração chega às 6-9 horas, por isso é fácil de usar sem dominar uma sala. Uma escolha encantadora para noites, jantares a dois e dias de outono e inverno.</p>
+  ysp_thoughts_pt: >-
+    <p>O Classy Chic Girl é uma opção deslumbrante para quem adora gourmands doces, com um toque de café e um twist floral. A abertura de amêndoa e café é imediatamente apelativa, e o coração de tuberosa dá-lhe elegância.</p>
+
+    <p>A base de fava tonka, cacau e praliné é quente e indulgente sem ser pesada, e a projeção moderada e as 6-9 horas de duração tornam-no muito fácil de apreciar do fim do dia até à noite.</p>
+  best_for_pt: "Noite, Encontros, Outono, Inverno"
 es:
-  blind_buy_note_es: 'Café tostado, almendra y cacao, en la versión que gusta a todo el mundo. Compra segura para quien disfrute de la familia de Good Girl.'
+  blind_buy_note_es: "Café tostado, almendra y cacao con flores blancas en el corazón. Un gourmand cálido que gusta a mucha gente y una gran elección si te gustan los perfumes dulces y florales para la noche."
   inspired_by_note_es: 'La misma pirámide olfativa icónica, con salida de almendra y café, corazón de nardo y jazmín y fondo de tonka y cacao, por una fracción del precio.'
   name_es: Fragrance World Classy Chic Girl Eau de Parfum 90ml
-  description_short_es: 'El perfume de doble carácter que hizo famoso el Good Girl de Carolina Herrera, reimaginado por Fragrance World a un precio accesible. Almendra y café sobre un corazón exuberante de nardo y jazmín, con una bajada adictiva de tonka, cacao y praliné.'
-  description_full_es: |-
-    <p>Classy Chic Girl está construido en torno a una de las pirámides olfativas más reconocibles de la perfumería moderna, el mismo ADN que convirtió al Good Girl de Carolina Herrera en un éxito global. Si adoras ese perfume pero no su precio, esta es la conversación que estabas esperando tener.</p>
-    <p>La salida es segura y distintiva: almendra amarga y café tostado atraviesan bergamota luminosa y limón, creando ese contraste inmediatamente reconocible entre oscuridad audaz y frescor cítrico. No huele a barato, huele a intencionado.</p>
-    <p>Es en el corazón donde se gana su reputación. Nardo, jazmín Sambac, azahar y rosa crean un núcleo floral luminoso y ligeramente embriagador, femenino sin ser delicado, opulento sin ser pesado.</p>
-    <p>Después el fondo toma el mando, y es ahí donde vive Classy Chic Girl. Haba tonka, cacao, vainilla, praliné y ámbar se asientan en una estela cálida y adictiva que se queda pegada a la piel y mejora con cada hora. El almizcle, la canela y el pachulí añaden profundidad sin exceso de dulzor.</p>
-    <p>Una elección destacada para la noche, para el otoño, o para quien quiera oler a caro sin pagar precios de diseñador.</p>
-  ysp_thoughts_es: |-
-    <p>Classy Chic Girl se sitúa en uno de nuestros puntos preferidos de relación calidad-precio: una pirámide olfativa que la comunidad de la perfumería conoce y adora, a un precio que hace fácil la decisión. El ADN de Good Girl, con nardo, tonka y cacao, está bien presente.</p>
-    <p>Lo recomendamos a quien busque un femenino seguro y listo para la noche, que no desaparezca al cabo de una hora. El diseño del frasco es limpio y presentable, y sirve perfectamente para regalar.</p>
+  description_short_es: "Un gourmand glamuroso con almendra y café sobre un corazón exuberante de nardo y jazmín, que termina en un fondo cremoso de haba tonka, cacao y praliné."
+  description_full_es: >-
+    <p>Classy Chic Girl es un gourmand rico y femenino que envuelve almendra, café y flores blancas en una dulzura cálida y cremosa.</p>
+
+    <p>La salida une almendra y café con bergamota y limón, para un comienzo luminoso y aromático. El corazón es un ramo de nardo, jazmín, azahar y rosa, y el fondo es donde se entrega por completo: haba tonka, cacao, vainilla y praliné, con almizcle, ámbar, canela, pachulí y cedro aportando calidez y profundidad.</p>
+
+    <p>La proyección es moderada y la duración llega a las 6-9 horas, así que es fácil de llevar sin invadir una sala. Una elección encantadora para noches, citas y días de otoño e invierno.</p>
+  ysp_thoughts_es: >-
+    <p>Classy Chic Girl es una opción preciosa para quien ama los gourmands dulces, con un toque de café y un giro floral. La salida de almendra y café resulta atractiva al instante, y el corazón de nardo le da elegancia.</p>
+
+    <p>El fondo de haba tonka, cacao y praliné es cálido e indulgente sin ser pesado, y con proyección moderada y 6-9 horas de duración es muy fácil de disfrutar desde el atardecer hasta la noche.</p>
+  best_for_es: "Noche, Citas, Otoño, Invierno"
 ---
