@@ -11,6 +11,7 @@ stock_status: in_stock
 stock_quantity: 9
 expected_date: June 2026
 featured: false
+christmas_gift: true
 published: true
 date_added: 2026-06-17
 fragrance_family: Aromatic Woody

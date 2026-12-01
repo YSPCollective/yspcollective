@@ -38,6 +38,7 @@ module.exports = function(eleventyConfig) {
     'blind_buy_rating','blind_buy_note','season',
     'char_sweet','char_fresh','char_masculine','char_unique','char_versatile',
     'gtin','exclude_from_feed','google_product_category',
+    'christmas_gift',
     'pt','es'
   ];
 

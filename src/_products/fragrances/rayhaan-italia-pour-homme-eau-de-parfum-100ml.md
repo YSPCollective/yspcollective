@@ -10,6 +10,7 @@ badge: Popular
 stock_status: in_stock
 stock_quantity: 10
 featured: false
+christmas_gift: true
 published: true
 date_added: 2026-06-02
 fragrance_family: Oriental Woody

@@ -12,6 +12,7 @@ stock_status: in_stock
 stock_quantity: 8
 expected_date: November 2026
 featured: false
+christmas_gift: true
 published: true
 date_added: 2026-08-07
 fragrance_family: Fruity Floral Oriental

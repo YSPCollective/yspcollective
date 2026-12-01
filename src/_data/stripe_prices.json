@@ -47,6 +47,12 @@
     "productId": "prod_V1sPxBPscj66Ox",
     "price": "24.50"
   },
+  "fragrance-world-scandant-belle-celine-edp-100ml": {
+    "slug": "fragrance-world-scandant-belle-celine-edp-100ml",
+    "priceId": "price_1UhYToBUWm11KZzMsZShcMnd",
+    "productId": "prod_VictKvsSK6hVBN",
+    "price": "19.90"
+  },
   "fragrance-world-scandant-by-night-edp-100ml": {
     "slug": "fragrance-world-scandant-by-night-edp-100ml",
     "priceId": "price_1U7zsIBUWm11KZzM2DNNsRxk",
@@ -119,6 +125,12 @@
     "productId": "prod_UiqkCdupAVseDI",
     "price": "34.99"
   },
+  "lattafa-al-noble-safeer-edp-100ml": {
+    "slug": "lattafa-al-noble-safeer-edp-100ml",
+    "priceId": "price_1UhYTpBUWm11KZzMZzHXW8cD",
+    "productId": "prod_VWIoCIauCDKmYd",
+    "price": "24"
+  },
   "lattafa-ana-abiyedh-coral-edp-60ml": {
     "slug": "lattafa-ana-abiyedh-coral-edp-60ml",
     "priceId": "price_1U7zsTBUWm11KZzMHyGJrHtb",
@@ -131,23 +143,71 @@
     "productId": "prod_UN0GXViPlhaEtt",
     "price": "16.70"
   },
+  "lattafa-angham-edp-100ml": {
+    "slug": "lattafa-angham-edp-100ml",
+    "priceId": "price_1UhYTqBUWm11KZzMo9Jv1ocw",
+    "productId": "prod_VWIsgMMyZSYoyT",
+    "price": "27.50"
+  },
+  "lattafa-asad-elixir-edp-100ml": {
+    "slug": "lattafa-asad-elixir-edp-100ml",
+    "priceId": "price_1UhYTrBUWm11KZzMJGXIMlgR",
+    "productId": "prod_VWIvh3K3KzYmHb",
+    "price": "27.95"
+  },
   "lattafa-badee-al-oud-for-glory": {
     "slug": "lattafa-badee-al-oud-for-glory",
     "priceId": "price_1U7zsVBUWm11KZzMVQcfQcOW",
     "productId": "prod_V8GPzTJfQOaXkP",
     "price": "27.50"
   },
-  "lattafa-edp-khamrah-qahwa-unisex-perfume-100ml": {
-    "slug": "lattafa-edp-khamrah-qahwa-unisex-perfume-100ml",
-    "priceId": "price_1U7zsWBUWm11KZzMxqm0sIOJ",
-    "productId": "prod_UEN7S6HUZjsLw9",
-    "price": "34"
+  "lattafa-dynasty-edp-100ml": {
+    "slug": "lattafa-dynasty-edp-100ml",
+    "priceId": "price_1UhYTsBUWm11KZzMqgR8tQdd",
+    "productId": "prod_VWIxxUr4b9iJA1",
+    "price": "27.50"
+  },
+  "lattafa-emaan-edp-100ml": {
+    "slug": "lattafa-emaan-edp-100ml",
+    "priceId": "price_1UhYTtBUWm11KZzM4SRWIadh",
+    "productId": "prod_VWIz467qhgXigI",
+    "price": "27.90"
+  },
+  "lattafa-fakhar-femme-edp-100ml": {
+    "slug": "lattafa-fakhar-femme-edp-100ml",
+    "priceId": "price_1UhYTuBUWm11KZzMyn92D9vM",
+    "productId": "prod_VhvMLrsaxHssoa",
+    "price": "29"
+  },
+  "lattafa-fire-on-ice-edp-110ml": {
+    "slug": "lattafa-fire-on-ice-edp-110ml",
+    "priceId": "price_1UhYTvBUWm11KZzMZe2UGx9A",
+    "productId": "prod_VWdmS6e0rK9nxs",
+    "price": "26.50"
+  },
+  "lattafa-jasoor-edp-100ml": {
+    "slug": "lattafa-jasoor-edp-100ml",
+    "priceId": "price_1UhYTvBUWm11KZzMi35oLoHE",
+    "productId": "prod_VWdpHFnAsAaKVy",
+    "price": "29.99"
   },
   "lattafa-khamrah-eau-de-parfum-100ml-unisex-fragrance": {
     "slug": "lattafa-khamrah-eau-de-parfum-100ml-unisex-fragrance",
-    "priceId": "price_1U7zsXBUWm11KZzMeSD0jzrw",
+    "priceId": "price_1UhYTwBUWm11KZzMMxJ2tBdk",
     "productId": "prod_UEN76UFP7e8wqA",
-    "price": "34"
+    "price": "34.90"
+  },
+  "lattafa-khamrah-qahwa-edp-100ml": {
+    "slug": "lattafa-khamrah-qahwa-edp-100ml",
+    "priceId": "price_1UhYTxBUWm11KZzM8MtkZag4",
+    "productId": "prod_VWdrAqML3pCxwW",
+    "price": "35"
+  },
+  "lattafa-musamam-edp-100ml": {
+    "slug": "lattafa-musamam-edp-100ml",
+    "priceId": "price_1UhYTyBUWm11KZzMnYHCtwGz",
+    "productId": "prod_VWdwZpVwyBNxGO",
+    "price": "37"
   },
   "lattafa-musamam-white-intense-edp-100ml": {
     "slug": "lattafa-musamam-white-intense-edp-100ml",
@@ -161,17 +221,47 @@
     "productId": "prod_UN08wdvcdo9k1e",
     "price": "16.50"
   },
+  "lattafa-nasmaat-edp-100ml": {
+    "slug": "lattafa-nasmaat-edp-100ml",
+    "priceId": "price_1UhYTzBUWm11KZzMT0407fpq",
+    "productId": "prod_VWdyDcrsvjXO2i",
+    "price": "23"
+  },
   "lattafa-pride-fakhar-platin": {
     "slug": "lattafa-pride-fakhar-platin",
     "priceId": "price_1U7zsaBUWm11KZzM0XdBw9Wo",
     "productId": "prod_UaGn1OVqkEfePq",
     "price": "26.75"
   },
+  "lattafa-pride-nebras-elixir-edp-100ml": {
+    "slug": "lattafa-pride-nebras-elixir-edp-100ml",
+    "priceId": "price_1UhYU0BUWm11KZzMBshUPGeZ",
+    "productId": "prod_VWe3thcbfMAcAR",
+    "price": "29"
+  },
   "lattafa-qaed-al-fursan": {
     "slug": "lattafa-qaed-al-fursan",
     "priceId": "price_1U7zsbBUWm11KZzMHjt3vftT",
     "productId": "prod_UiQ0nMvKZVGNV7",
     "price": "19.95"
+  },
+  "lattafa-qaed-al-fursan-untamed-edp-90ml": {
+    "slug": "lattafa-qaed-al-fursan-untamed-edp-90ml",
+    "priceId": "price_1UhYU1BUWm11KZzMnGE0PHu9",
+    "productId": "prod_VWe5wHWWG1oj9k",
+    "price": "19.95"
+  },
+  "lattafa-sheikh-al-shuyukh-supreme-edp-100ml": {
+    "slug": "lattafa-sheikh-al-shuyukh-supreme-edp-100ml",
+    "priceId": "price_1UhYU1BUWm11KZzMDBkZAubq",
+    "productId": "prod_VWeLZzECk1MJTI",
+    "price": "21.00"
+  },
+  "lattafa-the-kingdom-women-edp-100ml": {
+    "slug": "lattafa-the-kingdom-women-edp-100ml",
+    "priceId": "price_1UhYU2BUWm11KZzM0F1ATP0I",
+    "productId": "prod_VWeMdz1Pe1m7lZ",
+    "price": "28.50"
   },
   "lattafa-yara-100ml": {
     "slug": "lattafa-yara-100ml",

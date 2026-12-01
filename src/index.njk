@@ -232,9 +232,55 @@ canonical: "https://yspcollective.com/"
   }
 </style>
 
+{% if christmas.enabled %}
+<style>
+  /* CHRISTMAS 2026 — switch off by setting "enabled": false in src/_data/christmas.json */
+  .hero-overlay-xmas { background: linear-gradient(to right, rgba(14,28,20,0.78) 0%, rgba(20,32,26,0.45) 55%, rgba(74,24,34,0.25) 100%); }
+  .hero-slide-xmas .hero-tag { color: #e3c58f; }
+  .hero-slide-xmas .hero-title em { color: #e3c58f; }
+  .hero-slide-xmas .btn-hero-primary { background: #c8a87a; color: #1a1916; }
+  .hero-slide-xmas .btn-hero-primary:hover { background: var(--white); }
+  .xmas-garland { position: absolute; left: 0; right: 0; top: var(--nav-height); width: 100%; height: 56px; z-index: 3; pointer-events: none; }
+  .xmas-baubles { position: absolute; right: 5rem; top: calc(var(--nav-height) + 6px); width: 210px; height: 270px; z-index: 3; pointer-events: none; }
+  .xmas-flake { position: absolute; z-index: 3; pointer-events: none; opacity: 0.45; }
+  .xmas-seal { position: absolute; right: 8rem; bottom: 5.5rem; z-index: 4; width: 132px; height: 132px; border-radius: 50%; background: #c8a87a; color: #1a1916; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; box-shadow: 0 0 0 5px rgba(20,32,26,0.9), 0 0 0 6px #c8a87a; transform: rotate(-8deg); padding: 0 0.6rem; }
+  .xmas-seal-a { font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; }
+  .xmas-seal-b { font-family: var(--serif); font-size: 1.3rem; line-height: 1.1; margin: 0.1rem 0; }
+  .xmas-seal-c { font-size: 0.52rem; letter-spacing: 0.1em; text-transform: uppercase; line-height: 1.3; }
+  .xmas-ribbon { height: 6px; background: repeating-linear-gradient(90deg, #7a1f2b 0 36px, #c8a87a 36px 44px, #2f6b43 44px 80px, #c8a87a 80px 88px); }
+  .xmas-strip { display: flex; flex-wrap: wrap; background: #f6f0e6; border-bottom: 1px solid var(--sand); }
+  .xmas-cell { flex: 1 1 280px; padding: 2rem 2.5rem; border-right: 1px solid var(--sand); }
+  .xmas-cell:last-child { border-right: none; }
+  .xmas-cell-t { font-family: var(--serif); font-size: 1.25rem; margin-bottom: 0.4rem; }
+  .xmas-cell-d { font-size: 0.88rem; line-height: 1.6; color: var(--grey); }
+  @media (prefers-reduced-motion: no-preference) {
+    .xmas-flake { animation: xmasDrift 9s ease-in-out infinite alternate; }
+    .xmas-flake:nth-of-type(2n) { animation-duration: 12s; }
+  }
+  @keyframes xmasDrift { from { transform: translateY(0); } to { transform: translateY(14px); } }
+  @media (max-width: 900px) { .xmas-baubles { display: none; } .xmas-seal { right: 2rem; bottom: 6.5rem; width: 104px; height: 104px; } .xmas-seal-b { font-size: 1.05rem; } .xmas-seal-c { display: none; } }
+  @media (max-width: 600px) { .xmas-seal { display: none; } .xmas-garland { height: 40px; } .xmas-cell { padding: 1.4rem 1.5rem; border-right: none; border-bottom: 1px solid var(--sand); } }
+</style>
+{% endif %}
+
 <!-- HERO -->
 <section id="hero">
-  <div class="hero-slide active">
+{% if christmas.enabled %}
+  <div class="hero-slide active hero-slide-xmas">
+    <div class="hero-slide-bg" style="background: url('/images/hero-1.jpg') center/cover no-repeat;"></div>
+    <div class="hero-overlay hero-overlay-xmas"></div>
+    <div class="hero-content">
+      <p class="hero-tag" data-i18n="xmas_tag">The Christmas Edit</p>
+      <p class="hero-title" role="heading" aria-level="2" data-i18n="xmas_title" data-i18n-html="true">Give the gift of<br><em>Arabian oud</em> this Christmas</p>
+      <p class="hero-sub" data-i18n="xmas_sub">Order by 21 December for the best chance of your fragrance arriving before Christmas. Free shipping on orders over €50, plus a free atomiser while stocks last.</p>
+      <div class="hero-cta-group">
+        <a href="/fragrances/christmas-gifts.html" class="btn-hero btn-hero-primary" data-i18n="xmas_cta1">Shop Gift Fragrances</a>
+      </div>
+    </div>
+    <div class="xmas-seal"><span class="xmas-seal-a" data-i18n="xmas_seal_a">Free</span><span class="xmas-seal-b" data-i18n="xmas_seal_b">Atomiser</span><span class="xmas-seal-c" data-i18n="xmas_seal_c">While stocks last</span></div>
+  </div>
+{% endif %}
+  <div class="hero-slide{% if not christmas.enabled %} active{% endif %}">
     <div class="hero-slide-bg" style="background: url('/images/hero-1.jpg') center/cover no-repeat;"></div>
     <div class="hero-overlay"></div>
     <div class="hero-content">
@@ -260,12 +306,36 @@ canonical: "https://yspcollective.com/"
       </div>
     </div>
   </div>
+  {% if christmas.enabled %}
+    <svg class="xmas-garland" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8 Q45 46 90 8 Q135 46 180 8 Q225 46 270 8 Q315 46 360 8 Q405 46 450 8 Q495 46 540 8 Q585 46 630 8 Q675 46 720 8 Q765 46 810 8 Q855 46 900 8 Q945 46 990 8 Q1035 46 1080 8 Q1125 46 1170 8 Q1215 46 1260 8 Q1305 46 1350 8 Q1395 46 1440 8" fill="none" stroke="#2f6b43" stroke-width="6" stroke-linecap="round"/><path d="M0 8 Q45 46 90 8 Q135 46 180 8 Q225 46 270 8 Q315 46 360 8 Q405 46 450 8 Q495 46 540 8 Q585 46 630 8 Q675 46 720 8 Q765 46 810 8 Q855 46 900 8 Q945 46 990 8 Q1035 46 1080 8 Q1125 46 1170 8 Q1215 46 1260 8 Q1305 46 1350 8 Q1395 46 1440 8" fill="none" stroke="#4d9a63" stroke-width="1.6" stroke-dasharray="3 7" stroke-linecap="round"/><circle cx="45" cy="34" r="8" fill="#c8a87a"/><circle cx="225" cy="34" r="8" fill="#b3263a"/><circle cx="405" cy="34" r="8" fill="#c8a87a"/><circle cx="585" cy="34" r="8" fill="#b3263a"/><circle cx="765" cy="34" r="8" fill="#c8a87a"/><circle cx="945" cy="34" r="8" fill="#b3263a"/><circle cx="1125" cy="34" r="8" fill="#c8a87a"/><circle cx="1305" cy="34" r="8" fill="#b3263a"/><circle cx="90" cy="9" r="3.5" fill="#b3263a"/><circle cx="270" cy="9" r="3.5" fill="#b3263a"/><circle cx="450" cy="9" r="3.5" fill="#b3263a"/><circle cx="630" cy="9" r="3.5" fill="#b3263a"/><circle cx="810" cy="9" r="3.5" fill="#b3263a"/><circle cx="990" cy="9" r="3.5" fill="#b3263a"/><circle cx="1170" cy="9" r="3.5" fill="#b3263a"/><circle cx="1350" cy="9" r="3.5" fill="#b3263a"/></svg>
+    <svg class="xmas-baubles" viewBox="0 0 210 270" aria-hidden="true"><g stroke="#c8a87a" stroke-width="1.1"><path d="M40 0v90M105 0v56M170 0v120"/></g><rect x="35" y="88" width="10" height="8" fill="#c8a87a"/><circle cx="40" cy="120" r="25" fill="#b3263a"/><ellipse cx="32" cy="110" rx="6" ry="9" fill="#fff" opacity=".22"/><rect x="100" y="54" width="10" height="8" fill="#c8a87a"/><circle cx="105" cy="82" r="21" fill="#c8a87a"/><ellipse cx="98" cy="74" rx="5" ry="8" fill="#fff" opacity=".3"/><rect x="165" y="118" width="10" height="8" fill="#c8a87a"/><circle cx="170" cy="148" r="23" fill="#2f6b43"/><ellipse cx="163" cy="139" rx="5" ry="8" fill="#fff" opacity=".22"/></svg>
+    <svg class="xmas-flake" style="left:46%;top:26%" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f6ede0" stroke-width="1.3" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/></svg>
+    <svg class="xmas-flake" style="left:60%;top:40%" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#f6ede0" stroke-width="1.3" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/></svg>
+    <svg class="xmas-flake" style="left:8%;top:62%" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f6ede0" stroke-width="1.3" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/></svg>
+    <svg class="xmas-flake" style="left:38%;top:78%" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f6ede0" stroke-width="1.3" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/></svg>
+    <svg class="xmas-flake" style="left:72%;top:30%" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f6ede0" stroke-width="1.3" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/></svg>
+  {% endif %}
   <div class="hero-indicators">
+    {% if christmas.enabled %}
     <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
     <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+    <button class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+    {% else %}
+    <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+    <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+    {% endif %}
   </div>
   <div class="hero-progress"></div>
 </section>
+
+{% if christmas.enabled %}
+<div class="xmas-ribbon"></div>
+<div class="xmas-strip">
+  <div class="xmas-cell"><div class="xmas-cell-t" data-i18n="xmas_o1_t">Free shipping over €50</div><div class="xmas-cell-d" data-i18n="xmas_o1_d">To Portugal and Spain, dispatched within 24h.</div></div>
+  <div class="xmas-cell"><div class="xmas-cell-t" data-i18n="xmas_o2_t">Free atomiser</div><div class="xmas-cell-d" data-i18n="xmas_o2_d">Free with orders over €50, while stocks last.</div></div>
+  <div class="xmas-cell"><div class="xmas-cell-t" data-i18n="xmas_o3_t">Order by 21 December</div><div class="xmas-cell-d" data-i18n="xmas_o3_d">For the best chance of Christmas delivery. Delivery times depend on the carrier.</div></div>
+</div>
+{% endif %}
 
 <!-- STATS -->
 <div id="intro-band">

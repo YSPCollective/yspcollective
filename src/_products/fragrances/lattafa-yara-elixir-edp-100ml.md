@@ -12,6 +12,7 @@ stock_status: in_stock
 stock_quantity: 12
 expected_date: ""
 featured: false
+christmas_gift: true
 published: true
 date_added: 2026-08-07
 fragrance_family: Oriental Vanilla / Gourmand

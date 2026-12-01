@@ -11,6 +11,7 @@ stock_status: in_stock
 stock_quantity: 15
 expected_date: ""
 featured: true
+christmas_gift: true
 published: true
 date_added: 2026-06-05
 fragrance_family: Citrus Aromatic

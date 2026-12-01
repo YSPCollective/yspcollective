@@ -1,0 +1,78 @@
+---
+layout: base.njk
+permalink: fragrances/christmas-gifts.html
+title: "Arabian Perfume Gifts for Christmas | YSP Collective"
+description: "Hand-picked Arabian fragrance gifts for him, for her and for everyone. Free shipping to Portugal & Spain on orders over €50. Authentic, sealed, dispatched from Portugal."
+---
+
+<style>
+  .gift-hero { padding: calc(var(--nav-height, 80px) + 4rem) 3.5rem 4rem; background: linear-gradient(120deg, #14201a 0%, #2a2a22 55%, #4a1822 130%); position: relative; overflow: hidden; }
+  .gift-hero-garland { position: absolute; left: 0; right: 0; top: var(--nav-height, 80px); width: 100%; height: 40px; pointer-events: none; }
+  .gift-eyebrow { font-size: 0.62rem; letter-spacing: 0.35em; text-transform: uppercase; color: #e3c58f; margin-bottom: 1rem; position: relative; }
+  .gift-title { font-family: var(--serif); font-size: clamp(2.6rem, 5.5vw, 4.6rem); font-weight: 300; color: var(--white); line-height: 1.1; margin-bottom: 1rem; position: relative; }
+  .gift-title em { font-style: italic; color: #e3c58f; }
+  .gift-sub { font-size: 0.95rem; color: rgba(255,255,255,0.65); max-width: 600px; line-height: 1.8; position: relative; }
+  .gift-ribbon { height: 6px; background: repeating-linear-gradient(90deg, #7a1f2b 0 36px, #c8a87a 36px 44px, #2f6b43 44px 80px, #c8a87a 80px 88px); }
+  .gift-main { padding: 4rem 3.5rem 5rem; max-width: 1400px; margin: 0 auto; }
+  .gift-group { margin-bottom: 4rem; }
+  .gift-group-title { font-family: var(--serif); font-size: 1.9rem; font-weight: 300; margin-bottom: 1.8rem; padding-bottom: 0.8rem; border-bottom: 1px solid var(--sand); }
+  .gift-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.8rem; }
+  .gift-card { text-decoration: none; color: inherit; display: block; transition: transform 0.4s; }
+  .gift-card:hover { transform: translateY(-4px); }
+  .gift-card-img { aspect-ratio: 3/4; background: var(--cream); overflow: hidden; position: relative; margin-bottom: 1rem; }
+  .gift-card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s; }
+  .gift-card:hover .gift-card-img img { transform: scale(1.04); }
+  .gift-badge { position: absolute; top: 0.8rem; left: 0.8rem; font-size: 0.58rem; letter-spacing: 0.15em; text-transform: uppercase; padding: 0.3rem 0.7rem; background: #7a1f2b; color: var(--white); }
+  .gift-card-brand { font-size: 0.62rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--grey-light); margin-bottom: 0.3rem; }
+  .gift-card-name { font-family: var(--serif); font-size: 1.1rem; line-height: 1.35; margin-bottom: 0.4rem; }
+  .gift-card-price { font-size: 0.95rem; color: var(--accent); }
+  .gift-note { background: #f6f0e6; border-top: 1px solid var(--sand); padding: 2rem 3.5rem; text-align: center; font-size: 0.88rem; color: var(--grey); line-height: 1.7; }
+  .gift-note a { color: var(--accent); }
+  @media (max-width: 768px) { .gift-hero { padding: calc(var(--nav-height, 80px) + 3rem) 1.5rem 3rem; } .gift-main { padding: 3rem 1.5rem 4rem; } .gift-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; } .gift-note { padding: 1.5rem; } }
+</style>
+
+<section class="gift-hero">
+  <svg class="gift-hero-garland" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6 Q45 34 90 6 Q135 34 180 6 Q225 34 270 6 Q315 34 360 6 Q405 34 450 6 Q495 34 540 6 Q585 34 630 6 Q675 34 720 6 Q765 34 810 6 Q855 34 900 6 Q945 34 990 6 Q1035 34 1080 6 Q1125 34 1170 6 Q1215 34 1260 6 Q1305 34 1350 6 Q1395 34 1440 6" fill="none" stroke="#2f6b43" stroke-width="5" stroke-linecap="round"/><circle cx="45" cy="26" r="6" fill="#c8a87a"/><circle cx="225" cy="26" r="6" fill="#b3263a"/><circle cx="405" cy="26" r="6" fill="#c8a87a"/><circle cx="585" cy="26" r="6" fill="#b3263a"/><circle cx="765" cy="26" r="6" fill="#c8a87a"/><circle cx="945" cy="26" r="6" fill="#b3263a"/><circle cx="1125" cy="26" r="6" fill="#c8a87a"/><circle cx="1305" cy="26" r="6" fill="#b3263a"/></svg>
+  <p class="gift-eyebrow" data-i18n="gifts_eyebrow">The Christmas Edit</p>
+  <h1 class="gift-title" data-i18n="gifts_title" data-i18n-html="true">Arabian fragrance<br><em>gifts</em> for Christmas</h1>
+  <p class="gift-sub" data-i18n="gifts_sub">A hand-picked selection of fragrances that make a great gift. Free shipping on orders over €50 to Portugal and Spain, plus a free atomiser while stocks last.</p>
+</section>
+<div class="gift-ribbon"></div>
+
+<main class="gift-main">
+{% set groups = [
+  { key: 'Men', i18n: 'gifts_men', label: 'Gifts for him' },
+  { key: 'Women', i18n: 'gifts_women', label: 'Gifts for her' },
+  { key: 'Unisex', i18n: 'gifts_unisex', label: 'For everyone' }
+] %}
+{% for g in groups %}
+  {% set items = [] %}
+  {% for p in collections.allProducts %}
+    {% if p.type === 'fragrance' and p.christmas_gift and p.gender === g.key and p.stock_status !== 'sold_out' %}{% set items = (items.push(p), items) %}{% endif %}
+  {% endfor %}
+  {% if items.length %}
+  <section class="gift-group">
+    <h2 class="gift-group-title" data-i18n="{{ g.i18n }}">{{ g.label }}</h2>
+    <div class="gift-grid">
+      {% for p in items %}
+      <a href="/products/{{ p.slug }}.html" class="gift-card">
+        <div class="gift-card-img">
+          <img src="{{ p.image_main }}" alt="{{ p.name }}" loading="lazy">
+          {% set b = p.custom_badge or p.badge %}
+          {% if b %}<span class="gift-badge">{{ b }}</span>{% endif %}
+        </div>
+        <div class="gift-card-brand">{{ p.brand }}</div>
+        <div class="gift-card-name">{{ p.name }}</div>
+        <div class="gift-card-price">€{{ p.price }}</div>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+{% endfor %}
+</main>
+
+<div class="gift-note">
+  {% if christmas.enabled %}<p data-i18n="gifts_note">Order by 21 December for the best chance of Christmas delivery. Delivery times depend on the carrier.</p>{% endif %}
+  <p><a href="/fragrances/all.html" data-i18n="gifts_more">Browse all fragrances</a></p>
+</div>

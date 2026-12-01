@@ -10,6 +10,7 @@ concentration: Extrait de Parfum
 badge: Premium
 stock_status: in_stock
 featured: true
+christmas_gift: true
 published: true
 date_added: 2026-06-02
 best_for: "Daytime, Spring/Summer, Casual wear, Holidays"

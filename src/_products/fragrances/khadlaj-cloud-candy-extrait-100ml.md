@@ -13,6 +13,7 @@ stock_status: in_stock
 stock_quantity: 11
 expected_date: ""
 featured: true
+christmas_gift: true
 published: true
 date_added: 2026-08-07
 fragrance_family: Sweet Gourmand Fruity

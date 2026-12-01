@@ -11,6 +11,7 @@ stock_status: in_stock
 stock_quantity: 10
 expected_date: June 2026
 featured: false
+christmas_gift: true
 published: true
 date_added: 2026-05-30
 fragrance_family: Floral Woody Oriental Spicy

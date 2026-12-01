@@ -8,6 +8,7 @@ size: 100ml
 concentration: Eau de Parfum (EDP)
 badge: Bestseller
 featured: true
+christmas_gift: true
 published: true
 date_added: 2026-05-28
 best_for: "Evening wear, Autumn/Winter, Special occasions"
