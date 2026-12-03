@@ -5,10 +5,10 @@ eleventyExcludeFromCollections: true
 # Generated at build by src/redirects.njk. Do not edit _redirects by hand.
 # Old URL forms -> canonical URL, as permanent (301) redirects.
 # (Cloudflare's built-in .html handling is a temporary 307, so these rules take precedence.)
-
-# Blog posts moved from /_posts/<slug>/ to /blog/<slug>/
-/_posts/:slug/ /blog/:slug/ 301
-/_posts/:slug /blog/:slug/ 301
+#
+# ORDER MATTERS: Cloudflare allows 2,000 static but only 100 dynamic rules, and any rule
+# after the first placeholder (:slug) or splat (*) is counted as dynamic. Keep every
+# placeholder rule at the very bottom of this file.
 
 # Top-level pages
 /blog.html /blog 301
@@ -39,3 +39,8 @@ eleventyExcludeFromCollections: true
 {%- for product in collections.allProducts %}
 /products/{{ product.slug }}.html /products/{{ product.slug }} 301
 {%- endfor %}
+
+# Dynamic rules (placeholders) - must stay last
+# Blog posts moved from /_posts/<slug>/ to /blog/<slug>/
+/_posts/:slug/ /blog/:slug/ 301
+/_posts/:slug /blog/:slug/ 301
