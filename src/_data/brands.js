@@ -328,6 +328,25 @@ module.exports = [
     ysp_take: "YSL fragrances have attitude. From Black Opium to Libre, they're designed to be noticed and remembered. For customers who want fragrance with genuine personality, YSL consistently delivers."
   },
 
+  // ── KHADLAJ ─────────────────────────────────────────────────────────────────
+
+  {
+    slug: "khadlaj",
+    name: "Khadlaj",
+    type: "fragrance",
+    origin: "Arabian Fragrance · Dubai, UAE",
+    origin_city: "Dubai",
+    founded: "1997",
+    tagline: "Bespoke Arabic and French perfumery from the heart of Dubai.",
+    stat_value: "1997",
+    stat_label: "Founded",
+    story_heading: "A trusted name in Dubai's fragrance world.",
+    story: `<p>Founded in Dubai in 1997, Khadlaj Perfumes has spent nearly three decades building a reputation for quiet excellence across the Arabian fragrance world. While trend-chasing houses have come and gone, Khadlaj has remained a consistent presence in homes across the Gulf — a sign of deep-rooted trust earned one customer at a time.</p>
+<p>Their catalogue spans the full breadth of Arabian perfumery: rich oud compositions, warm ambered musks, cooling aquatics, and modern Western-style interpretations. The Khashab &amp; Oud series has developed a devoted following for its masterful use of one of perfumery's most precious ingredients. The Oud Ma Doud and Hareem collections showcase the house's ability to craft complex, long-lasting orientals at an accessible price point.</p>
+<p>Khadlaj's approach is unapologetically traditional — they make fragrances for people who wear scent as a statement, not a whisper. That means generous projection, impressive longevity, and compositions that leave a room knowing you've been there.</p>`,
+    ysp_take: "Khadlaj is one of those brands that rewards patience. Once you get past the unfamiliar names, you find some genuinely outstanding compositions — particularly in the oud and amber space. We carry them because they offer something the European houses simply can't replicate at this price: real Arabian depth."
+  },
+
   // ── BEAUTY BRANDS ────────────────────────────────────────────────────────
   // Beauty/K-beauty brands hidden while that product range is offline. Un-comment to restore.
   /*
@@ -402,25 +421,6 @@ module.exports = [
 <p>The Advanced Snail 96 Mucin Power Essence became one of the most reviewed skincare products on the internet, holding the number one spot on Amazon's ampoule rankings in 2024. Its 96% snail secretion filtrate formula repairs the skin barrier, fades post-acne marks, and delivers deep hydration — in a bottle that costs a fraction of luxury alternatives.</p>
 <p>COSRX's revenue grew 138% year-on-year as global demand for ingredient-led K-beauty exploded. Today it's one of the most recognised skincare brands on the planet, stocked in Nordstrom, Ulta, and across European retail. The cult following is entirely earned.</p>`,
     ysp_take: "COSRX is the brand people discover when they stop buying marketing and start buying ingredients. The Snail Mucin Essence is one of the few products I'd call genuinely irreplaceable — I've seen it transform congested, post-acne skin in a matter of weeks. It's the gateway drug to serious K-beauty, and once someone tries it, they come back."
-  },
-
-  // ── KHADLAJ ─────────────────────────────────────────────────────────────────
-
-  {
-    slug: "khadlaj",
-    name: "Khadlaj",
-    type: "fragrance",
-    origin: "Arabian Fragrance · Dubai, UAE",
-    origin_city: "Dubai",
-    founded: "1997",
-    tagline: "Bespoke Arabic and French perfumery from the heart of Dubai.",
-    stat_value: "1997",
-    stat_label: "Founded",
-    story_heading: "A trusted name in Dubai's fragrance world.",
-    story: `<p>Founded in Dubai in 1997, Khadlaj Perfumes has spent nearly three decades building a reputation for quiet excellence across the Arabian fragrance world. While trend-chasing houses have come and gone, Khadlaj has remained a consistent presence in homes across the Gulf — a sign of deep-rooted trust earned one customer at a time.</p>
-<p>Their catalogue spans the full breadth of Arabian perfumery: rich oud compositions, warm ambered musks, cooling aquatics, and modern Western-style interpretations. The Khashab &amp; Oud series has developed a devoted following for its masterful use of one of perfumery's most precious ingredients. The Oud Ma Doud and Hareem collections showcase the house's ability to craft complex, long-lasting orientals at an accessible price point.</p>
-<p>Khadlaj's approach is unapologetically traditional — they make fragrances for people who wear scent as a statement, not a whisper. That means generous projection, impressive longevity, and compositions that leave a room knowing you've been there.</p>`,
-    ysp_take: "Khadlaj is one of those brands that rewards patience. Once you get past the unfamiliar names, you find some genuinely outstanding compositions — particularly in the oud and amber space. We carry them because they offer something the European houses simply can't replicate at this price: real Arabian depth."
   },
 
   {

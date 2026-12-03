@@ -485,7 +485,7 @@ const PRODUCTS = [
   {
     "name": "Al Haramain Amber Oud Dubai Night Extrait de Parfum 100ml",
     "slug": "al-haramain-amber-oud-dubai-night",
-    "url": "https://yspcollective.com/products/al-haramain-amber-oud-dubai-night.html",
+    "url": "https://yspcollective.com/products/al-haramain-amber-oud-dubai-night",
     "price": "€49.99",
     "brand": "Al Haramain",
     "gender": "Men",
@@ -516,7 +516,7 @@ const PRODUCTS = [
   {
     "name": "Armaf Club de Nuit Intense 105ml",
     "slug": "armaf-club-de-nuit-intense-105ml",
-    "url": "https://yspcollective.com/products/armaf-club-de-nuit-intense-105ml.html",
+    "url": "https://yspcollective.com/products/armaf-club-de-nuit-intense-105ml",
     "price": "€33.00",
     "brand": "Armaf",
     "gender": "Men",
@@ -548,7 +548,7 @@ const PRODUCTS = [
   {
     "name": "Armaf Club de Nuit Intense 150ml",
     "slug": "armaf-club-de-nuit-intense-150ml",
-    "url": "https://yspcollective.com/products/armaf-club-de-nuit-intense-150ml.html",
+    "url": "https://yspcollective.com/products/armaf-club-de-nuit-intense-150ml",
     "price": "€49.99",
     "brand": "Armaf",
     "gender": "Men",
@@ -580,7 +580,7 @@ const PRODUCTS = [
   {
     "name": "Armaf Odyssey Limoni Fresh Edition Eau de Parfum 100ml",
     "slug": "armaf-odyssey-limoni-fresh-edition-edp-100ml",
-    "url": "https://yspcollective.com/products/armaf-odyssey-limoni-fresh-edition-edp-100ml.html",
+    "url": "https://yspcollective.com/products/armaf-odyssey-limoni-fresh-edition-edp-100ml",
     "price": "€25",
     "brand": "Armaf",
     "gender": "Unisex",
@@ -609,7 +609,7 @@ const PRODUCTS = [
   {
     "name": "Armaf Odyssey Mandarin Sky Eau de Parfum 100ml",
     "slug": "armaf-odyssey-mandarin-sky-edp-100ml",
-    "url": "https://yspcollective.com/products/armaf-odyssey-mandarin-sky-edp-100ml.html",
+    "url": "https://yspcollective.com/products/armaf-odyssey-mandarin-sky-edp-100ml",
     "price": "€28.50",
     "brand": "Armaf",
     "gender": "Men",
@@ -637,7 +637,7 @@ const PRODUCTS = [
   {
     "name": "Fragrance World Classy Chic Girl Eau de Parfum 90ml",
     "slug": "fragrance-world-classy-chic-girl-eau-de-parfum-90ml",
-    "url": "https://yspcollective.com/products/fragrance-world-classy-chic-girl-eau-de-parfum-90ml.html",
+    "url": "https://yspcollective.com/products/fragrance-world-classy-chic-girl-eau-de-parfum-90ml",
     "price": "€19.90",
     "brand": "Fragrance World",
     "gender": "Women",
@@ -666,7 +666,7 @@ const PRODUCTS = [
   {
     "name": "Fragrance World iS Intense Eau de Parfum 75ml",
     "slug": "fragrance-world-is-intense-edp-75ml",
-    "url": "https://yspcollective.com/products/fragrance-world-is-intense-edp-75ml.html",
+    "url": "https://yspcollective.com/products/fragrance-world-is-intense-edp-75ml",
     "price": "€19.50",
     "brand": "Fragrance World",
     "gender": "Women",
@@ -695,7 +695,7 @@ const PRODUCTS = [
   {
     "name": "Fragrance World Proud of You Parfum 100ml",
     "slug": "fragrance-world-proud-of-you-parfum-100ml",
-    "url": "https://yspcollective.com/products/fragrance-world-proud-of-you-parfum-100ml.html",
+    "url": "https://yspcollective.com/products/fragrance-world-proud-of-you-parfum-100ml",
     "price": "€24.50",
     "brand": "Fragrance World",
     "gender": "Men",
@@ -724,7 +724,7 @@ const PRODUCTS = [
   {
     "name": "Fragrance World Scandant by Night Eau de Parfum 100ml",
     "slug": "fragrance-world-scandant-by-night-edp-100ml",
-    "url": "https://yspcollective.com/products/fragrance-world-scandant-by-night-edp-100ml.html",
+    "url": "https://yspcollective.com/products/fragrance-world-scandant-by-night-edp-100ml",
     "price": "€19.90",
     "brand": "Fragrance World",
     "gender": "Women",
@@ -754,7 +754,7 @@ const PRODUCTS = [
   {
     "name": "Fragrance World Suits Eau de Parfum 100ml",
     "slug": "fragrance-world-suits-edp-100ml",
-    "url": "https://yspcollective.com/products/fragrance-world-suits-edp-100ml.html",
+    "url": "https://yspcollective.com/products/fragrance-world-suits-edp-100ml",
     "price": "€19.70",
     "brand": "Fragrance World",
     "gender": "Unisex",
@@ -783,7 +783,7 @@ const PRODUCTS = [
   {
     "name": "French Avenue Liquid Brun Eau de Parfum 100ml",
     "slug": "french-avenue-liquid-brun-eau-de-parfum-100ml",
-    "url": "https://yspcollective.com/products/french-avenue-liquid-brun-eau-de-parfum-100ml.html",
+    "url": "https://yspcollective.com/products/french-avenue-liquid-brun-eau-de-parfum-100ml",
     "price": "€37.90",
     "brand": "French Avenue",
     "gender": "Unisex",
@@ -812,7 +812,7 @@ const PRODUCTS = [
   {
     "name": "French Avenue Spectre Ghost Eau de Parfum 80ml",
     "slug": "french-avenue-spectre-ghost-edp-80ml",
-    "url": "https://yspcollective.com/products/french-avenue-spectre-ghost-edp-80ml.html",
+    "url": "https://yspcollective.com/products/french-avenue-spectre-ghost-edp-80ml",
     "price": "€39.90",
     "brand": "French Avenue",
     "gender": "Men",
@@ -841,7 +841,7 @@ const PRODUCTS = [
   {
     "name": "Gulf Orchid Creamy Pistachio Eau de Parfum 100ml",
     "slug": "gulf-orchid-creamy-pistachio",
-    "url": "https://yspcollective.com/products/gulf-orchid-creamy-pistachio.html",
+    "url": "https://yspcollective.com/products/gulf-orchid-creamy-pistachio",
     "price": "€33.50",
     "brand": "Gulf Orchid",
     "gender": "Unisex",
@@ -871,7 +871,7 @@ const PRODUCTS = [
   {
     "name": "Gulf Orchid Mango Ice Eau de Parfum 100ml",
     "slug": "gulf-orchid-mango-ice",
-    "url": "https://yspcollective.com/products/gulf-orchid-mango-ice.html",
+    "url": "https://yspcollective.com/products/gulf-orchid-mango-ice",
     "price": "€39.99",
     "brand": "Gulf Orchid",
     "gender": "Unisex",
@@ -901,7 +901,7 @@ const PRODUCTS = [
   {
     "name": "Khadlaj Azure Velvet Extrait de Parfum 100ml",
     "slug": "khadlaj-azure-velvet-extrait-de-parfum-100ml",
-    "url": "https://yspcollective.com/products/khadlaj-azure-velvet-extrait-de-parfum-100ml.html",
+    "url": "https://yspcollective.com/products/khadlaj-azure-velvet-extrait-de-parfum-100ml",
     "price": "€33",
     "brand": "Khadlaj",
     "gender": "Unisex",
@@ -930,7 +930,7 @@ const PRODUCTS = [
   {
     "name": "Khadlaj Cloud Candy Extrait de Parfum 100ml",
     "slug": "khadlaj-cloud-candy-extrait-100ml",
-    "url": "https://yspcollective.com/products/khadlaj-cloud-candy-extrait-100ml.html",
+    "url": "https://yspcollective.com/products/khadlaj-cloud-candy-extrait-100ml",
     "price": "€28.00",
     "brand": "Khadlaj",
     "gender": "Women",
@@ -959,7 +959,7 @@ const PRODUCTS = [
   {
     "name": "Khadlaj Icon Eau de Parfum 100ml",
     "slug": "khadlaj-icon-eau-de-parfum-100ml",
-    "url": "https://yspcollective.com/products/khadlaj-icon-eau-de-parfum-100ml.html",
+    "url": "https://yspcollective.com/products/khadlaj-icon-eau-de-parfum-100ml",
     "price": "€35",
     "brand": "Khadlaj",
     "gender": "Men",
@@ -987,7 +987,7 @@ const PRODUCTS = [
   {
     "name": "Khadlaj Island Dreams Extrait de Parfum 100ml",
     "slug": "khadlaj-island-dreams-extrait-100ml",
-    "url": "https://yspcollective.com/products/khadlaj-island-dreams-extrait-100ml.html",
+    "url": "https://yspcollective.com/products/khadlaj-island-dreams-extrait-100ml",
     "price": "€39.90",
     "brand": "Khadlaj",
     "gender": "Unisex",
@@ -1016,7 +1016,7 @@ const PRODUCTS = [
   {
     "name": "Khadlaj Nuha Eau de Parfum 85ml",
     "slug": "khadlaj-nuha-edp-85ml",
-    "url": "https://yspcollective.com/products/khadlaj-nuha-edp-85ml.html",
+    "url": "https://yspcollective.com/products/khadlaj-nuha-edp-85ml",
     "price": "€19.95",
     "brand": "Khadlaj",
     "gender": "Women",
@@ -1044,7 +1044,7 @@ const PRODUCTS = [
   {
     "name": "Khadlaj Shiyaaka Snow Eau de Parfum 100ml",
     "slug": "khadlaj-shiyaaka-snow-eau-de-parfum-100ml",
-    "url": "https://yspcollective.com/products/khadlaj-shiyaaka-snow-eau-de-parfum-100ml.html",
+    "url": "https://yspcollective.com/products/khadlaj-shiyaaka-snow-eau-de-parfum-100ml",
     "price": "€34.99",
     "brand": "Khadlaj",
     "gender": "Unisex",
@@ -1072,7 +1072,7 @@ const PRODUCTS = [
   {
     "name": "Lattafa Ana Abiyedh Coral EDP 60ml",
     "slug": "lattafa-ana-abiyedh-coral-edp-60ml",
-    "url": "https://yspcollective.com/products/lattafa-ana-abiyedh-coral-edp-60ml.html",
+    "url": "https://yspcollective.com/products/lattafa-ana-abiyedh-coral-edp-60ml",
     "price": "€19.50",
     "brand": "Lattafa",
     "gender": "Unisex",
@@ -1102,7 +1102,7 @@ const PRODUCTS = [
   {
     "name": "Lattafa Ana Abiyedh Rouge Eau de Parfum 60ml",
     "slug": "lattafa-ana-abiyedh-rouge-edp-60ml",
-    "url": "https://yspcollective.com/products/lattafa-ana-abiyedh-rouge-edp-60ml.html",
+    "url": "https://yspcollective.com/products/lattafa-ana-abiyedh-rouge-edp-60ml",
     "price": "€16.70",
     "brand": "Lattafa",
     "gender": "Women",
@@ -1130,7 +1130,7 @@ const PRODUCTS = [
   {
     "name": "Lattafa Bade'e Al Oud For Glory Eau de Parfum 100ml",
     "slug": "lattafa-badee-al-oud-for-glory",
-    "url": "https://yspcollective.com/products/lattafa-badee-al-oud-for-glory.html",
+    "url": "https://yspcollective.com/products/lattafa-badee-al-oud-for-glory",
     "price": "€27.50",
     "brand": "Lattafa",
     "gender": "Unisex",
@@ -1160,7 +1160,7 @@ const PRODUCTS = [
   {
     "name": "Lattafa Khamrah 100ml",
     "slug": "lattafa-khamrah-eau-de-parfum-100ml-unisex-fragrance",
-    "url": "https://yspcollective.com/products/lattafa-khamrah-eau-de-parfum-100ml-unisex-fragrance.html",
+    "url": "https://yspcollective.com/products/lattafa-khamrah-eau-de-parfum-100ml-unisex-fragrance",
     "price": "€34",
     "brand": "Lattafa",
     "gender": "Unisex",
@@ -1193,7 +1193,7 @@ const PRODUCTS = [
   {
     "name": "Lattafa Musamam White Intense EDP 100ml",
     "slug": "lattafa-musamam-white-intense-edp-100ml",
-    "url": "https://yspcollective.com/products/lattafa-musamam-white-intense-edp-100ml.html",
+    "url": "https://yspcollective.com/products/lattafa-musamam-white-intense-edp-100ml",
     "price": "€39.50",
     "brand": "Lattafa",
     "gender": "Unisex",
@@ -1223,7 +1223,7 @@ const PRODUCTS = [
   {
     "name": "Lattafa Najdia EDP 100ml + Deodorant Spray 50ml",
     "slug": "lattafa-najdia-edp-100ml-deodorant-spray-50ml",
-    "url": "https://yspcollective.com/products/lattafa-najdia-edp-100ml-deodorant-spray-50ml.html",
+    "url": "https://yspcollective.com/products/lattafa-najdia-edp-100ml-deodorant-spray-50ml",
     "price": "€16.50",
     "brand": "Lattafa",
     "gender": "Men",
@@ -1251,7 +1251,7 @@ const PRODUCTS = [
   {
     "name": "Lattafa Pride Fakhar Platin Eau de Parfum 100ml",
     "slug": "lattafa-pride-fakhar-platin",
-    "url": "https://yspcollective.com/products/lattafa-pride-fakhar-platin.html",
+    "url": "https://yspcollective.com/products/lattafa-pride-fakhar-platin",
     "price": "€26.75",
     "brand": "Lattafa",
     "gender": "Men",
@@ -1282,7 +1282,7 @@ const PRODUCTS = [
   {
     "name": "Lattafa Qaed al Fursan Eau de Parfum 90ml",
     "slug": "lattafa-qaed-al-fursan",
-    "url": "https://yspcollective.com/products/lattafa-qaed-al-fursan.html",
+    "url": "https://yspcollective.com/products/lattafa-qaed-al-fursan",
     "price": "€19.95",
     "brand": "Lattafa",
     "gender": "Men",
@@ -1313,7 +1313,7 @@ const PRODUCTS = [
   {
     "name": "Lattafa Yara 100ml",
     "slug": "lattafa-yara-100ml",
-    "url": "https://yspcollective.com/products/lattafa-yara-100ml.html",
+    "url": "https://yspcollective.com/products/lattafa-yara-100ml",
     "price": "€19.55",
     "brand": "Lattafa",
     "gender": "Women",
@@ -1341,7 +1341,7 @@ const PRODUCTS = [
   {
     "name": "Lattafa Yara Candy Eau de Parfum 100ml",
     "slug": "lattafa-yara-candy-100ml",
-    "url": "https://yspcollective.com/products/lattafa-yara-candy-100ml.html",
+    "url": "https://yspcollective.com/products/lattafa-yara-candy-100ml",
     "price": "€19.50",
     "brand": "Lattafa",
     "gender": "Women",
@@ -1368,7 +1368,7 @@ const PRODUCTS = [
   {
     "name": "Lattafa Yara Elixir Eau de Parfum 100ml",
     "slug": "lattafa-yara-elixir-edp-100ml",
-    "url": "https://yspcollective.com/products/lattafa-yara-elixir-edp-100ml.html",
+    "url": "https://yspcollective.com/products/lattafa-yara-elixir-edp-100ml",
     "price": "€26.50",
     "brand": "Lattafa",
     "gender": "Women",
@@ -1396,7 +1396,7 @@ const PRODUCTS = [
   {
     "name": "Maison Alhambra Kismet for Men EDP 100ml",
     "slug": "maison-alhambra-kismet-for-men-edp-100ml",
-    "url": "https://yspcollective.com/products/maison-alhambra-kismet-for-men-edp-100ml.html",
+    "url": "https://yspcollective.com/products/maison-alhambra-kismet-for-men-edp-100ml",
     "price": "€25",
     "brand": "Maison Alhambra",
     "gender": "Men",
@@ -1424,7 +1424,7 @@ const PRODUCTS = [
   {
     "name": "Ministry of Gourmand Coconut Lagoon 100ml",
     "slug": "ministry-of-gourman-coconut-lagoon",
-    "url": "https://yspcollective.com/products/ministry-of-gourman-coconut-lagoon.html",
+    "url": "https://yspcollective.com/products/ministry-of-gourman-coconut-lagoon",
     "price": "€39.50",
     "brand": "Paris Corner",
     "gender": "Unisex",
@@ -1454,7 +1454,7 @@ const PRODUCTS = [
   {
     "name": "Ministry of Oud Oud Royal Extrait de Parfum 100ml",
     "slug": "ministry-of-oud-oud-royal-extrait-100ml",
-    "url": "https://yspcollective.com/products/ministry-of-oud-oud-royal-extrait-100ml.html",
+    "url": "https://yspcollective.com/products/ministry-of-oud-oud-royal-extrait-100ml",
     "price": "€27",
     "brand": "Ministry of Oud",
     "gender": "Unisex",
@@ -1483,7 +1483,7 @@ const PRODUCTS = [
   {
     "name": "Rasasi Hawas Eclat 100ml",
     "slug": "rasasi-hawas-eclat",
-    "url": "https://yspcollective.com/products/rasasi-hawas-eclat.html",
+    "url": "https://yspcollective.com/products/rasasi-hawas-eclat",
     "price": "€39",
     "brand": "Rasasi",
     "gender": "Women",
@@ -1505,7 +1505,7 @@ const PRODUCTS = [
   {
     "name": "Rasasi Hawas Elixir Eau de Parfum 100ml",
     "slug": "rasasi-hawas-elixir",
-    "url": "https://yspcollective.com/products/rasasi-hawas-elixir.html",
+    "url": "https://yspcollective.com/products/rasasi-hawas-elixir",
     "price": "€37.00",
     "brand": "Rasasi",
     "gender": "Unisex",
@@ -1538,7 +1538,7 @@ const PRODUCTS = [
   {
     "name": "Rayhaan Aquatica Eau de Parfum 100ml",
     "slug": "rayhaan-aquatica-100ml",
-    "url": "https://yspcollective.com/products/rayhaan-aquatica-100ml.html",
+    "url": "https://yspcollective.com/products/rayhaan-aquatica-100ml",
     "price": "€39.90",
     "brand": "Rayhaan",
     "gender": "Men",
@@ -1567,7 +1567,7 @@ const PRODUCTS = [
   {
     "name": "Rayhaan Elixir Eau de Parfum 100ml",
     "slug": "rayhaan-elixir-edp-100ml",
-    "url": "https://yspcollective.com/products/rayhaan-elixir-edp-100ml.html",
+    "url": "https://yspcollective.com/products/rayhaan-elixir-edp-100ml",
     "price": "€29.90",
     "brand": "Rayhaan",
     "gender": "Unisex",
@@ -1596,7 +1596,7 @@ const PRODUCTS = [
   {
     "name": "Rayhaan Italia Pour Homme Eau de Parfum 100ml",
     "slug": "rayhaan-italia-pour-homme-100ml",
-    "url": "https://yspcollective.com/products/rayhaan-italia-pour-homme-100ml.html",
+    "url": "https://yspcollective.com/products/rayhaan-italia-pour-homme-100ml",
     "price": "€34.90",
     "brand": "Rayhaan",
     "gender": "Men",
@@ -1624,7 +1624,7 @@ const PRODUCTS = [
   {
     "name": "Rayhaan Jungle Vibe Eau de Parfum 100ml",
     "slug": "rayhaan-jungle-vibe-eau-de-parfum-100ml",
-    "url": "https://yspcollective.com/products/rayhaan-jungle-vibe-eau-de-parfum-100ml.html",
+    "url": "https://yspcollective.com/products/rayhaan-jungle-vibe-eau-de-parfum-100ml",
     "price": "€34.90",
     "brand": "Rayhaan",
     "gender": "Men",
@@ -1653,7 +1653,7 @@ const PRODUCTS = [
   {
     "name": "Rayhaan Pacific Aura Eau de Parfum 100ml",
     "slug": "rayhaan-pacific-aura-eau-de-parfum-100ml",
-    "url": "https://yspcollective.com/products/rayhaan-pacific-aura-eau-de-parfum-100ml.html",
+    "url": "https://yspcollective.com/products/rayhaan-pacific-aura-eau-de-parfum-100ml",
     "price": "€34.90",
     "brand": "Rayhaan",
     "gender": "Men",
@@ -1682,7 +1682,7 @@ const PRODUCTS = [
   {
     "name": "Swiss Arabian Enigma of Taif Extrait de Parfum",
     "slug": "swiss-arabian-enigma-of-taif",
-    "url": "https://yspcollective.com/products/swiss-arabian-enigma-of-taif.html",
+    "url": "https://yspcollective.com/products/swiss-arabian-enigma-of-taif",
     "price": "€63.50",
     "brand": "Swiss Arabian",
     "gender": "Unisex",
@@ -1714,7 +1714,7 @@ const PRODUCTS = [
   {
     "name": "Swiss Arabian Soul of Bali Extrait de Parfum 100ml",
     "slug": "swiss-arabian-soul-of-bali",
-    "url": "https://yspcollective.com/products/swiss-arabian-soul-of-bali.html",
+    "url": "https://yspcollective.com/products/swiss-arabian-soul-of-bali",
     "price": "€69",
     "brand": "Swiss Arabian",
     "gender": "Unisex",
@@ -1745,7 +1745,7 @@ const PRODUCTS = [
   {
     "name": "Zimaya Al Barari Coral EDP 100ml",
     "slug": "zimaya-al-barari-coral-edp-100ml",
-    "url": "https://yspcollective.com/products/zimaya-al-barari-coral-edp-100ml.html",
+    "url": "https://yspcollective.com/products/zimaya-al-barari-coral-edp-100ml",
     "price": "€29.90",
     "brand": "Zimaya",
     "gender": "Unisex",
@@ -1775,7 +1775,7 @@ const PRODUCTS = [
   {
     "name": "Zimaya Mazaaj Infused Eau de Parfum 100ml",
     "slug": "zimaya-mazaaj-infused-edp-100ml",
-    "url": "https://yspcollective.com/products/zimaya-mazaaj-infused-edp-100ml.html",
+    "url": "https://yspcollective.com/products/zimaya-mazaaj-infused-edp-100ml",
     "price": "€25",
     "brand": "Zimaya",
     "gender": "Men",
@@ -1803,7 +1803,7 @@ const PRODUCTS = [
   {
     "name": "Zimaya Sharaf Divine Extrait de Parfum 100ml",
     "slug": "zimaya-sharaf-divine",
-    "url": "https://yspcollective.com/products/zimaya-sharaf-divine.html",
+    "url": "https://yspcollective.com/products/zimaya-sharaf-divine",
     "price": "€39.99",
     "brand": "Zimaya",
     "gender": "Unisex",
@@ -1834,7 +1834,7 @@ const PRODUCTS = [
   {
     "name": "Zimaya Sharaf the Club Extrait de Parfum 100ml",
     "slug": "zimaya-sharaf-the-club",
-    "url": "https://yspcollective.com/products/zimaya-sharaf-the-club.html",
+    "url": "https://yspcollective.com/products/zimaya-sharaf-the-club",
     "price": "€29.99",
     "brand": "Zimaya",
     "gender": "Men",
@@ -2177,7 +2177,7 @@ async function handleCheckout(request, env) {
 
   const params = new URLSearchParams({
     mode: "payment",
-    "success_url": success_url || `${origin}/checkout-success.html?session_id={CHECKOUT_SESSION_ID}`,
+    "success_url": success_url || `${origin}/checkout-success?session_id={CHECKOUT_SESSION_ID}`,
     "cancel_url": cancel_url || `${origin}/`,
     "payment_method_types[]": "card",
     "billing_address_collection": "required",

@@ -257,7 +257,7 @@ const YSP_TRANSLATIONS = {
 
     // Cookie consent
     cookie_title: "We use cookies",
-    cookie_desc: "We use essential cookies to make our site work, and optional analytics cookies (Google Analytics) to understand how visitors use it. Read our <a href=\"/privacy-policy.html\">Privacy Policy</a> for details.",
+    cookie_desc: "We use essential cookies to make our site work, and optional analytics cookies (Google Analytics) to understand how visitors use it. Read our <a href=\"/privacy-policy/\">Privacy Policy</a> for details.",
     cookie_accept: "Accept All",
     cookie_reject: "Essential Only",
     cookie_manage: "Manage",
@@ -538,7 +538,7 @@ const YSP_TRANSLATIONS = {
 
     // Cookie consent
     cookie_title: "Utilizamos cookies",
-    cookie_desc: "Utilizamos cookies essenciais para o funcionamento do site e cookies de análise opcionais (Google Analytics) para perceber como os visitantes o utilizam. Leia a nossa <a href=\"/privacy-policy.html\">Política de Privacidade</a> para mais detalhes.",
+    cookie_desc: "Utilizamos cookies essenciais para o funcionamento do site e cookies de análise opcionais (Google Analytics) para perceber como os visitantes o utilizam. Leia a nossa <a href=\"/privacy-policy/\">Política de Privacidade</a> para mais detalhes.",
     cookie_accept: "Aceitar Tudo",
     cookie_reject: "Apenas Essenciais",
     cookie_manage: "Gerir",
@@ -819,7 +819,7 @@ const YSP_TRANSLATIONS = {
 
     // Cookie consent
     cookie_title: "Usamos cookies",
-    cookie_desc: "Usamos cookies esenciales para el funcionamiento del sitio y cookies de análisis opcionales (Google Analytics) para entender cómo lo usan los visitantes. Lee nuestra <a href=\"/privacy-policy.html\">Política de Privacidad</a> para más detalles.",
+    cookie_desc: "Usamos cookies esenciales para el funcionamiento del sitio y cookies de análisis opcionales (Google Analytics) para entender cómo lo usan los visitantes. Lee nuestra <a href=\"/privacy-policy/\">Política de Privacidad</a> para más detalles.",
     cookie_accept: "Aceptar Todo",
     cookie_reject: "Solo Esenciales",
     cookie_manage: "Gestionar",

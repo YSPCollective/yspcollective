@@ -93,7 +93,7 @@ function collectProducts() {
       const product = {
         name:       data.name        || file.replace('.md', ''),
         slug:       data.slug        || '',
-        url:        `https://yspcollective.com/products/${data.slug || ''}.html`,
+        url:        `https://yspcollective.com/products/${data.slug || ''}`,
         price:      `€${data.price}` || '',
         brand:      data.brand       || '',
         gender:     data.gender      || '',

@@ -10,7 +10,7 @@ const YSP_PRODUCTS_DATA = [
   {
     name: {{ p.name | jsonify | safe }},
     slug: {{ p.slug | jsonify | safe }},
-    url: {{ ('/products/' + p.slug + '.html') | jsonify | safe }},
+    url: {{ ('/products/' + p.slug) | jsonify | safe }},
     badge: {{ (p.custom_badge or p.badge or '') | jsonify | safe }},
     price: {{ p.price | jsonify | safe }},
     brand: {{ p.brand | jsonify | safe }},
@@ -37,7 +37,7 @@ const YSP_PRODUCTS_DATA = [
   {
     name: {{ p.name | jsonify | safe }},
     slug: {{ p.slug | jsonify | safe }},
-    url: {{ ('/products/' + p.slug + '.html') | jsonify | safe }},
+    url: {{ ('/products/' + p.slug) | jsonify | safe }},
     badge: {{ (p.custom_badge or p.badge or '') | jsonify | safe }},
     price: {{ p.price | jsonify | safe }},
     brand: {{ p.brand | jsonify | safe }},

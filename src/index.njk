@@ -274,7 +274,7 @@ canonical: "https://yspcollective.com/"
       <p class="hero-title" role="heading" aria-level="2" data-i18n="xmas_title" data-i18n-html="true">Give the gift of<br><em>Arabian oud</em> this Christmas</p>
       <p class="hero-sub" data-i18n="xmas_sub">Order by 21 December for the best chance of your fragrance arriving before Christmas. Free shipping on orders over €50, plus a free atomiser while stocks last.</p>
       <div class="hero-cta-group">
-        <a href="/fragrances/christmas-gifts.html" class="btn-hero btn-hero-primary" data-i18n="xmas_cta1">Shop Gift Fragrances</a>
+        <a href="/fragrances/christmas-gifts" class="btn-hero btn-hero-primary" data-i18n="xmas_cta1">Shop Gift Fragrances</a>
       </div>
     </div>
     <div class="xmas-seal"><span class="xmas-seal-a" data-i18n="xmas_seal_a">Free</span><span class="xmas-seal-b" data-i18n="xmas_seal_b">Atomiser</span><span class="xmas-seal-c" data-i18n="xmas_seal_c">While stocks last</span></div>
@@ -288,7 +288,7 @@ canonical: "https://yspcollective.com/"
       <h1 class="hero-title" data-i18n="hero_1_title" data-i18n-html="true">Luxury Arabian Fragrances<br><em>Without the Luxury Markup</em></h1>
       <p class="hero-sub" data-i18n="hero_1_sub">Discover iconic scents from Lattafa, Armaf, Rasasi and more — delivered across Europe from Portugal.</p>
       <div class="hero-cta-group">
-        <a href="/fragrances/all.html" class="btn-hero btn-hero-primary" data-i18n="hero_1_cta1">Shop Best Sellers</a>
+        <a href="/fragrances/all" class="btn-hero btn-hero-primary" data-i18n="hero_1_cta1">Shop Best Sellers</a>
         <a href="#philosophy" class="btn-hero btn-hero-secondary" data-i18n="hero_1_cta2">Our Story</a>
       </div>
     </div>
@@ -301,7 +301,7 @@ canonical: "https://yspcollective.com/"
       <p class="hero-title" role="heading" aria-level="2" data-i18n="hero_2_title" data-i18n-html="true">Centuries of Craft.<br><em>None of the Markup.</em></p>
       <p class="hero-sub" data-i18n="hero_2_sub">The finest Arabian fragrances — oud, amber and saffron — from €19. The same quality you'd pay €200 for elsewhere.</p>
       <div class="hero-cta-group">
-        <a href="/fragrances/all.html" class="btn-hero btn-hero-primary" data-i18n="hero_2_cta1">Explore Arabian Fragrances</a>
+        <a href="/fragrances/all" class="btn-hero btn-hero-primary" data-i18n="hero_2_cta1">Explore Arabian Fragrances</a>
         <a href="#philosophy" class="btn-hero btn-hero-secondary" data-i18n="hero_2_cta2">Our Story</a>
       </div>
     </div>
@@ -355,7 +355,7 @@ canonical: "https://yspcollective.com/"
     <h2 class="section-title" data-i18n="range_title">Shop the range</h2>
   </div>
   <div class="shop-range-grid">
-    <a href="/fragrances/all.html" class="shop-range-card reveal">
+    <a href="/fragrances/all" class="shop-range-card reveal">
       <div class="shop-range-card-bg" style="background-image: url('/images/home_fragrance.jpg');"></div>
       <div class="shop-range-card-overlay"></div>
       <div class="shop-range-card-content">
@@ -388,7 +388,7 @@ canonical: "https://yspcollective.com/"
     {% set featuredFragrances = collections.fragrances | selectattr("data.featured") | list %}
     {% set displayFragrances = featuredFragrances if featuredFragrances.length else collections.fragrances %}
     {% for product in displayFragrances %}
-    <a href="/products/{{ product.data.slug }}.html" class="product-card reveal">
+    <a href="/products/{{ product.data.slug }}" class="product-card reveal">
       <div class="product-card-image{{ ' is-sold-out' if product.data.stock_status === 'sold_out' else '' }}">
         <img src="{{ product.data.image_main }}" alt="{{ product.data.name }}" loading="lazy">
         {% set badgeText = product.data.custom_badge or product.data.badge %}
@@ -450,7 +450,7 @@ canonical: "https://yspcollective.com/"
     <p class="section-desc" data-i18n="cat_desc">Browse our Arabian fragrance collection by gender — from masculine ouds to feminine florals and versatile unisex scents.</p>
   </div>
   <div class="categories-grid reveal">
-    <a href="/fragrances/men.html" class="category-card">
+    <a href="/fragrances/men" class="category-card">
       <img src="/images/home_fragrance.jpg" alt="Men's Fragrance">
       <div class="category-card-overlay"></div>
       <div class="category-card-content">
@@ -458,7 +458,7 @@ canonical: "https://yspcollective.com/"
         <div class="category-card-count">Explore Collection →</div>
       </div>
     </a>
-    <a href="/fragrances/women.html" class="category-card">
+    <a href="/fragrances/women" class="category-card">
       <img src="/images/categories-arabian.jpg" alt="Women's Fragrance">
       <div class="category-card-overlay"></div>
       <div class="category-card-content">
@@ -466,7 +466,7 @@ canonical: "https://yspcollective.com/"
         <div class="category-card-count">Explore Collection →</div>
       </div>
     </a>
-    <a href="/fragrances/unisex.html" class="category-card">
+    <a href="/fragrances/unisex" class="category-card">
       <img src="/images/home_fragrance.jpg" alt="Unisex Fragrance">
       <div class="category-card-overlay"></div>
       <div class="category-card-content">
@@ -485,21 +485,21 @@ canonical: "https://yspcollective.com/"
     <p style="font-size:0.9rem;color:rgba(255,255,255,0.4);max-width:480px;margin:0 auto" data-i18n="brands_desc">Sourced through authorised EU distribution channels. Every product guaranteed authentic.</p>
   </div>
   <div class="brands-grid reveal">
-    <a href="/brands/al-haramain.html" class="brand-item"><div class="brand-name">Al Haramain</div><div class="brand-origin">Est. 1970</div></a>
-    <a href="/brands/arabiyat-prestige.html" class="brand-item"><div class="brand-name">Arabiyat Prestige</div><div class="brand-origin">Est. 2020</div></a>
-    <a href="/brands/armaf.html" class="brand-item"><div class="brand-name">Armaf</div><div class="brand-origin">Est. 2010</div></a>
-    <a href="/brands/fragrance-world.html" class="brand-item"><div class="brand-name">Fragrance World</div><div class="brand-origin">Est. 2004</div></a>
-    <a href="/brands/french-avenue.html" class="brand-item"><div class="brand-name">French Avenue</div><div class="brand-origin">Est. 2012</div></a>
-    <a href="/brands/gulf-orchid.html" class="brand-item"><div class="brand-name">Gulf Orchid</div><div class="brand-origin">Est. 2016</div></a>
-    <a href="/brands/khadlaj.html" class="brand-item"><div class="brand-name">Khadlaj</div><div class="brand-origin">Est. 1997</div></a>
-    <a href="/brands/lattafa.html" class="brand-item"><div class="brand-name">Lattafa</div><div class="brand-origin">Est. 1980</div></a>
-    <a href="/brands/maison-alhambra.html" class="brand-item"><div class="brand-name">Maison Alhambra</div><div class="brand-origin">Est. 2020</div></a>
-    <a href="/brands/ministry-of-oud.html" class="brand-item"><div class="brand-name">Ministry of Oud</div><div class="brand-origin">Est. 2019</div></a>
-    <a href="/brands/paris-corner.html" class="brand-item"><div class="brand-name">Paris Corner</div><div class="brand-origin">Est. 1995</div></a>
-    <a href="/brands/rasasi.html" class="brand-item"><div class="brand-name">Rasasi</div><div class="brand-origin">Est. 1979</div></a>
-    <a href="/brands/rayhaan.html" class="brand-item"><div class="brand-name">Rayhaan</div><div class="brand-origin">Est. 2020</div></a>
-    <a href="/brands/swiss-arabian.html" class="brand-item"><div class="brand-name">Swiss Arabian</div><div class="brand-origin">Est. 1974</div></a>
-    <a href="/brands/zimaya.html" class="brand-item"><div class="brand-name">Zimaya</div><div class="brand-origin">Est. 2023</div></a>
+    <a href="/brands/al-haramain" class="brand-item"><div class="brand-name">Al Haramain</div><div class="brand-origin">Est. 1970</div></a>
+    <a href="/brands/arabiyat-prestige" class="brand-item"><div class="brand-name">Arabiyat Prestige</div><div class="brand-origin">Est. 2020</div></a>
+    <a href="/brands/armaf" class="brand-item"><div class="brand-name">Armaf</div><div class="brand-origin">Est. 2010</div></a>
+    <a href="/brands/fragrance-world" class="brand-item"><div class="brand-name">Fragrance World</div><div class="brand-origin">Est. 2004</div></a>
+    <a href="/brands/french-avenue" class="brand-item"><div class="brand-name">French Avenue</div><div class="brand-origin">Est. 2012</div></a>
+    <a href="/brands/gulf-orchid" class="brand-item"><div class="brand-name">Gulf Orchid</div><div class="brand-origin">Est. 2016</div></a>
+    <a href="/brands/khadlaj" class="brand-item"><div class="brand-name">Khadlaj</div><div class="brand-origin">Est. 1997</div></a>
+    <a href="/brands/lattafa" class="brand-item"><div class="brand-name">Lattafa</div><div class="brand-origin">Est. 1980</div></a>
+    <a href="/brands/maison-alhambra" class="brand-item"><div class="brand-name">Maison Alhambra</div><div class="brand-origin">Est. 2020</div></a>
+    <a href="/brands/ministry-of-oud" class="brand-item"><div class="brand-name">Ministry of Oud</div><div class="brand-origin">Est. 2019</div></a>
+    <a href="/brands/paris-corner" class="brand-item"><div class="brand-name">Paris Corner</div><div class="brand-origin">Est. 1995</div></a>
+    <a href="/brands/rasasi" class="brand-item"><div class="brand-name">Rasasi</div><div class="brand-origin">Est. 1979</div></a>
+    <a href="/brands/rayhaan" class="brand-item"><div class="brand-name">Rayhaan</div><div class="brand-origin">Est. 2020</div></a>
+    <a href="/brands/swiss-arabian" class="brand-item"><div class="brand-name">Swiss Arabian</div><div class="brand-origin">Est. 1974</div></a>
+    <a href="/brands/zimaya" class="brand-item"><div class="brand-name">Zimaya</div><div class="brand-origin">Est. 2023</div></a>
   </div>
 </section>
 

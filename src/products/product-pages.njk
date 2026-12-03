@@ -641,7 +641,7 @@ eleventyComputed:
           </span>
         {% endfor %}
       </div>
-      <a href="/fragrance-notes.html" style="display:inline-block;margin-top:0.7rem;font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);text-decoration:none;opacity:0.8;transition:opacity 0.2s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'">What do these mean? Explore all notes →</a>
+      <a href="/fragrance-notes/" style="display:inline-block;margin-top:0.7rem;font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);text-decoration:none;opacity:0.8;transition:opacity 0.2s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'">What do these mean? Explore all notes →</a>
     </div>
     {% endif %}
 
@@ -908,7 +908,7 @@ eleventyComputed:
   <h2 class="section-title" data-i18n="pdp_related_title">Similar products</h2>
   <div class="related-grid">
     {% for p in related %}
-    <a href="/products/{{ p.slug }}.html" class="related-card">
+    <a href="/products/{{ p.slug }}" class="related-card">
       <div class="related-card-img">
         <img src="{{ p.image_main }}" alt="{{ p.name }}" loading="lazy">
       </div>
@@ -952,7 +952,7 @@ eleventyComputed:
     </div>
   </div>
   <div class="nd-footer">
-    <a href="/fragrance-notes.html" class="nd-cta">Explore all fragrance notes →</a>
+    <a href="/fragrance-notes/" class="nd-cta">Explore all fragrance notes →</a>
   </div>
 </div>
 
@@ -1253,7 +1253,7 @@ eleventyComputed:
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
             items: [{ id: buyBtn.dataset.slug, name: buyBtn.dataset.name, price: parseFloat(buyBtn.dataset.price), priceId: buyBtn.dataset.priceId || undefined, image: imageUrl, quantity: 1 }],
-            success_url: 'https://yspcollective.com/checkout-success.html?session_id={CHECKOUT_SESSION_ID}',
+            success_url: 'https://yspcollective.com/checkout-success?session_id={CHECKOUT_SESSION_ID}',
             cancel_url: window.location.href,
             lang,
             subtotal: parseFloat(buyBtn.dataset.price),

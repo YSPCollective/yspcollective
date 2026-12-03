@@ -55,7 +55,7 @@ description: "Hand-picked Arabian fragrance gifts for him, for her and for every
     <h2 class="gift-group-title" data-i18n="{{ g.i18n }}">{{ g.label }}</h2>
     <div class="gift-grid">
       {% for p in items %}
-      <a href="/products/{{ p.slug }}.html" class="gift-card">
+      <a href="/products/{{ p.slug }}" class="gift-card">
         <div class="gift-card-img">
           <img src="{{ p.image_main }}" alt="{{ p.name }}" loading="lazy">
           {% set b = p.custom_badge or p.badge %}
@@ -74,5 +74,5 @@ description: "Hand-picked Arabian fragrance gifts for him, for her and for every
 
 <div class="gift-note">
   {% if christmas.enabled %}<p data-i18n="gifts_note">Order by 21 December for the best chance of Christmas delivery. Delivery times depend on the carrier.</p>{% endif %}
-  <p><a href="/fragrances/all.html" data-i18n="gifts_more">Browse all fragrances</a></p>
+  <p><a href="/fragrances/all" data-i18n="gifts_more">Browse all fragrances</a></p>
 </div>

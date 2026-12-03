@@ -575,7 +575,7 @@ permalink: /account.html
     <div class="acc-topbar">
       <a href="/" class="acc-topbar-logo">YSP<span>Collective</span></a>
       <div class="acc-topbar-actions">
-        <a href="/fragrances/all.html">Fragrances</a>
+        <a href="/fragrances/all">Fragrances</a>
         <!-- Beauty link hidden while /beauty/all.html is offline — see categories.js -->
         <button class="acc-signout-btn" id="acc-signout">Sign Out</button>
       </div>
@@ -725,7 +725,7 @@ permalink: /account.html
             <div class="acc-empty-icon">📦</div>
             <h3 style="font-family:var(--serif);font-size:1.2rem;font-weight:300;margin-bottom:0.5rem">No orders yet</h3>
             <p style="font-size:0.85rem;color:var(--grey);margin-bottom:1.5rem">Your order history will appear here.</p>
-            <a href="/fragrances/all.html" style="display:inline-block;padding:0.65rem 1.5rem;background:var(--accent);color:var(--white);text-decoration:none;font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;">Shop Now</a>
+            <a href="/fragrances/all" style="display:inline-block;padding:0.65rem 1.5rem;background:var(--accent);color:var(--white);text-decoration:none;font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;">Shop Now</a>
           </div>
         </div>
       </div>
@@ -1051,7 +1051,7 @@ permalink: /account.html
       products.slice(0, 4).forEach(p => {
         const image = p.image_main || p.image || '';
         const price = p.price ? (String(p.price).startsWith('€') ? p.price : '€' + p.price) : '';
-        const url = p.url || ('/products/' + p.slug + '.html');
+        const url = p.url || ('/products/' + p.slug);
         const card = document.createElement('a');
         card.className = 'recs-product-card';
         card.href = url;
@@ -1271,7 +1271,7 @@ permalink: /account.html
             <div class="acc-empty-icon">🤍</div>
             <h3>No saved items yet</h3>
             <p>Heart any product to save it here for later.</p>
-            <a href="/fragrances/all.html">Browse Fragrances</a>
+            <a href="/fragrances/all">Browse Fragrances</a>
           </div>
         `;
         return;
@@ -1283,7 +1283,7 @@ permalink: /account.html
         const card = document.createElement('div');
         card.className = 'acc-fav-card';
         card.innerHTML = `
-          <a href="/products/${fav.slug}.html">
+          <a href="/products/${fav.slug}">
             <div class="acc-fav-img">
               ${fav.image ? `<img src="${fav.image}" alt="${fav.name}" loading="lazy">` : '🧴'}
             </div>

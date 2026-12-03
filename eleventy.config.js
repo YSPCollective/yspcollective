@@ -16,7 +16,6 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "images": "images" });
   eleventyConfig.addPassthroughCopy({ "products": "products" });
   eleventyConfig.addPassthroughCopy("src/*.js");
-  eleventyConfig.addPassthroughCopy({ "src/_redirects": "_redirects" });
   eleventyConfig.addPassthroughCopy({ "src/yspcart.js": "yspcart.js" });
 
   // Favicon files (root → _site root)
@@ -45,7 +44,7 @@ module.exports = function(eleventyConfig) {
   function extractProduct(item, type) {
     const d = { type };
     PRODUCT_FIELDS.forEach(f => { if (item.data[f] !== undefined) d[f] = item.data[f]; });
-    d.url = `/products/${item.data.slug}.html`;
+    d.url = `/products/${item.data.slug}`; // extensionless = the canonical URL (Cloudflare redirects .html)
     d.accords = parseAccords(item.data);
     d.seasons = parseSeasons(item.data);
     return d;

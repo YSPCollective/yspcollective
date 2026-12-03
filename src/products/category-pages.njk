@@ -354,7 +354,7 @@ eleventyComputed:
     <div id="cat-no-results" class="cat-no-results" style="display:none">No products found — try a different search or clear the filters.</div>
     {% if catProducts.length %}
       {% for p in catProducts %}
-      <a href="/products/{{ p.slug }}.html" class="cat-product-card" data-price="{{ p.price }}" data-name="{{ p.name }}" data-brand="{{ p.brand }}" data-accords="{{ p.accords | join(',') if p.accords else '' }}" data-scent-family="{{ p.fragrance_family | lower if p.fragrance_family else '' }}" data-season="{{ p.seasons | join(',') if p.seasons else '' }}" data-stock="{{ p.stock_status }}">
+      <a href="/products/{{ p.slug }}" class="cat-product-card" data-price="{{ p.price }}" data-name="{{ p.name }}" data-brand="{{ p.brand }}" data-accords="{{ p.accords | join(',') if p.accords else '' }}" data-scent-family="{{ p.fragrance_family | lower if p.fragrance_family else '' }}" data-season="{{ p.seasons | join(',') if p.seasons else '' }}" data-stock="{{ p.stock_status }}">
         <div class="cat-product-img{{ ' is-sold-out' if p.stock_status === 'sold_out' else '' }}">
           <img src="{{ p.image_main }}" alt="{{ p.name }}" loading="lazy">
           {% set b = p.custom_badge or p.badge %}

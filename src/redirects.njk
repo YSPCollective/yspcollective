@@ -1,0 +1,41 @@
+---
+permalink: /_redirects
+eleventyExcludeFromCollections: true
+---
+# Generated at build by src/redirects.njk. Do not edit _redirects by hand.
+# Old URL forms -> canonical URL, as permanent (301) redirects.
+# (Cloudflare's built-in .html handling is a temporary 307, so these rules take precedence.)
+
+# Blog posts moved from /_posts/<slug>/ to /blog/<slug>/
+/_posts/:slug/ /blog/:slug/ 301
+/_posts/:slug /blog/:slug/ 301
+
+# Top-level pages
+/blog.html /blog 301
+/account.html /account 301
+/checkout-success.html /checkout-success 301
+
+# Pages served as folders (canonical has a trailing slash).
+# The extensionless form (/the-guide) is already redirected to /the-guide/ by Cloudflare itself.
+{%- for page in ["the-guide","fragrance-notes","privacy-policy","terms","cookie-policy","returns-policy","shipping-policy","photo-credits"] %}
+/{{ page }}.html /{{ page }}/ 301
+{%- endfor %}
+
+# Category pages
+/fragrances/by-season.html /fragrances/by-season 301
+/fragrances/christmas-gifts.html /fragrances/christmas-gifts 301
+{%- for cat in categories %}
+/{{ cat.permalink }} /{{ cat.permalink | replace(".html", "") }} 301
+{%- endfor %}
+
+# Brand pages
+{%- for brand in brands %}
+{%- if brand.type != "beauty" %}
+/brands/{{ brand.slug }}.html /brands/{{ brand.slug }} 301
+{%- endif %}
+{%- endfor %}
+
+# Product pages
+{%- for product in collections.allProducts %}
+/products/{{ product.slug }}.html /products/{{ product.slug }} 301
+{%- endfor %}

@@ -169,7 +169,7 @@ description: "Browse our Arabian and niche fragrance edit by season. Fresh sprin
 
   <div class="season-grid" id="season-grid">
     {% for p in fragranceProducts %}
-    <a href="/products/{{ p.slug }}.html" class="season-card" data-season="{{ p.seasons | join(',') }}">
+    <a href="/products/{{ p.slug }}" class="season-card" data-season="{{ p.seasons | join(',') }}">
       <div class="season-card-img{{ ' is-sold-out' if p.stock_status === 'sold_out' else '' }}">
         <img src="{{ p.image_main }}" alt="{{ p.name }}" loading="lazy">
         {% set b = p.custom_badge or p.badge %}
@@ -192,7 +192,7 @@ description: "Browse our Arabian and niche fragrance edit by season. Fresh sprin
     {% endfor %}
     <div class="season-empty" id="season-empty" style="display:none">
       Nothing tagged for this season yet.<br>
-      We're working through the catalogue — try another season, or <a href="/fragrances/all.html" style="color:var(--accent)">browse all fragrances</a>.
+      We're working through the catalogue — try another season, or <a href="/fragrances/all" style="color:var(--accent)">browse all fragrances</a>.
     </div>
   </div>
 </div>

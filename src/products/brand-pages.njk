@@ -316,7 +316,7 @@ eleventyComputed:
       {% set brandProducts = collections.allProducts | selectBrand(brand.name) %}
       {% if brandProducts.length %}
         {% for p in brandProducts %}
-        <a href="/products/{{ p.slug }}.html" class="brand-product-card">
+        <a href="/products/{{ p.slug }}" class="brand-product-card">
           <div class="brand-product-img">
             <img src="{{ p.image_main }}" alt="{{ p.name }}" loading="lazy">
             {% set b = p.custom_badge or p.badge %}
